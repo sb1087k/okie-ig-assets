@@ -1596,30 +1596,6 @@
     },
     {
       "date_taipei": "2026-12-01",
-      "time_taipei": "12:00",
-      "id": "applist-C2",
-      "topic": "app list",
-      "thread": [
-        {
-          "text": "首爾逛街買到手軟的 4 個寶藏 App 🛍️",
-          "images": [
-            {
-              "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/app_list_v5/C2.jpg",
-              "alt": "四個手機 App 圖示：樂天百貨、NAMANE、Subway Korea、okie"
-            }
-          ]
-        },
-        {
-          "text": "1. 樂天百貨公司 🏬\n外國旅客專屬優惠券直接在 App 領，退稅櫃台在哪也標好了\n\n2. NAMANE 🪪\n搭車、買東西都刷它，卡面放自己的照片，每次刷都好開心！\n\n3. Subway Korea 🚇\n逛完一區換下一區，最快怎麼轉乘、哪個車門下車最近都標好了\n\n4. okie 🍮\n幫朋友代買的在 LINE 群組說一聲，回國一次算清楚\nLINE 搜尋 @okie.chat 加好友\n\n去首爾還有什麼好用的？留言推一下 👀",
-          "images": []
-        }
-      ],
-      "threads_topic": "首爾",
-      "buffer_post_id": "6af6ca586bb977bd3df19547",
-      "note": "11/27 v4: okie in every post, less-known apps, 2x2 bigger icons, pudding icon (Paul approved)"
-    },
-    {
-      "date_taipei": "2026-12-01",
       "time_taipei": "17:00",
       "id": "text-T08",
       "topic": "text list",
@@ -2017,6 +1993,30 @@
       ],
       "threads_topic": "便宜機票",
       "buffer_post_id": "6b0d9ad23197e736ca8ae51f"
+    },
+    {
+      "date_taipei": "2026-12-07",
+      "time_taipei": "12:00",
+      "id": "applist-C2",
+      "topic": "app list",
+      "thread": [
+        {
+          "text": "去首爾逛街前先裝這 4 個 App：領優惠券、刷卡搭車、轉乘都搞定 🛍️",
+          "images": [
+            {
+              "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/app_list_v5/C2.jpg",
+              "alt": "四個手機 App 圖示：樂天百貨、NAMANE、Subway Korea、okie"
+            }
+          ]
+        },
+        {
+          "text": "1. 樂天百貨公司 🏬\n外國旅客專屬優惠券直接在 App 領，退稅櫃台在哪也標好了\n\n2. NAMANE 🪪\n搭車、買東西都刷它，卡面放自己的照片，每次刷都好開心！\n\n3. Subway Korea 🚇\n逛完一區換下一區，最快怎麼轉乘、哪個車門下車最近都標好了\n\n4. okie 🍮\n幫朋友代買的在 LINE 群組說一聲，回國一次算清楚\nLINE 搜尋 @okie.chat 加好友\n\n去首爾還有什麼好用的？留言推一下 👀",
+          "images": []
+        }
+      ],
+      "threads_topic": "首爾",
+      "buffer_post_id": "6b0e7ea9288ea65b9d66cf88",
+      "note": "11/27 v4: okie in every post, less-known apps, 2x2 bigger icons, pudding icon (Paul approved)；12/1 原本 12:00 那篇 Paul 刪了，改開頭重排 12/7 12:00"
     },
     {
       "date_taipei": "2026-12-07",

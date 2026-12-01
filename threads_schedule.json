@@ -4,9 +4,7 @@
  "organization_id": "6aec374ace73907529f5e6d6",
  "slots": [
   "08:00",
-  "09:00",
   "12:00",
-  "20:00",
   "21:00"
  ],
  "posts": [
@@ -2107,8 +2105,8 @@
    "buffer_post_id": "6b0d9964a75f12a6cbe4a9e1"
   },
   {
-   "date_taipei": "2026-12-01",
-   "time_taipei": "20:00",
+   "date_taipei": "2026-12-02",
+   "time_taipei": "08:00",
    "id": "maps-nearby-p",
    "topic": "日本旅遊",
    "text": "p人朋友們出國想輕鬆找哪裡有好吃的，都來試試這個！\n\n我們出國都不排餐廳\n走到哪、餓了再說\n以前都要每個人低頭滑 Google 地圖\n查到一間就丟群組，洗了一大串還是選不出來🤣\n\n現在直接在群組分享位置\n問 LINE小幫手「這附近有推薦的宵夜嗎？」\n結果它馬上列出好幾家還開著的\n大家看同一則訊息，直接選就好\n\np人真的不用再做功課了\n要出國玩的趕快用起來！",
@@ -2126,27 +2124,6 @@
     "想用的點主頁連結加好友，拉進旅遊群組\n在群組按「＋」→「位置資訊」分享位置，再 tag 它問一句就好👇\n「這附近有推薦的宵夜嗎？」"
    ],
    "buffer_post_id": "6afbdeb7797935b975e1f4ce"
-  },
-  {
-   "date_taipei": "2026-12-03",
-   "time_taipei": "12:00",
-   "id": "split-noapp",
-   "topic": "日本旅遊",
-   "text": "出國分帳 App 載了，結果整團只有我在用🥲\n\n光叫大家下載、註冊就搞了半天\n最後每一筆還是我一個人在 key\n\n這次乾脆不載了，直接在 LINE 群組講\n誰付錢誰自己打一句，LINE小幫手就幫我們記好分好\n\n群裡只有你在記帳的，趕快傳給他們！",
-   "images": [
-    {
-     "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/okie_chat/split-noapp/01_ticket.jpg",
-     "alt": "LINE 群組截圖：我說這次不用載 App，誰付錢就直接在群組講；星球打「門票 6000 我付的」，LINE小幫手回已記帳卡片：門票 ¥6,000，星球付，10/31（六），四個人各 ¥1,500；我回「欸你自己會記了耶」"
-    },
-    {
-     "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/okie_chat/split-noapp/02_ramen.jpg",
-     "alt": "LINE 群組截圖：高山打「拉麵 4320 我付」，LINE小幫手回已記帳卡片：拉麵 ¥4,320，高山付，四個人各 ¥1,080；鉛筆說晚上居酒屋換他付，星球說比之前那個 App 簡單太多了"
-    }
-   ],
-   "replies": [
-    "想用的點主頁連結加好友，拉進旅遊群組\n其他人不用另外下載，付完錢自己打一句就好👇\n「門票 6000 我付的」\n「拉麵 4320 我付」"
-   ],
-   "buffer_post_id": "6afc2c7e01f5535fb8799808"
   },
   {
    "date_taipei": "2026-12-03",
@@ -2171,7 +2148,28 @@
   },
   {
    "date_taipei": "2026-12-03",
-   "time_taipei": "20:00",
+   "time_taipei": "12:00",
+   "id": "split-noapp",
+   "topic": "日本旅遊",
+   "text": "出國分帳 App 載了，結果整團只有我在用🥲\n\n光叫大家下載、註冊就搞了半天\n最後每一筆還是我一個人在 key\n\n這次乾脆不載了，直接在 LINE 群組講\n誰付錢誰自己打一句，LINE小幫手就幫我們記好分好\n\n群裡只有你在記帳的，趕快傳給他們！",
+   "images": [
+    {
+     "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/okie_chat/split-noapp/01_ticket.jpg",
+     "alt": "LINE 群組截圖：我說這次不用載 App，誰付錢就直接在群組講；星球打「門票 6000 我付的」，LINE小幫手回已記帳卡片：門票 ¥6,000，星球付，10/31（六），四個人各 ¥1,500；我回「欸你自己會記了耶」"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/okie_chat/split-noapp/02_ramen.jpg",
+     "alt": "LINE 群組截圖：高山打「拉麵 4320 我付」，LINE小幫手回已記帳卡片：拉麵 ¥4,320，高山付，四個人各 ¥1,080；鉛筆說晚上居酒屋換他付，星球說比之前那個 App 簡單太多了"
+    }
+   ],
+   "replies": [
+    "想用的點主頁連結加好友，拉進旅遊群組\n其他人不用另外下載，付完錢自己打一句就好👇\n「門票 6000 我付的」\n「拉麵 4320 我付」"
+   ],
+   "buffer_post_id": "6afc2c7e01f5535fb8799808"
+  },
+  {
+   "date_taipei": "2026-12-04",
+   "time_taipei": "08:00",
    "id": "ticket-fangirl",
    "topic": "追星人",
    "text": "追星女真的拜託 搶周邊的群組都去加這個（我們群目前是還沒有人再遲到啦）\n\n快閃店預約 周邊開賣\n前一天在群組喊「明天 10 點喔」\n隔天 10:03 才有人問「開始了嗎」🙃\n\n現在都叫 LINE小幫手 前一晚先提醒一次\n開賣前再倒數 時間到直接 tag 全部人\n\n結果竟然上次 10:03 才出現的那個 這次 10 點整就進去了🥹\n\n一起追星的群組 直接拉它進去就對了！",
@@ -2191,8 +2189,8 @@
    "buffer_post_id": "6affc52e0f5eda1a57bd0c9b"
   },
   {
-   "date_taipei": "2026-12-04",
-   "time_taipei": "20:00",
+   "date_taipei": "2026-12-05",
+   "time_taipei": "12:00",
    "id": "chores-points-bf",
    "topic": "同居",
    "text": "朋友發現LINE裡AI的新玩法 真的太可愛了\n她叫LINE小幫手幫家事記點數\n男友現在晾個衣服都要跑來邀功🙂‍↕️",
@@ -2213,7 +2211,7 @@
   },
   {
    "date_taipei": "2026-12-05",
-   "time_taipei": "09:00",
+   "time_taipei": "21:00",
    "id": "fare-weekday-o2",
    "topic": "便宜機票",
    "text": "冷知識：同樣飛東京，週二出發跟週五出發可以差 5,000 多\n\n我查了1月台北飛東京玩4天\n同一週，週五 1/22 出發要 16,990，週二 1/19 只要 11,702\n\n不是每週都差這麼多，但自己一天一天比真的太累\n所以我都直接問LINE小幫手\n\n「1/17到1/24出發，台北飛東京玩4天，哪天比較便宜？」\n\n能多請一天假的，先看價差再決定請哪天",
@@ -2233,8 +2231,8 @@
    "buffer_post_id": "6b0d99833197e736ca8a3789"
   },
   {
-   "date_taipei": "2026-12-05",
-   "time_taipei": "20:00",
+   "date_taipei": "2026-12-06",
+   "time_taipei": "12:00",
    "id": "pocket-sapporo_food",
    "topic": "日本旅遊",
    "text": "要去札幌覓食的 請收❄️\n\n湯咖哩、味噌拉麵、成吉思汗烤羊肉、海鮮丼，公休、只收現金、地下街怎麼走都標好了\n\n截圖丟給LINE小幫手存起來，出去玩叫它排進行程（用法在下面👇）",

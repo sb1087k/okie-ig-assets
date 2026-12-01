@@ -5,12 +5,10 @@
   "slots": {
     "weekday": [
       "12:00",
-      "17:00",
       "20:00"
     ],
     "weekend": [
       "10:00",
-      "17:00",
       "20:00"
     ]
   },
@@ -1666,30 +1664,6 @@
     },
     {
       "date_taipei": "2026-12-02",
-      "time_taipei": "17:00",
-      "id": "applist-B5",
-      "topic": "app list",
-      "thread": [
-        {
-          "text": "旅伴一直問我怎麼都不會迷路，靠的是這 4 個寶藏 App 🧭",
-          "images": [
-            {
-              "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/app_list_v5/B5.jpg",
-              "alt": "四個手機 App 圖示：Japan Travel、HERE WeGo、Moovit、okie"
-            }
-          ]
-        },
-        {
-          "text": "1. NAVITIME Japan Travel 🚃\n選好 JR Pass，哪段要補錢、在哪個月台搭都告訴我\n\n2. HERE WeGo 🗺️\n一整洲的離線地圖都能先下載，沒網路也看得到自己在哪\n\n3. Moovit 🚌\n全球 3,200 多個城市的公車、地鐵路線都查得到！\n\n4. okie 🍮\n集合時間地點跟它說，叫它時間到在 LINE 群組 tag 大家\nLINE 搜尋 @okie.chat 加好友\n\n你出國都靠什麼認路？還是跟著旅伴走就好 😂",
-          "images": []
-        }
-      ],
-      "threads_topic": "旅遊",
-      "buffer_post_id": "6af6c9f33890f6d4a9caa2f3",
-      "note": "11/27 v4: okie in every post, less-known apps, 2x2 bigger icons, pudding icon (Paul approved)"
-    },
-    {
-      "date_taipei": "2026-12-02",
       "time_taipei": "20:00",
       "id": "text-T14",
       "topic": "text list",
@@ -1734,29 +1708,6 @@
       "threads_topic": "旅遊",
       "buffer_post_id": "6af6c9c16bb977bd3df17132",
       "note": "11/27 v4: okie in every post, less-known apps, 2x2 bigger icons, pudding icon (Paul approved)"
-    },
-    {
-      "date_taipei": "2026-12-03",
-      "time_taipei": "17:00",
-      "id": "text-D04",
-      "topic": "do/dont list",
-      "threads_topic": "新加坡旅遊",
-      "thread": [
-        {
-          "text": "新加坡規矩多，我們出發前先記好「三要三不要」\n\n落地前大家都看一遍\n\n✅一要：入境卡提前填\nSG Arrival Card 我都在抵達前3天內（含抵達當天）用 ICA 官網或 MyICA App 填，免費，別用收費代辦網站。\n\n✅二要：旅伴拉個LINE群組\n我們都會把 AI 規劃工具 @okie.chat 加進群組，小販中心吃什麼直接用中文問，大家輪流付的新幣它也幫忙記帳，最後算好誰給誰多少，不用另外下載 App。\n\n✅三要：吃完自己收餐盤\n在小販中心、咖啡店吃完，要把托盤、碗盤和用過的衛生紙拿到回收處。第一次被抓會收到書面警告，再犯就是罰款。\n\n❌一不要：帶電子菸\n在新加坡持有、使用電子菸都違法，個人最高可罰 S$10,000，短期旅客再犯會被禁止再入境。\n\n❌二不要：在地鐵公車上吃喝\nMRT 上吃東西、喝飲料最高罰 S$500，2026年9月起公車上吃喝也一樣最高罰 S$500。\n\n❌三不要：帶口香糖入境\n口香糖是禁止帶進新加坡的物品（核准的醫療用口香糖除外），出發前把包包裡的先清掉。\n\n💛規矩記熟了，新加坡乾淨又好逛，玩起來很安心",
-          "images": []
-        },
-        {
-          "text": "上次三個人去新加坡，小販中心誰付了幾塊新幣都丟給 okie 記，回台灣前一句話就算好誰該給誰👇\n\nLINE 搜尋 @okie.chat 加好友，拉進旅遊群組就能用",
-          "images": [
-            {
-              "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/text_posts/D04_chat.jpg",
-              "alt": "LINE 群組對話截圖：大家問 okie，okie 回覆整理好的旅遊資訊"
-            }
-          ]
-        }
-      ],
-      "buffer_post_id": "6af6c8a3ac315c828ef52191"
     },
     {
       "date_taipei": "2026-12-03",
@@ -1807,30 +1758,6 @@
     },
     {
       "date_taipei": "2026-12-04",
-      "time_taipei": "17:00",
-      "id": "applist-A7",
-      "topic": "app list",
-      "thread": [
-        {
-          "text": "出國翻譯全靠這 4 個寶藏 App 🗣️",
-          "images": [
-            {
-              "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/app_list_v5/A7b.jpg",
-              "alt": "四個手機 App 圖示：VoiceTra、Kotoba、Yomiwa、okie"
-            }
-          ]
-        },
-        {
-          "text": "1. VoiceTra 🎙️\n日本政府研究單位做的，講一句直接唸出翻譯，還免費\n\n2. Kotoba ⚡\n講完大概 1 秒翻譯就出來，像身邊有個同步口譯\n\n3. Yomiwa 📖\n菜單、招牌拍下來，看不懂的日文字點一下就查，還有繁中解釋\n\n4. okie 🍮\n菜單拍照丟進 LINE 群組叫它翻，大家看完直接點\nLINE 搜尋 @okie.chat 加好友\n\n你在國外都怎麼跟人溝通？比手畫腳也算 😂",
-          "images": []
-        }
-      ],
-      "threads_topic": "旅遊",
-      "buffer_post_id": "6af6c9b0cf5e7843507facb6",
-      "note": "11/27 v4: okie in every post, less-known apps, 2x2 bigger icons, pudding icon (Paul approved)"
-    },
-    {
-      "date_taipei": "2026-12-04",
       "time_taipei": "20:00",
       "id": "text-D05",
       "topic": "do/dont list",
@@ -1854,50 +1781,27 @@
     },
     {
       "date_taipei": "2026-12-05",
-      "time_taipei": "12:00",
-      "id": "applist-B7",
+      "time_taipei": "10:00",
+      "id": "applist-B5",
       "topic": "app list",
       "thread": [
         {
-          "text": "帶爸媽出國，這 4 個寶藏 App 先幫他們設定好 🫶",
+          "text": "旅伴一直問我怎麼都不會迷路，靠的是這 4 個寶藏 App 🧭",
           "images": [
             {
-              "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/app_list_v5/B7.jpg",
-              "alt": "四個手機 App 圖示：旅外安全指南、okie、健保快易通、Safety tips"
+              "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/app_list_v5/B5.jpg",
+              "alt": "四個手機 App 圖示：Japan Travel、HERE WeGo、Moovit、okie"
             }
           ]
         },
         {
-          "text": "1. 旅外安全指南 🛂\n護照掉了怎麼辦、駐外館處的緊急電話，這裡都查得到\n\n2. okie 🍮\n加進家族 LINE 群組，集合時間、吃藥時間都能設提醒\nLINE 搜尋 @okie.chat 加好友\n\n3. 全民健保快易通 🏥\n爸媽先在 App 裡授權，出國看醫生也能馬上查到他們平常吃什麼藥！\n\n4. Safety tips 🚨\n去日本先裝，地震速報、天氣警報直接用繁中跳通知\n\n帶爸媽出國，你還會先幫他們裝什麼？留言跟我說 🫶",
+          "text": "1. NAVITIME Japan Travel 🚃\n選好 JR Pass，哪段要補錢、在哪個月台搭都告訴我\n\n2. HERE WeGo 🗺️\n一整洲的離線地圖都能先下載，沒網路也看得到自己在哪\n\n3. Moovit 🚌\n全球 3,200 多個城市的公車、地鐵路線都查得到！\n\n4. okie 🍮\n集合時間地點跟它說，叫它時間到在 LINE 群組 tag 大家\nLINE 搜尋 @okie.chat 加好友\n\n你出國都靠什麼認路？還是跟著旅伴走就好 😂",
           "images": []
         }
       ],
       "threads_topic": "旅遊",
-      "buffer_post_id": "6af6cb4d3890f6d4a9cb24ac",
+      "buffer_post_id": "6af6c9f33890f6d4a9caa2f3",
       "note": "11/27 v4: okie in every post, less-known apps, 2x2 bigger icons, pudding icon (Paul approved)"
-    },
-    {
-      "date_taipei": "2026-12-05",
-      "time_taipei": "17:00",
-      "id": "text-D06",
-      "topic": "do/dont list",
-      "threads_topic": "越南旅遊",
-      "thread": [
-        {
-          "text": "峴港／胡志明出發前，我跟朋友會記好「三要三不要」\n\n這幾點我都先丟群組\n\n✅一要：出發前辦好電子簽\n台灣護照要簽證，這個我最先做：上官方 evisa.gov.vn 申請，單次入境25美元，約3–7個工作天，最長停留90天。\n\n✅二要：旅伴先拉一個 LINE 群組\n我們都會把 AI 規劃工具 @okie.chat 加進群組：越南盾一筆動輒幾十萬，誰付多少直接丟給它記，最後幫我們算好誰轉誰多少，不用另外下載 App。\n\n✅三要：過馬路慢慢走\n機車很多，先看好來車、舉手示意，用一樣的速度直直走，中途別停下也別往回退。\n\n❌一不要：上路邊攬客的車\n外交部也有提醒，路邊來路不明的攬客車別上，很容易被坑；我都用 Grab 或 Xanh SM 叫車，在 App 裡下單最安心。\n\n❌二不要：穿太露進寺廟\n會安日本橋2026年8月就有遊客因為穿太露被擋在門外；細肩帶、熱褲、透膚衣先換掉。\n\n❌三不要：帶電子菸\n越南2025年起全面禁止電子菸和加熱菸，不能買也不能帶入境，被抓到在用可罰300–500萬越南盾。\n\n💛這幾件事記好，剩下的就是放心大吃河粉了",
-          "images": []
-        },
-        {
-          "text": "上次去峴港，越南盾零多到根本算不清，全丟給 okie 記，最後它直接列好誰轉誰多少👇\n\nLINE 搜尋 @okie.chat 加好友，拉進旅遊群組就能用",
-          "images": [
-            {
-              "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/text_posts/D06_chat.jpg",
-              "alt": "LINE 群組對話截圖：大家問 okie，okie 回覆整理好的旅遊資訊"
-            }
-          ]
-        }
-      ],
-      "buffer_post_id": "6af6c9773890f6d4a9ca8106"
     },
     {
       "date_taipei": "2026-12-05",
@@ -1925,51 +1829,26 @@
     },
     {
       "date_taipei": "2026-12-06",
-      "time_taipei": "12:00",
-      "id": "applist-C6",
-      "topic": "app list",
+      "time_taipei": "10:00",
+      "id": "text-D04",
+      "topic": "do/dont list",
+      "threads_topic": "新加坡旅遊",
       "thread": [
         {
-          "text": "第一次去歐洲，手機裡一定要有這 4 個 App 🇪🇺",
-          "images": [
-            {
-              "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/app_list_v5/C6b.jpg",
-              "alt": "四個手機 App 圖示：Citymapper、FlixBus、okie、Tiqets"
-            }
-          ]
+          "text": "新加坡規矩多，我們出發前先記好「三要三不要」\n\n落地前大家都看一遍\n\n✅一要：入境卡提前填\nSG Arrival Card 我都在抵達前3天內（含抵達當天）用 ICA 官網或 MyICA App 填，免費，別用收費代辦網站。\n\n✅二要：旅伴拉個LINE群組\n我們都會把 AI 規劃工具 @okie.chat 加進群組，小販中心吃什麼直接用中文問，大家輪流付的新幣它也幫忙記帳，最後算好誰給誰多少，不用另外下載 App。\n\n✅三要：吃完自己收餐盤\n在小販中心、咖啡店吃完，要把托盤、碗盤和用過的衛生紙拿到回收處。第一次被抓會收到書面警告，再犯就是罰款。\n\n❌一不要：帶電子菸\n在新加坡持有、使用電子菸都違法，個人最高可罰 S$10,000，短期旅客再犯會被禁止再入境。\n\n❌二不要：在地鐵公車上吃喝\nMRT 上吃東西、喝飲料最高罰 S$500，2026年9月起公車上吃喝也一樣最高罰 S$500。\n\n❌三不要：帶口香糖入境\n口香糖是禁止帶進新加坡的物品（核准的醫療用口香糖除外），出發前把包包裡的先清掉。\n\n💛規矩記熟了，新加坡乾淨又好逛，玩起來很安心",
+          "images": []
         },
         {
-          "text": "1. Citymapper 🚇\n倫敦、巴黎這些大城市，地鐵公車怎麼轉都排好，快到站還會提醒你下車\n\n2. FlixBus 🚌\n便宜的跨國巴士，買票就有位子，車開到哪也看得到\n\n3. okie 🍮\n跑好幾國的行程在 LINE 群組跟它說就排好，大家都看得到！\nLINE 搜尋 @okie.chat 加好友\n\n4. Tiqets 🎟️\n博物館、景點門票在 App 買，票存手機不用印，照時段到門口掃就進去\n\n歐洲老手們，還有什麼必裝的？拜託留言 🙏",
-          "images": []
-        }
-      ],
-      "threads_topic": "歐洲旅遊",
-      "buffer_post_id": "6af6ca6a6bb977bd3df19831",
-      "note": "11/27 v4: okie in every post, less-known apps, 2x2 bigger icons, pudding icon (Paul approved)"
-    },
-    {
-      "date_taipei": "2026-12-06",
-      "time_taipei": "17:00",
-      "id": "applist-C1",
-      "topic": "app list",
-      "thread": [
-        {
-          "text": "不會韓文也能訂餐廳、叫計程車的 4 個寶藏 App 🇰🇷",
+          "text": "上次三個人去新加坡，小販中心誰付了幾塊新幣都丟給 okie 記，回台灣前一句話就算好誰該給誰👇\n\nLINE 搜尋 @okie.chat 加好友，拉進旅遊群組就能用",
           "images": [
             {
-              "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/app_list_v5/C1.jpg",
-              "alt": "四個手機 App 圖示：CatchTable、k.ride、Odii、okie"
+              "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/text_posts/D04_chat.jpg",
+              "alt": "LINE 群組對話截圖：大家問 okie，okie 回覆整理好的旅遊資訊"
             }
           ]
-        },
-        {
-          "text": "1. CatchTable 🍽️\n8,000 多家韓國餐廳，沒有韓國門號也能直接在 App 訂位\n\n2. k.ride 🚖\n綁台灣信用卡就能叫車，打中文傳訊息給司機也通！\n\n3. Odii 🎧\n韓國觀光公社做的免費繁中語音導覽，景福宮、博物館都聽得到\n\n4. okie 🍮\n餐廳訂好跟它說，叫它前一天在 LINE 群組 tag 大家提醒\nLINE 搜尋 @okie.chat 加好友\n\n去韓國還有漏掉哪個嗎？留言幫我補 👀",
-          "images": []
         }
       ],
-      "threads_topic": "韓國旅遊",
-      "buffer_post_id": "6af6c9871d6346d52a67cb48",
-      "note": "11/27 v4: okie in every post, less-known apps, 2x2 bigger icons, pudding icon (Paul approved)"
+      "buffer_post_id": "6af6c8a3ac315c828ef52191"
     },
     {
       "date_taipei": "2026-12-06",
@@ -2020,33 +1899,6 @@
     },
     {
       "date_taipei": "2026-12-07",
-      "time_taipei": "17:00",
-      "id": "chores-points-chuu",
-      "topic": "情侶家事點數（chuu 版）：叫 @okie.chat 存家務價目表，男友做完家事就跑來報到加點",
-      "thread": [
-        {
-          "text": "終於訓練男友成功🙂‍↕️\n感謝 @okie.chat 這個LINE裡的AI幫手\n真的好好玩",
-          "images": [
-            {
-              "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/chuu_travel/chores-points-chuu/01_points.jpg",
-              "alt": "LINE 兩人群組截圖：阿哲說「okie 我倒垃圾了」，okie 回「阿哲 倒垃圾 +50 點，家務點數目前累計 50 點。垃圾已被送往它該去的地方 🗑️」；阿哲說「okie 衣服晾好了」，okie 回「阿哲 晾衣服 +100 點，家務點數累計 150 點。衣服有家了，戰績也起飛 🧺」；我說你今天怎麼突然這麼勤勞，阿哲說還差 150 點就能換手搖了 我去洗碗"
-            },
-            {
-              "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/chuu_travel/chores-points-chuu/02_set.jpg",
-              "alt": "LINE 兩人群組截圖：我請 okie 存一個『家務價目表』晾衣服 100、洗碗 150、倒垃圾 50，再開一個『家務點數』，以後誰說做了表上的家務就照價目表加點、記日期、回報總點數；okie 回「存好了：家務價目表跟家務點數都開張了 🧹」「之後誰說做了表上的家務，我就幫他加點、記日期，順便公布目前戰績。」；阿哲說蛤 這什麼新制度，我說存到 300 點 我請你喝手搖"
-            }
-          ]
-        },
-        {
-          "text": "把okie加進你們的LINE群組後，跟它說\n「okie 幫我存一個『家務價目表』：晾衣服 100、洗碗 150、倒垃圾 50\n再開一個『家務點數』，以後誰說做了表上的家務，就照價目表幫他加點、記日期，回報他的總點數」",
-          "images": []
-        }
-      ],
-      "threads_topic": "同居",
-      "buffer_post_id": "6b0568690d43808098b62f08"
-    },
-    {
-      "date_taipei": "2026-12-07",
       "time_taipei": "20:00",
       "id": "yakiniku-cuts",
       "topic": "日本燒肉部位",
@@ -2093,25 +1945,6 @@
     },
     {
       "date_taipei": "2026-12-08",
-      "time_taipei": "17:00",
-      "id": "split-rant-chuu",
-      "topic": "每次出國都當會計的人：把帳單丟群組、跟 @okie.chat 說誰加點了什麼，它照品項分好（京都 十二段家 真實帳單）",
-      "thread": [
-        {
-          "text": "每次出國都在當會計的人 真的辛苦了\n\n先幫大家墊錢 墊到卡費爆掉\n吃完飯還要一個一個問誰點了什麼\n算到半夜 還被說「怎麼跟我算的不一樣」…\n\n結果這次在京都吃完牛排\n我直接把帳單丟到群組 跟AI小幫手 @okie.chat 說誰加點了什麼\n它竟然就照每個人吃的分好了😭\n\n跟朋友出國都是你在算錢的 趕快拉它進群組用起來🫶🏻",
-          "images": [
-            {
-              "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/chuu_travel/split-rant-chuu/01_split_receipt.jpg",
-              "alt": "LINE 群組截圖，6/20 週六：Chuu 傳一張京都十二段家的手寫帳單照片（4 人，¥26,600），說幫忙記帳我付，季節限定那 2000 是我跟鉛筆加點的，其他大家分；小幫手回丸太町十二段家 ¥26,600 記好了，再傳已記帳卡片：丸太町 十二段家 ¥26,600，Chuu 付，6/20（六），Chuu ¥7,150、鉛筆 ¥7,150、星球 ¥6,150、高山 ¥6,150；星球回終於不用幫你們的加點買單了"
-            }
-          ]
-        }
-      ],
-      "threads_topic": "日本旅遊",
-      "buffer_post_id": "6afc2c809efcd3b26f696bbf"
-    },
-    {
-      "date_taipei": "2026-12-08",
       "time_taipei": "20:00",
       "id": "text-K05",
       "topic": "crowd alternatives",
@@ -2132,6 +1965,30 @@
         }
       ],
       "buffer_post_id": "6af6cb333890f6d4a9cb1d9e"
+    },
+    {
+      "date_taipei": "2026-12-09",
+      "time_taipei": "12:00",
+      "id": "applist-A7",
+      "topic": "app list",
+      "thread": [
+        {
+          "text": "出國翻譯全靠這 4 個寶藏 App 🗣️",
+          "images": [
+            {
+              "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/app_list_v5/A7b.jpg",
+              "alt": "四個手機 App 圖示：VoiceTra、Kotoba、Yomiwa、okie"
+            }
+          ]
+        },
+        {
+          "text": "1. VoiceTra 🎙️\n日本政府研究單位做的，講一句直接唸出翻譯，還免費\n\n2. Kotoba ⚡\n講完大概 1 秒翻譯就出來，像身邊有個同步口譯\n\n3. Yomiwa 📖\n菜單、招牌拍下來，看不懂的日文字點一下就查，還有繁中解釋\n\n4. okie 🍮\n菜單拍照丟進 LINE 群組叫它翻，大家看完直接點\nLINE 搜尋 @okie.chat 加好友\n\n你在國外都怎麼跟人溝通？比手畫腳也算 😂",
+          "images": []
+        }
+      ],
+      "threads_topic": "旅遊",
+      "buffer_post_id": "6af6c9b0cf5e7843507facb6",
+      "note": "11/27 v4: okie in every post, less-known apps, 2x2 bigger icons, pudding icon (Paul approved)"
     },
     {
       "date_taipei": "2026-12-09",
@@ -2181,26 +2038,50 @@
     },
     {
       "date_taipei": "2026-12-10",
-      "time_taipei": "17:00",
-      "id": "split-pool-chuu",
-      "topic": "出國收公費的人：公費交給 @okie.chat 記，用公費付的烤肉照誰喝燒酒分，順便說公費還剩多少（首爾烤肉，文字對話）",
+      "time_taipei": "20:00",
+      "id": "applist-B7",
+      "topic": "app list",
       "thread": [
         {
-          "text": "出國被推去收公費的 心真的好累🥲\n\n以前每天晚上都在記帳 有人沒喝酒還要另外扣\n算到半夜 還被問「我還要補多少？」^_^⋯⋯\n\n這次去首爾吃完烤肉，跟群組裡的 @okie.chat 說用公費付\n燒酒只算有喝的人\n結果它竟然直接分好 連公費還剩多少都順便跟我說了😳\n\n每次都被推去收公費的 真的趕快用起來！",
+          "text": "帶爸媽出國，這 4 個寶藏 App 先幫他們設定好 🫶",
           "images": [
             {
-              "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/chuu_travel/split-pool-chuu/01_pool.jpg",
-              "alt": "LINE 群組截圖：早上星球問公費誰要收，高山說老樣子 Chuu，鉛筆說 ₩100,000 轉你了；Chuu 說大家都轉我了，幫忙記一下公費，每人 ₩100,000；okie 回公費記好了，目前 ₩400,000，Chuu 保管；晚上 Chuu 說幫忙記帳，烤肉 ₩142,000 用公費付，裡面燒酒 ₩24,000 是我跟高山喝的"
-            },
+              "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/app_list_v5/B7.jpg",
+              "alt": "四個手機 App 圖示：旅外安全指南、okie、健保快易通、Safety tips"
+            }
+          ]
+        },
+        {
+          "text": "1. 旅外安全指南 🛂\n護照掉了怎麼辦、駐外館處的緊急電話，這裡都查得到\n\n2. okie 🍮\n加進家族 LINE 群組，集合時間、吃藥時間都能設提醒\nLINE 搜尋 @okie.chat 加好友\n\n3. 全民健保快易通 🏥\n爸媽先在 App 裡授權，出國看醫生也能馬上查到他們平常吃什麼藥！\n\n4. Safety tips 🚨\n去日本先裝，地震速報、天氣警報直接用繁中跳通知\n\n帶爸媽出國，你還會先幫他們裝什麼？留言跟我說 🫶",
+          "images": []
+        }
+      ],
+      "threads_topic": "旅遊",
+      "buffer_post_id": "6af6cb4d3890f6d4a9cb24ac",
+      "note": "11/27 v4: okie in every post, less-known apps, 2x2 bigger icons, pudding icon (Paul approved)"
+    },
+    {
+      "date_taipei": "2026-12-11",
+      "time_taipei": "12:00",
+      "id": "text-D06",
+      "topic": "do/dont list",
+      "threads_topic": "越南旅遊",
+      "thread": [
+        {
+          "text": "峴港／胡志明出發前，我跟朋友會記好「三要三不要」\n\n這幾點我都先丟群組\n\n✅一要：出發前辦好電子簽\n台灣護照要簽證，這個我最先做：上官方 evisa.gov.vn 申請，單次入境25美元，約3–7個工作天，最長停留90天。\n\n✅二要：旅伴先拉一個 LINE 群組\n我們都會把 AI 規劃工具 @okie.chat 加進群組：越南盾一筆動輒幾十萬，誰付多少直接丟給它記，最後幫我們算好誰轉誰多少，不用另外下載 App。\n\n✅三要：過馬路慢慢走\n機車很多，先看好來車、舉手示意，用一樣的速度直直走，中途別停下也別往回退。\n\n❌一不要：上路邊攬客的車\n外交部也有提醒，路邊來路不明的攬客車別上，很容易被坑；我都用 Grab 或 Xanh SM 叫車，在 App 裡下單最安心。\n\n❌二不要：穿太露進寺廟\n會安日本橋2026年8月就有遊客因為穿太露被擋在門外；細肩帶、熱褲、透膚衣先換掉。\n\n❌三不要：帶電子菸\n越南2025年起全面禁止電子菸和加熱菸，不能買也不能帶入境，被抓到在用可罰300–500萬越南盾。\n\n💛這幾件事記好，剩下的就是放心大吃河粉了",
+          "images": []
+        },
+        {
+          "text": "上次去峴港，越南盾零多到根本算不清，全丟給 okie 記，最後它直接列好誰轉誰多少👇\n\nLINE 搜尋 @okie.chat 加好友，拉進旅遊群組就能用",
+          "images": [
             {
-              "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/chuu_travel/split-pool-chuu/02_card.jpg",
-              "alt": "LINE 群組截圖：okie 回烤肉記好了，公費還剩 ₩258,000，再傳已記帳卡片：烤肉 ₩142,000，付款 公費，10/24，Chuu ₩41,500、高山 ₩41,500、鉛筆 ₩29,500、星球 ₩29,500；鉛筆回沒喝酒的不用分燒酒 讚，星球回收公費的終於不用熬夜對帳了"
+              "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/text_posts/D06_chat.jpg",
+              "alt": "LINE 群組對話截圖：大家問 okie，okie 回覆整理好的旅遊資訊"
             }
           ]
         }
       ],
-      "threads_topic": "韓國旅遊",
-      "buffer_post_id": "6afc2c81b587675a0d11975a"
+      "buffer_post_id": "6af6c9773890f6d4a9ca8106"
     },
     {
       "date_taipei": "2026-12-11",
@@ -2231,26 +2112,27 @@
     },
     {
       "date_taipei": "2026-12-12",
-      "time_taipei": "17:00",
-      "id": "text-T02",
-      "topic": "text list",
+      "time_taipei": "10:00",
+      "id": "applist-C6",
+      "topic": "app list",
       "thread": [
         {
-          "text": "跟朋友去大阪自由行，我們不再這樣排了\n\n每次排大阪行程，我最在意的就是少走回頭路\n\n❌ 梅田、難波來回跑\n✅ 我都照區域排：北區（梅田、中之島）一天，南區（難波、道頓堀、新世界）一天\n\n❌ 到了USJ才想說要進任天堂區\n✅ 人多的日子要用官方APP領整理券（免費的入區時段券），發完改抽選；想確定能進，我會先買入場確約券（保證能進區的票）\n\n❌ 去奈良搭JR\n✅ 近鐵大阪難波→近鐵奈良最快約35分，出站走5分鐘到奈良公園（JR奈良站要走約15分）\n\n❌ 去京都一律到京都站\n✅ 要逛祇園、河原町，真心推阪急大阪梅田→京都河原町約43分、410円，下車就是市中心\n\n❌ 京都奈良塞同一天\n✅ 各排一天，或奈良半天、晚上回難波吃\n\n🚀 我都是丟給 LINE 群組裡的 AI 規劃工具 @okie.chat 排順路線，用法放留言～",
-          "images": []
-        },
-        {
-          "text": "LINE 搜尋 @okie.chat 加好友，拉進旅遊群組就能用",
+          "text": "第一次去歐洲，手機裡一定要有這 4 個 App 🇪🇺",
           "images": [
             {
-              "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/text_posts/T02_chat.jpg",
-              "alt": "LINE 群組對話截圖：大家問 okie，okie 回覆整理好的旅遊資訊"
+              "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/app_list_v5/C6b.jpg",
+              "alt": "四個手機 App 圖示：Citymapper、FlixBus、okie、Tiqets"
             }
           ]
+        },
+        {
+          "text": "1. Citymapper 🚇\n倫敦、巴黎這些大城市，地鐵公車怎麼轉都排好，快到站還會提醒你下車\n\n2. FlixBus 🚌\n便宜的跨國巴士，買票就有位子，車開到哪也看得到\n\n3. okie 🍮\n跑好幾國的行程在 LINE 群組跟它說就排好，大家都看得到！\nLINE 搜尋 @okie.chat 加好友\n\n4. Tiqets 🎟️\n博物館、景點門票在 App 買，票存手機不用印，照時段到門口掃就進去\n\n歐洲老手們，還有什麼必裝的？拜託留言 🙏",
+          "images": []
         }
       ],
-      "threads_topic": "大阪",
-      "buffer_post_id": "6af6c9993890f6d4a9ca8c5f"
+      "threads_topic": "歐洲旅遊",
+      "buffer_post_id": "6af6ca6a6bb977bd3df19831",
+      "note": "11/27 v4: okie in every post, less-known apps, 2x2 bigger icons, pudding icon (Paul approved)"
     },
     {
       "date_taipei": "2026-12-12",
@@ -2274,6 +2156,30 @@
       ],
       "threads_topic": "便宜機票",
       "buffer_post_id": "6b0d9b001870f39419bb18e4"
+    },
+    {
+      "date_taipei": "2026-12-13",
+      "time_taipei": "10:00",
+      "id": "applist-C1",
+      "topic": "app list",
+      "thread": [
+        {
+          "text": "不會韓文也能訂餐廳、叫計程車的 4 個寶藏 App 🇰🇷",
+          "images": [
+            {
+              "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/app_list_v5/C1.jpg",
+              "alt": "四個手機 App 圖示：CatchTable、k.ride、Odii、okie"
+            }
+          ]
+        },
+        {
+          "text": "1. CatchTable 🍽️\n8,000 多家韓國餐廳，沒有韓國門號也能直接在 App 訂位\n\n2. k.ride 🚖\n綁台灣信用卡就能叫車，打中文傳訊息給司機也通！\n\n3. Odii 🎧\n韓國觀光公社做的免費繁中語音導覽，景福宮、博物館都聽得到\n\n4. okie 🍮\n餐廳訂好跟它說，叫它前一天在 LINE 群組 tag 大家提醒\nLINE 搜尋 @okie.chat 加好友\n\n去韓國還有漏掉哪個嗎？留言幫我補 👀",
+          "images": []
+        }
+      ],
+      "threads_topic": "韓國旅遊",
+      "buffer_post_id": "6af6c9871d6346d52a67cb48",
+      "note": "11/27 v4: okie in every post, less-known apps, 2x2 bigger icons, pudding icon (Paul approved)"
     },
     {
       "date_taipei": "2026-12-13",
@@ -2320,6 +2226,98 @@
       ],
       "threads_topic": "便宜機票",
       "buffer_post_id": "6b0d9b0ff261fbd5e945edce"
+    },
+    {
+      "date_taipei": "2026-12-14",
+      "time_taipei": "20:00",
+      "id": "chores-points-chuu",
+      "topic": "情侶家事點數（chuu 版）：叫 @okie.chat 存家務價目表，男友做完家事就跑來報到加點",
+      "thread": [
+        {
+          "text": "終於訓練男友成功🙂‍↕️\n感謝 @okie.chat 這個LINE裡的AI幫手\n真的好好玩",
+          "images": [
+            {
+              "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/chuu_travel/chores-points-chuu/01_points.jpg",
+              "alt": "LINE 兩人群組截圖：阿哲說「okie 我倒垃圾了」，okie 回「阿哲 倒垃圾 +50 點，家務點數目前累計 50 點。垃圾已被送往它該去的地方 🗑️」；阿哲說「okie 衣服晾好了」，okie 回「阿哲 晾衣服 +100 點，家務點數累計 150 點。衣服有家了，戰績也起飛 🧺」；我說你今天怎麼突然這麼勤勞，阿哲說還差 150 點就能換手搖了 我去洗碗"
+            },
+            {
+              "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/chuu_travel/chores-points-chuu/02_set.jpg",
+              "alt": "LINE 兩人群組截圖：我請 okie 存一個『家務價目表』晾衣服 100、洗碗 150、倒垃圾 50，再開一個『家務點數』，以後誰說做了表上的家務就照價目表加點、記日期、回報總點數；okie 回「存好了：家務價目表跟家務點數都開張了 🧹」「之後誰說做了表上的家務，我就幫他加點、記日期，順便公布目前戰績。」；阿哲說蛤 這什麼新制度，我說存到 300 點 我請你喝手搖"
+            }
+          ]
+        },
+        {
+          "text": "把okie加進你們的LINE群組後，跟它說\n「okie 幫我存一個『家務價目表』：晾衣服 100、洗碗 150、倒垃圾 50\n再開一個『家務點數』，以後誰說做了表上的家務，就照價目表幫他加點、記日期，回報他的總點數」",
+          "images": []
+        }
+      ],
+      "threads_topic": "同居",
+      "buffer_post_id": "6b0568690d43808098b62f08"
+    },
+    {
+      "date_taipei": "2026-12-15",
+      "time_taipei": "12:00",
+      "id": "split-rant-chuu",
+      "topic": "每次出國都當會計的人：把帳單丟群組、跟 @okie.chat 說誰加點了什麼，它照品項分好（京都 十二段家 真實帳單）",
+      "thread": [
+        {
+          "text": "每次出國都在當會計的人 真的辛苦了\n\n先幫大家墊錢 墊到卡費爆掉\n吃完飯還要一個一個問誰點了什麼\n算到半夜 還被說「怎麼跟我算的不一樣」…\n\n結果這次在京都吃完牛排\n我直接把帳單丟到群組 跟AI小幫手 @okie.chat 說誰加點了什麼\n它竟然就照每個人吃的分好了😭\n\n跟朋友出國都是你在算錢的 趕快拉它進群組用起來🫶🏻",
+          "images": [
+            {
+              "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/chuu_travel/split-rant-chuu/01_split_receipt.jpg",
+              "alt": "LINE 群組截圖，6/20 週六：Chuu 傳一張京都十二段家的手寫帳單照片（4 人，¥26,600），說幫忙記帳我付，季節限定那 2000 是我跟鉛筆加點的，其他大家分；小幫手回丸太町十二段家 ¥26,600 記好了，再傳已記帳卡片：丸太町 十二段家 ¥26,600，Chuu 付，6/20（六），Chuu ¥7,150、鉛筆 ¥7,150、星球 ¥6,150、高山 ¥6,150；星球回終於不用幫你們的加點買單了"
+            }
+          ]
+        }
+      ],
+      "threads_topic": "日本旅遊",
+      "buffer_post_id": "6afc2c809efcd3b26f696bbf"
+    },
+    {
+      "date_taipei": "2026-12-15",
+      "time_taipei": "20:00",
+      "id": "text-T02",
+      "topic": "text list",
+      "thread": [
+        {
+          "text": "跟朋友去大阪自由行，我們不再這樣排了\n\n每次排大阪行程，我最在意的就是少走回頭路\n\n❌ 梅田、難波來回跑\n✅ 我都照區域排：北區（梅田、中之島）一天，南區（難波、道頓堀、新世界）一天\n\n❌ 到了USJ才想說要進任天堂區\n✅ 人多的日子要用官方APP領整理券（免費的入區時段券），發完改抽選；想確定能進，我會先買入場確約券（保證能進區的票）\n\n❌ 去奈良搭JR\n✅ 近鐵大阪難波→近鐵奈良最快約35分，出站走5分鐘到奈良公園（JR奈良站要走約15分）\n\n❌ 去京都一律到京都站\n✅ 要逛祇園、河原町，真心推阪急大阪梅田→京都河原町約43分、410円，下車就是市中心\n\n❌ 京都奈良塞同一天\n✅ 各排一天，或奈良半天、晚上回難波吃\n\n🚀 我都是丟給 LINE 群組裡的 AI 規劃工具 @okie.chat 排順路線，用法放留言～",
+          "images": []
+        },
+        {
+          "text": "LINE 搜尋 @okie.chat 加好友，拉進旅遊群組就能用",
+          "images": [
+            {
+              "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/text_posts/T02_chat.jpg",
+              "alt": "LINE 群組對話截圖：大家問 okie，okie 回覆整理好的旅遊資訊"
+            }
+          ]
+        }
+      ],
+      "threads_topic": "大阪",
+      "buffer_post_id": "6af6c9993890f6d4a9ca8c5f"
+    },
+    {
+      "date_taipei": "2026-12-16",
+      "time_taipei": "12:00",
+      "id": "split-pool-chuu",
+      "topic": "出國收公費的人：公費交給 @okie.chat 記，用公費付的烤肉照誰喝燒酒分，順便說公費還剩多少（首爾烤肉，文字對話）",
+      "thread": [
+        {
+          "text": "出國被推去收公費的 心真的好累🥲\n\n以前每天晚上都在記帳 有人沒喝酒還要另外扣\n算到半夜 還被問「我還要補多少？」^_^⋯⋯\n\n這次去首爾吃完烤肉，跟群組裡的 @okie.chat 說用公費付\n燒酒只算有喝的人\n結果它竟然直接分好 連公費還剩多少都順便跟我說了😳\n\n每次都被推去收公費的 真的趕快用起來！",
+          "images": [
+            {
+              "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/chuu_travel/split-pool-chuu/01_pool.jpg",
+              "alt": "LINE 群組截圖：早上星球問公費誰要收，高山說老樣子 Chuu，鉛筆說 ₩100,000 轉你了；Chuu 說大家都轉我了，幫忙記一下公費，每人 ₩100,000；okie 回公費記好了，目前 ₩400,000，Chuu 保管；晚上 Chuu 說幫忙記帳，烤肉 ₩142,000 用公費付，裡面燒酒 ₩24,000 是我跟高山喝的"
+            },
+            {
+              "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/chuu_travel/split-pool-chuu/02_card.jpg",
+              "alt": "LINE 群組截圖：okie 回烤肉記好了，公費還剩 ₩258,000，再傳已記帳卡片：烤肉 ₩142,000，付款 公費，10/24，Chuu ₩41,500、高山 ₩41,500、鉛筆 ₩29,500、星球 ₩29,500；鉛筆回沒喝酒的不用分燒酒 讚，星球回收公費的終於不用熬夜對帳了"
+            }
+          ]
+        }
+      ],
+      "threads_topic": "韓國旅遊",
+      "buffer_post_id": "6afc2c81b587675a0d11975a"
     }
   ]
 }

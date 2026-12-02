@@ -1019,6 +1019,23 @@
    "buffer_post_id": "6b0d9b6ff261fbd5e94623ee"
   },
   {
+   "date_taipei": "2026-12-12",
+   "time_taipei": "17:00",
+   "id": "menu-tanpin-fly",
+   "topic": "沖繩旅遊",
+   "text": "去日本吃定食的 先看菜單最下面這行🤫\n\n那天在沖繩 點了握壽司又想各點一份定食\n菜單整張手寫 完全看不懂\n只好拍下來 問LINE裡的AI小幫手 @okie.chat 怎麼點\n它說最下面有一行小字\n「所有定食減¥200可以改單品」\n\n反正有握壽司了 不用再多一碗白飯\n兩份都改單品 兩個人直接少付¥400\n大概台幣84塊 夠再點一貫壽司😂\n\n不是每家都有 但點之前看一眼最下面 真的不虧",
+   "images": [
+    {
+     "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/fly_kiam/menu-tanpin-fly/01_menu.jpg",
+     "alt": "沖繩那霸海鮮食堂的手寫午餐菜單實拍，全日文：県産！カツオ刺定食 ¥1,280、チヌマン煮付定食 ¥1,180，最下面小字「※全ての定食は、+380円でお刺身付に -200円で単品にできます」"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/fly_kiam/menu-tanpin-fly/02_chat.jpg",
+     "alt": "LINE 群組截圖：傳菜單照片，說我們有點握壽司，再各點カツオ跟チヌマン那兩個定食怎麼點比較省；okie 回：菜單最下面小字-200円で単品にできます，意思是定食減¥200可以改單品，通常就是不附白飯跟味噌湯；カツオ刺定食 生鰹魚 ¥1,080、チヌマン煮付定食 燉魚 ¥980（原本 ¥1,280、¥1,180），兩份少¥400，點的時候說単品で，順便跟店員確認這兩個也適用"
+    }
+   ]
+  },
+  {
    "date_taipei": "2026-12-13",
    "time_taipei": "17:00",
    "id": "fare-early-f5",

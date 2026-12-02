@@ -1899,6 +1899,32 @@
     },
     {
       "date_taipei": "2026-12-07",
+      "time_taipei": "17:00",
+      "id": "menu-izakaya-chuu",
+      "topic": "居酒屋門口黑板拍給群組的 @okie.chat 翻譯（標出馬刺し是生馬肉），大家各打一行要吃什麼，它統計好附日文，拿給店員看",
+      "thread": [
+        {
+          "text": "在日本居酒屋 差點幫全桌點了生馬肉😂\n\n門口黑板寫滿「本日のオススメ」\n大家盯著看半天 沒一個看得懂\n我拍照丟群組 叫LINE裡的AI小幫手 @okie.chat 翻譯\n它說「馬刺」是生的馬肉\n朋友當場說他不要 我笑死\n\n最後大家在群組各打一句要吃什麼\n它整理成日文 我拿手機給店員看就點完了\n\n每次出國都被推去點菜的 真的趕快用起來！",
+          "images": [
+            {
+              "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/chuu_travel/menu-izakaya-chuu/01_board.jpg",
+              "alt": "日本居酒屋門口的黑板實拍：本日のオススメ！真がき ¥880、貝刺3種盛 ¥990（赤 つぶ ほっき）、馬刺3種盛 ¥1,650（赤身 たてがみ ロース）、カニクリームコロッケ ¥580、とろたく ¥550、飲み放題 生ビールOK ¥2,000"
+            },
+            {
+              "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/chuu_travel/menu-izakaya-chuu/02_translate.jpg",
+              "alt": "LINE 群組截圖：傳黑板照片說翻譯一下；okie 回：真がき牡蠣 ¥880、貝刺3種盛貝類生魚片三拼 ¥990、⚠️馬刺3種盛生馬肉三拼 ¥1,650、カニクリームコロッケ蟹肉奶油可樂餅 ¥580、とろたく鮪魚泥拌醃蘿蔔 ¥550、飲み放題喝到飽有生啤酒時間黑板沒寫 ¥2,000；鉛筆回生馬肉我不要"
+            },
+            {
+              "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/chuu_travel/menu-izakaya-chuu/03_order.jpg",
+              "alt": "LINE 群組截圖：星球要牡蠣＋可樂餅、鉛筆可樂餅＋鮪魚那個、高山喝到飽就好、我要貝類三拼＋喝到飽，叫 okie 統計；okie 回日文點單：真がき×1、カニクリームコロッケ×2、とろたく×1、貝刺3種盛×1、飲み放題×2，一共 ¥7,580，小菜費另計，有些店喝到飽要全桌一起點先問店員"
+            }
+          ]
+        }
+      ],
+      "threads_topic": "日本旅遊"
+    },
+    {
+      "date_taipei": "2026-12-07",
       "time_taipei": "20:00",
       "id": "yakiniku-cuts",
       "topic": "日本燒肉部位",
@@ -2082,6 +2108,28 @@
         }
       ],
       "buffer_post_id": "6af6c9773890f6d4a9ca8106"
+    },
+    {
+      "date_taipei": "2026-12-11",
+      "time_taipei": "17:00",
+      "id": "menu-burger-chuu",
+      "topic": "韓國老派漢堡店價目牌全韓文，拍給 @okie.chat 才發現 애그、더블、치즈、치킨 都是英文用韓文拼的",
+      "thread": [
+        {
+          "text": "韓國漢堡店菜單寫「애그 햄버거」 你猜是什麼口味？😂\n\n跟朋友經過一間超有年代感的漢堡店\n牆上價目牌只有韓文 大家看半天\n我拍下來丟到群組 讓LINE裡的AI小幫手 @okie.chat 解謎\n\n答案是 egg 蛋堡🥚\n除了불고기是韓式烤肉\n其他像더블是double、치즈是cheese、치킨是chicken\n全都是英文 用韓文拼出來而已\n\n下次看不懂韓文菜單 先念念看！",
+          "images": [
+            {
+              "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/chuu_travel/menu-burger-chuu/01_board.jpg",
+              "alt": "韓國老派漢堡店牆上價目牌實拍：불고기 햄버거 6,000、더블 햄버거 5,500、애그 햄버거 5,000、치즈 햄버거 5,000、치킨 햄버거 4,500、애그,치즈 햄버거 5,500"
+            },
+            {
+              "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/chuu_travel/menu-burger-chuu/02_chat.jpg",
+              "alt": "LINE 群組截圖：傳價目牌照片，鉛筆說這間好有感覺但完全看不懂，我問這幾個漢堡差在哪；okie 回：除了불고기是韓文其他都是英文用韓文拼出來，햄버거＝hamburger，불고기韓式烤肉 ₩6,000、더블 double雙層 ₩5,500、애그 egg蛋 ₩5,000、치즈 cheese起司 ₩5,000、치킨 chicken雞肉 ₩4,500、애그,치즈 蛋＋起司 ₩5,500"
+            }
+          ]
+        }
+      ],
+      "threads_topic": "韓國旅遊"
     },
     {
       "date_taipei": "2026-12-11",
@@ -2318,6 +2366,28 @@
       ],
       "threads_topic": "韓國旅遊",
       "buffer_post_id": "6afc2c81b587675a0d11975a"
+    },
+    {
+      "date_taipei": "2026-12-17",
+      "time_taipei": "17:00",
+      "id": "menu-awamori-chuu",
+      "topic": "在那霸第一次喝泡盛，酒單十幾支看不懂，拍給 @okie.chat，它從酒單上的說明挑（酒單自己寫新手推薦的那支），提醒中午只能加冰／水／蘇打",
+      "thread": [
+        {
+          "text": "第一次喝泡盛別亂點 酒單上其實寫了哪支給新手🍶\n\n中午在那霸吃壽司 朋友說來沖繩一定要喝泡盛\n酒單十幾支 每支下面都有一行日文小字\n我把酒單拍下來 丟給LINE裡的AI小幫手 @okie.chat\n\n它說其中一支下面就寫著「新手也推薦」\n還提醒這間中午只能加冰 加水 加蘇打\n店家另一頁還寫午餐喝酒不要超過1小時😂\n\n想喝泡盛又怕踩雷的 拍酒單問它最快",
+          "images": [
+            {
+              "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/chuu_travel/menu-awamori-chuu/01_list.jpg",
+              "alt": "那霸壽司食堂的泡盛酒單實拍：※ランチタイムの泡盛、焼酎のご注文は（ロック・水割り・ソーダ割り）のみ，残波白25度 650円（715税込）、久米仙ブラウン 450円（495税込）フルーティーで初心者にもおすすめ、菊乃露AKARI 450円（495税込）炭酸割りがおすすめ等十幾支"
+            },
+            {
+              "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/chuu_travel/menu-awamori-chuu/02_chat.jpg",
+              "alt": "LINE 群組截圖：傳酒單照片，星球說來沖繩一定要喝泡盛，我問第一次喝要點哪支怎麼喝；okie 回：久米仙ブラウン 新手推薦 ¥495、菊乃露AKARI 推薦加蘇打 ¥495、残波白25度 果香型 ¥715，這間中午只能點ロック、水割り、ソーダ割り，泡盛大多25–30度，第一次選ソーダ割り比較好入口"
+            }
+          ]
+        }
+      ],
+      "threads_topic": "沖繩旅遊"
     }
   ]
 }

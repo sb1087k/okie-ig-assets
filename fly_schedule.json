@@ -918,6 +918,30 @@
    "buffer_post_id": "6b0d9b2c519a8704499a4518"
   },
   {
+   "date_taipei": "2026-12-03",
+   "time_taipei": "21:00",
+   "id": "fare-proof-oka-01",
+   "topic": "便宜機票",
+   "text": "想去日本玩的人注意！\n台北飛沖繩來回 4,315 會不會太扯？😳\n\n我不想每天自己刷機票，用 AI 幫忙盯，LINE 裡就可以用\n只要加好友後跟它說「（你希望的去回日期、地點），幫我盯，降價跟我說」",
+   "images": [
+    {
+     "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/fly_kiam/fare-proof-oka-01/01_google.jpg",
+     "alt": "Google 航班截圖：來回、1 位、經濟艙，臺北市 TPE → 沖繩市 OKA，1月5日週二去、1月9日週六回；最低價格 $4,315 起，「目前的價格較低」；第一個航班台灣虎航直達，下午6:20 TPE → 晚上8:40 OKA，$4,315 來回票價"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/fly_kiam/fare-proof-oka-01/02_watch.jpg",
+     "alt": "LINE 對話示意：11/18 下午我傳「@okie 1/5去1/9回，台北飛沖繩，幫我盯，降價跟我說」，小幫手回幫你盯台北⇄沖繩 1/5（二）→ 1/9（六）（1 人，1/5（二）去、1/9（六）回），現在最便宜每人約 NT$5,590，價格明顯降下來就通知，沒算托運、先盯到 12/18，附「機票價格追蹤」卡"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/fly_kiam/fare-proof-oka-01/03_alert.jpg",
+     "alt": "LINE 對話示意：12/2 下午 1:54 小幫手通知台北⇄沖繩 1/5–1/9 降到每人 NT$4,315，比設的時候少了 NT$1,275，附價格卡（現在每人 NT$4,315、開始盯的時候 NT$5,590）；我回「來回四千多 也太扯」"
+    }
+   ],
+   "replies": [
+    "盯票 AI 連結：https://okie.chat/line?utm_source=threads.fly\n\n購票連結在這：\nhttps://www.google.com/travel/flights?q=Flights%20from%20TPE%20to%20OKA%20on%202027-01-05%20through%202027-01-09&curr=TWD&hl=zh-TW\n\n（虎航直飛、沒含托運行李；12/2 查的價格，隨時會變）"
+   ]
+  },
+  {
    "date_taipei": "2026-12-05",
    "time_taipei": "17:00",
    "id": "fare-lny-f1",

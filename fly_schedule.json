@@ -893,36 +893,9 @@
   {
    "date_taipei": "2026-12-02",
    "time_taipei": "21:00",
-   "id": "age-travel-fly",
-   "topic": "出國旅遊",
-   "text": "《24歲出國 vs 30歲出國》\n\n24歲出國\n1. 看到特價機票 想都沒想就刷下去\n2. 行程塞滿 每天累到像在當兵\n3. 誰先墊錢誰倒楣 回國算到吵架\n4. 難得出國 買到行李箱關不起來\n\n那時候出國都在衝\n衝到回國\n信用卡帳單比機票還嚇人\n\n30歲出國\n1. 機票先比價比一輪 確定假請得到再買\n2. 一天排兩個點就好 剩下慢慢晃\n3. 誰付了什麼都丟群組 回來直接看誰轉給誰\n4. 錢可以花 但要花在記得住的地方",
-   "images": [],
-   "buffer_post_id": "6b080dcb2c18150e1046d422"
-  },
-  {
-   "date_taipei": "2026-12-03",
-   "time_taipei": "12:00",
-   "id": "fare-khh-f7",
-   "topic": "便宜機票",
-   "text": "原來從高雄飛香港，一個人來回少 4,146\n\n我住高雄，以前出國都搭高鐵到桃園\n這次查 12/23 去香港玩5天\n同一家廉航，兩邊都是直飛\n結果高雄出發機票就比較便宜，還不用搭高鐵上去\n\n現在都直接在 LINE 問 @okie.chat\n「12/23去12/27回，台北或高雄飛香港，哪邊便宜？」\n\n住南部的 訂之前真的要比一下高雄出發！",
-   "images": [
-    {
-     "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/fly_kiam/fare-khh-f7/01_saved.jpg",
-     "alt": "奶油色整理卡：南部出發飛香港玩 5 天，12/23 出發、同一家廉航直飛，每人來回 桃園出發＋高鐵 NT$10,507（機票 7,847＋高鐵來回 2,660）、高雄出發 NT$6,361（小港機場），✅ 每人省 NT$4,146"
-    },
-    {
-     "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/fly_kiam/fare-khh-f7/02_ask.jpg",
-     "alt": "LINE 對話示意：11/30 我問「@okie 12/23去12/27回，台北或高雄飛香港，哪邊便宜？」，小幫手回高雄出發比較便宜每人 NT$6,361，台北出發每人 NT$7,847，兩邊都是直飛，附比價卡：高雄 → 香港 NT$6,361、台北 → 香港 NT$7,847"
-    }
-   ],
-   "buffer_post_id": "6b0d9b2c519a8704499a4518"
-  },
-  {
-   "date_taipei": "2026-12-03",
-   "time_taipei": "21:00",
    "id": "fare-proof-oka-01",
    "topic": "便宜機票",
-   "text": "想去日本玩的人注意！\n台北飛沖繩來回 4,315 會不會太扯？😳\n\n我不想每天自己刷機票，用 AI 幫忙盯，LINE 裡就可以用\n只要加好友後跟它說「（你希望的去回日期、地點），幫我盯，降價跟我說」",
+   "text": "🇯🇵 1月要去沖繩的注意！\n盯了兩週 台北飛沖繩終於跌到4開頭「來回」‼️\n虎航直飛 4,315 一開始還要 5,590😳\n\n我是丟給 LINE 裡的 AI 盯，加好友跟它說\n「1/5去1/9回 台北飛沖繩 幫我盯 降價跟我說」\n降了它會自己跳通知 不用每天刷",
    "images": [
     {
      "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/fly_kiam/fare-proof-oka-01/01_google.jpg",
@@ -943,11 +916,29 @@
    "buffer_post_id": "6b0fd53a88d9be09f5d68abd"
   },
   {
+   "date_taipei": "2026-12-03",
+   "time_taipei": "12:00",
+   "id": "fare-khh-f7",
+   "topic": "便宜機票",
+   "text": "原來從高雄飛香港，一個人來回少 4,146\n\n我住高雄，以前出國都搭高鐵到桃園\n這次查 12/23 去香港玩5天\n同一家廉航，兩邊都是直飛\n結果高雄出發機票就比較便宜，還不用搭高鐵上去\n\n現在都直接在 LINE 問 @okie.chat\n「12/23去12/27回，台北或高雄飛香港，哪邊便宜？」\n\n住南部的 訂之前真的要比一下高雄出發！",
+   "images": [
+    {
+     "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/fly_kiam/fare-khh-f7/01_saved.jpg",
+     "alt": "奶油色整理卡：南部出發飛香港玩 5 天，12/23 出發、同一家廉航直飛，每人來回 桃園出發＋高鐵 NT$10,507（機票 7,847＋高鐵來回 2,660）、高雄出發 NT$6,361（小港機場），✅ 每人省 NT$4,146"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/fly_kiam/fare-khh-f7/02_ask.jpg",
+     "alt": "LINE 對話示意：11/30 我問「@okie 12/23去12/27回，台北或高雄飛香港，哪邊便宜？」，小幫手回高雄出發比較便宜每人 NT$6,361，台北出發每人 NT$7,847，兩邊都是直飛，附比價卡：高雄 → 香港 NT$6,361、台北 → 香港 NT$7,847"
+    }
+   ],
+   "buffer_post_id": "6b0d9b2c519a8704499a4518"
+  },
+  {
    "date_taipei": "2026-12-04",
    "time_taipei": "21:00",
    "id": "fare-proof-osa-02",
    "topic": "便宜機票",
-   "text": "想去日本玩的人注意！\n台北飛大阪來回 6,958 會不會太扯？😳\n\n我不想每天自己刷機票，用 AI 幫忙盯，LINE 裡就可以用\n只要加好友後跟它說「（你希望的去回日期、地點），幫我盯，降價跟我說」",
+   "text": "誰說臨時買機票一定貴？😳\n下週二出發 台北飛大阪來回 6,958\n比我兩週前查的還少 1,163\n\n11月叫 LINE 裡的 AI 幫我盯，這週直接跳降價通知\n想試的加好友，跟它說「（日期、地點），幫我盯」就好",
    "images": [
     {
      "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/fly_kiam/fare-proof-osa-02/01_google.jpg",
@@ -990,7 +981,7 @@
    "time_taipei": "21:00",
    "id": "fare-proof-sel-03",
    "topic": "便宜機票",
-   "text": "想去韓國玩的人注意！\n台北飛首爾來回 5,729 會不會太扯？😳\n\n我不想每天自己刷機票，用 AI 幫忙盯，LINE 裡就可以用\n只要加好友後跟它說「（你希望的去回日期、地點），幫我盯，降價跟我說」",
+   "text": "4月想去首爾的先看這個🇰🇷\n週一去週五回 虎航直飛 來回才 5,729\n\n我直接問 LINE 裡的 AI\n「4月想去首爾玩5天，哪天出發最便宜？」\n它整個月翻一遍 挑了這組給我\n晚上 8 點飛、11 點半到，下班直接衝機場剛好",
    "images": [
     {
      "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/fly_kiam/fare-proof-sel-03/01_google.jpg",

@@ -1712,6 +1712,28 @@
     },
     {
       "date_taipei": "2026-12-03",
+      "time_taipei": "17:00",
+      "id": "fare-halved-kmj",
+      "topic": "盯價真實案例：跨年台中飛熊本 25,057→12,041，當天就訂",
+      "thread": [
+        {
+          "text": "跟朋友一起蹲跨年飛熊本的機票\n原本每人還要 25,000 多\n某天早上 LINE 突然跳出 12,041\n群組直接沒人敢講話 先訂再說🤣\n\n我們看的是星宇台中直飛熊本\n之前在群組叫LINE裡的AI小幫手 @okie.chat 幫我們盯\n盯了一個禮拜都沒什麼動\n結果那天早上直接砍一半\n\n中午大家就訂好了\n現在群組只剩在吵要先吃馬肉還是熊本拉麵😂",
+          "images": [
+            {
+              "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/chuu_travel/fare-halved-kmj/01_alert.jpg",
+              "alt": "LINE 群組對話示意：早上 6:28 小幫手通知台中⇄熊本 12/29–1/2（4 人）降到每人 NT$12,041，比設的時候少了 NT$13,016；朋友回「？？？？」「一萬二？？我沒看錯吧」「先不要講話 先訂」，中午 12:56 說 4 張都訂好了"
+            },
+            {
+              "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/chuu_travel/fare-halved-kmj/02_setup.jpg",
+              "alt": "LINE 群組對話示意：一週前朋友說跨年飛熊本一個人要兩萬五，請小幫手盯台中飛熊本 12/29 去 1/2 回 4 個人，它回現在每人約 NT$25,057、價格明顯降下來就在群組通知，附機票價格追蹤卡"
+            }
+          ]
+        }
+      ],
+      "threads_topic": "便宜機票"
+    },
+    {
+      "date_taipei": "2026-12-03",
       "time_taipei": "20:00",
       "id": "text-T14",
       "topic": "text list",

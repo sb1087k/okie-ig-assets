@@ -1921,7 +1921,8 @@
           ]
         }
       ],
-      "threads_topic": "日本旅遊"
+      "threads_topic": "日本旅遊",
+      "buffer_post_id": "6b0fd4e3e9d5f2ddc40ac5de"
     },
     {
       "date_taipei": "2026-12-07",
@@ -2129,7 +2130,8 @@
           ]
         }
       ],
-      "threads_topic": "韓國旅遊"
+      "threads_topic": "韓國旅遊",
+      "buffer_post_id": "6b0fd4e988d9be09f5d66ca0"
     },
     {
       "date_taipei": "2026-12-11",
@@ -2387,7 +2389,8 @@
           ]
         }
       ],
-      "threads_topic": "沖繩旅遊"
+      "threads_topic": "沖繩旅遊",
+      "buffer_post_id": "6b0fd4eff9cba2d54a8b4e18"
     }
   ]
 }

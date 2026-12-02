@@ -943,6 +943,30 @@
    "buffer_post_id": "6b0fd53a88d9be09f5d68abd"
   },
   {
+   "date_taipei": "2026-12-04",
+   "time_taipei": "21:00",
+   "id": "fare-proof-osa-02",
+   "topic": "便宜機票",
+   "text": "想去日本玩的人注意！\n台北飛大阪來回 6,958 會不會太扯？😳\n\n我不想每天自己刷機票，用 AI 幫忙盯，LINE 裡就可以用\n只要加好友後跟它說「（你希望的去回日期、地點），幫我盯，降價跟我說」",
+   "images": [
+    {
+     "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/fly_kiam/fare-proof-osa-02/01_google.jpg",
+     "alt": "Google 航班截圖：來回、1 位、經濟艙，臺北市 TPE → 大阪市，12月8日週二去、12月12日週六回；最低價格 $6,958 起，「目前的價格較低」；第一個航班泰國獅航直達，上午9:00 TPE → 中午12:20 KIX，$6,958 來回票價，標示分段購票"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/fly_kiam/fare-proof-osa-02/02_watch.jpg",
+     "alt": "LINE 對話示意：11/21 上午我傳「@okie 12/8去12/12回，台北飛大阪，幫我盯，降價跟我說」，小幫手回幫你盯台北⇄大阪 12/8–12/12（1 人），12/8（二）去、12/12（六）回，現在最便宜每人約 NT$8,121，價格明顯降下來就通知，沒算托運、先盯到 12/8 出發，附「機票價格追蹤」卡"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/fly_kiam/fare-proof-osa-02/03_alert.jpg",
+     "alt": "LINE 對話示意：12/2 下午 4:52 小幫手通知台北⇄大阪 12/8–12/12 降到每人 NT$6,958，比設的時候少了 NT$1,163，附價格卡（現在每人 NT$6,958、開始盯的時候 NT$8,121）；我回「大阪來回不到七千 直接訂😳」"
+    }
+   ],
+   "replies": [
+    "盯票 AI 連結：https://okie.chat/line?utm_source=threads.fly\n\n購票連結在這：\nhttps://www.google.com/travel/flights?q=Flights%20from%20TPE%20to%20OSA%20on%202026-12-08%20through%202026-12-12&curr=TWD&hl=zh-TW\n\n（去程泰國獅航直飛、去回要分開訂、沒含托運行李；12/2 查的價格，隨時會變）"
+   ]
+  },
+  {
    "date_taipei": "2026-12-05",
    "time_taipei": "17:00",
    "id": "fare-lny-f1",
@@ -959,6 +983,26 @@
     }
    ],
    "buffer_post_id": "6b0d9b3aa75f12a6cbe59bb9"
+  },
+  {
+   "date_taipei": "2026-12-05",
+   "time_taipei": "21:00",
+   "id": "fare-proof-sel-03",
+   "topic": "便宜機票",
+   "text": "想去韓國玩的人注意！\n台北飛首爾來回 5,729 會不會太扯？😳\n\n我不想每天自己刷機票，用 AI 幫忙盯，LINE 裡就可以用\n只要加好友後跟它說「（你希望的去回日期、地點），幫我盯，降價跟我說」",
+   "images": [
+    {
+     "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/fly_kiam/fare-proof-sel-03/01_google.jpg",
+     "alt": "Google 航班截圖：來回、1 位、經濟艙，臺北市 TPE → 首爾，4月12日週一去、4月16日週五回；最低價格 $5,729 起，「目前的價格一般」；第一個航班台灣虎航直達，晚上8:00 TPE → 晚上11:30 ICN，$5,729 來回票價"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/fly_kiam/fare-proof-sel-03/02_ask.jpg",
+     "alt": "LINE 對話示意：12/2 早上我問「@okie 4月想去首爾玩5天，哪天出發最便宜？」，小幫手回 4 月出發玩 5 天（1 人），目前比較便宜的是 4/12（一）出發每人約 NT$5,729，4/10、4/11 出發約 NT$5,829，沒算托運；我再說「4/12去4/16回 幫我盯，降價跟我說」，小幫手回「機票價格追蹤」卡 TPE⇄SEL 4/12–4/16（1 人）"
+    }
+   ],
+   "replies": [
+    "盯票 AI 連結：https://okie.chat/line?utm_source=threads.fly\n\n購票連結在這：\nhttps://www.google.com/travel/flights?q=Flights%20from%20TPE%20to%20SEL%20on%202027-04-12%20through%202027-04-16&curr=TWD&hl=zh-TW\n\n（4/12 去 4/16 回，虎航直飛、沒含托運行李；12/2 查的價格，隨時會變）"
+   ]
   },
   {
    "date_taipei": "2026-12-07",

@@ -2215,6 +2215,26 @@
    "buffer_post_id": "6affc52e0f5eda1a57bd0c9b"
   },
   {
+   "date_taipei": "2026-12-04",
+   "time_taipei": "20:00",
+   "id": "hotel-ask-o1",
+   "topic": "日本旅遊",
+   "text": "找日本住宿 不要再一間一間丟 Google 地圖查離車站多遠了！\n\n以前找飯店都是訂房網站先滑一輪\n每間再貼到地圖看走路幾分鐘\n查完還要截圖丟群組問大家😵‍💫\n\n現在直接在LINE群組叫AI助理 一句話講完\n「2/11-15 札幌 兩個人一間 每晚四千以內 離車站越近越好」\n\n結果它馬上回我 預算內有19間\n還照離札幌站多近幫我排好\n最近那間走路約9分鐘而已\n\n想住民宿就再補一句「Airbnb 也可以幫我查嗎」\n看好了還能叫它盯價 降價會直接在群組講\n\n跟朋友訂房不用再每個人各查各的 真的省超多時間！連結放留言👇",
+   "images": [
+    {
+     "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/okie_chat/hotel-ask-o1/01_search.jpg",
+     "alt": "LINE 群組截圖（示意）：我 tag AI助理：2/11-15 札幌 兩個人一間、每晚四千以內、離車站越近越好；它回：札幌站附近有 19 間符合每晚 NT$4,000 內，卡片已按離車站距離排，最近的是 APA Hotel TKP Sapporo-Ekimae，步行約 9 分鐘、每晚 NT$3,994；下面卡片第 1 間 APA 每間每晚 NT$3,994（直線 520 m、步行約 9 分鐘、4 晚共 NT$15,976），第 2 間 Hotel Sapporo Garden Palace NT$3,893（步行約 15 分鐘、比市價便宜 30%）"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/okie_chat/hotel-ask-o1/02_cards.jpg",
+     "alt": "LINE 群組截圖（示意）：住宿卡：札幌 2/11（四）–2/15（一）4 晚 2 人 1 間房，近札幌站、每間每晚 NT$4,000 以下、排除青旅，Google Hotels 即時價格（15:40 查詢）；往右滑第 2 間 Hotel Sapporo Garden Palace NT$3,893、第 3 間 Room 302 Aruter Hotel Sapporo NT$3,352（步行約 17 分鐘）；鉛筆說第二間比市價便宜 30% 欸，星球說走路 15 分鐘 2 月會下雪耶"
+    }
+   ],
+   "replies": [
+    "AI助理連結：https://okie.chat/line?utm_source=threads_okie"
+   ]
+  },
+  {
    "date_taipei": "2026-12-05",
    "time_taipei": "12:00",
    "id": "chores-points-bf",

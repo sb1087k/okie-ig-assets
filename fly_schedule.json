@@ -934,8 +934,8 @@
    "buffer_post_id": "6b0d9b2c519a8704499a4518"
   },
   {
-   "date_taipei": "2026-12-03",
-   "time_taipei": "21:00",
+   "date_taipei": "2026-12-04",
+   "time_taipei": "12:00",
    "id": "fare-proof-osa-02",
    "topic": "便宜機票",
    "text": "誰說臨時買機票一定貴？😳\n下週二出發 台北飛大阪來回 6,958\n比我兩週前查的還少 1,163\n\n11月叫 LINE 裡的 AI 幫我盯，這週直接跳降價通知\n想試的加好友，跟它說「（日期、地點），幫我盯」就好",
@@ -943,7 +943,14 @@
     {
      "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/fly_kiam/fare-proof-osa-02/01_flight.jpg",
      "alt": "Google 航班截圖（只截航班）：泰國獅航直達 上午9:00 TPE → 中午12:20 KIX，2 小時 20 分鐘，$6,958 來回票價，標示分段購票"
-    },
+    }
+   ],
+   "replies": [
+    "盯票 AI 連結：https://okie.chat/line?utm_source=threads.fly\n\n購票連結在這：\nhttps://www.google.com/travel/flights?q=Flights%20from%20TPE%20to%20OSA%20on%202026-12-08%20through%202026-12-12&curr=TWD&hl=zh-TW\n\n（12/2 查的價格，隨時會變）"
+   ],
+   "old_buffer_post_id": "6b0fda1a841a104dfb31120b",
+   "note": "12/3 21:00 posted with 3-image carousel (cropped); deleted and reposted 12/4 12:00",
+   "reply_images": [
     {
      "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/fly_kiam/fare-proof-osa-02/02_watch.jpg",
      "alt": "LINE 對話示意：11/21 上午我傳「@okie 12/8去12/12回，台北飛大阪，幫我盯，降價跟我說」，小幫手回幫你盯台北⇄大阪 12/8–12/12（1 人），12/8（二）去、12/12（六）回，現在最便宜每人約 NT$8,121，價格明顯降下來就通知，沒算托運、先盯到 12/8 出發，附「機票價格追蹤」卡"
@@ -953,10 +960,7 @@
      "alt": "LINE 對話示意：12/2 下午 4:52 小幫手通知台北⇄大阪 12/8–12/12 降到每人 NT$6,958，比設的時候少了 NT$1,163，附價格卡（現在每人 NT$6,958、開始盯的時候 NT$8,121）；我回「大阪來回不到七千 直接訂😳」"
     }
    ],
-   "replies": [
-    "盯票 AI 連結：https://okie.chat/line?utm_source=threads.fly\n\n購票連結在這：\nhttps://www.google.com/travel/flights?q=Flights%20from%20TPE%20to%20OSA%20on%202026-12-08%20through%202026-12-12&curr=TWD&hl=zh-TW\n\n（12/2 查的價格，隨時會變）"
-   ],
-   "buffer_post_id": "6b0fda1a841a104dfb31120b"
+   "buffer_post_id": "6b1228fa87adb08dd0b94293"
   },
   {
    "date_taipei": "2026-12-04",

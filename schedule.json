@@ -2061,30 +2061,6 @@
     },
     {
       "date_taipei": "2026-12-09",
-      "time_taipei": "12:00",
-      "id": "applist-A7",
-      "topic": "app list",
-      "thread": [
-        {
-          "text": "出國翻譯全靠這 4 個寶藏 App 🗣️",
-          "images": [
-            {
-              "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/app_list_v5/A7b.jpg",
-              "alt": "四個手機 App 圖示：VoiceTra、Kotoba、Yomiwa、okie"
-            }
-          ]
-        },
-        {
-          "text": "1. VoiceTra 🎙️\n日本政府研究單位做的，講一句直接唸出翻譯，還免費\n\n2. Kotoba ⚡\n講完大概 1 秒翻譯就出來，像身邊有個同步口譯\n\n3. Yomiwa 📖\n菜單、招牌拍下來，看不懂的日文字點一下就查，還有繁中解釋\n\n4. okie 🍮\n菜單拍照丟進 LINE 群組叫它翻，大家看完直接點\nLINE 搜尋 @okie.chat 加好友\n\n你在國外都怎麼跟人溝通？比手畫腳也算 😂",
-          "images": []
-        }
-      ],
-      "threads_topic": "旅遊",
-      "buffer_post_id": "6af6c9b0cf5e7843507facb6",
-      "note": "11/27 v4: okie in every post, less-known apps, 2x2 bigger icons, pudding icon (Paul approved)"
-    },
-    {
-      "date_taipei": "2026-12-09",
       "time_taipei": "17:00",
       "id": "fare-xmas-pus",
       "topic": "盯價真實案例：聖誕台中飛釜山 15,334→10,506，當天就訂",
@@ -2202,29 +2178,6 @@
         }
       ],
       "buffer_post_id": "6af6c9773890f6d4a9ca8106"
-    },
-    {
-      "date_taipei": "2026-12-11",
-      "time_taipei": "17:00",
-      "id": "menu-burger-chuu",
-      "topic": "韓國老派漢堡店價目牌全韓文，拍給 @okie.chat 才發現 애그、더블、치즈、치킨 都是英文用韓文拼的",
-      "thread": [
-        {
-          "text": "韓國漢堡店菜單寫「애그 햄버거」 你猜是什麼口味？😂\n\n跟朋友經過一間超有年代感的漢堡店\n牆上價目牌只有韓文 大家看半天\n我拍下來丟到群組 讓LINE裡的AI小幫手 @okie.chat 解謎\n\n答案是 egg 蛋堡🥚\n除了불고기是韓式烤肉\n其他像더블是double、치즈是cheese、치킨是chicken\n全都是英文 用韓文拼出來而已\n\n下次看不懂韓文菜單 先念念看！",
-          "images": [
-            {
-              "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/chuu_travel/menu-burger-chuu/01_board.jpg",
-              "alt": "韓國老派漢堡店牆上價目牌實拍：불고기 햄버거 6,000、더블 햄버거 5,500、애그 햄버거 5,000、치즈 햄버거 5,000、치킨 햄버거 4,500、애그,치즈 햄버거 5,500"
-            },
-            {
-              "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/chuu_travel/menu-burger-chuu/02_chat.jpg",
-              "alt": "LINE 群組截圖：傳價目牌照片，鉛筆說這間好有感覺但完全看不懂，我問這幾個漢堡差在哪；okie 回：除了불고기是韓文其他都是英文用韓文拼出來，햄버거＝hamburger，불고기韓式烤肉 ₩6,000、더블 double雙層 ₩5,500、애그 egg蛋 ₩5,000、치즈 cheese起司 ₩5,000、치킨 chicken雞肉 ₩4,500、애그,치즈 蛋＋起司 ₩5,500"
-            }
-          ]
-        }
-      ],
-      "threads_topic": "韓國旅遊",
-      "buffer_post_id": "6b0fd4e988d9be09f5d66ca0"
     },
     {
       "date_taipei": "2026-12-11",
@@ -2491,6 +2444,30 @@
     },
     {
       "date_taipei": "2026-12-17",
+      "time_taipei": "12:00",
+      "id": "applist-A7",
+      "topic": "app list",
+      "thread": [
+        {
+          "text": "出國翻譯全靠這 4 個寶藏 App 🗣️",
+          "images": [
+            {
+              "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/app_list_v5/A7b.jpg",
+              "alt": "四個手機 App 圖示：VoiceTra、Kotoba、Yomiwa、okie"
+            }
+          ]
+        },
+        {
+          "text": "1. VoiceTra 🎙️\n日本政府研究單位做的，講一句直接唸出翻譯，還免費\n\n2. Kotoba ⚡\n講完大概 1 秒翻譯就出來，像身邊有個同步口譯\n\n3. Yomiwa 📖\n菜單、招牌拍下來，看不懂的日文字點一下就查，還有繁中解釋\n\n4. okie 🍮\n菜單拍照丟進 LINE 群組叫它翻，大家看完直接點\nLINE 搜尋 @okie.chat 加好友\n\n你在國外都怎麼跟人溝通？比手畫腳也算 😂",
+          "images": []
+        }
+      ],
+      "threads_topic": "旅遊",
+      "buffer_post_id": "6af6c9b0cf5e7843507facb6",
+      "note": "11/27 v4: okie in every post, less-known apps, 2x2 bigger icons, pudding icon (Paul approved)"
+    },
+    {
+      "date_taipei": "2026-12-17",
       "time_taipei": "17:00",
       "id": "menu-awamori-chuu",
       "topic": "在那霸第一次喝泡盛，酒單十幾支看不懂，拍給 @okie.chat，它從酒單上的說明挑（酒單自己寫新手推薦的那支），提醒中午只能加冰／水／蘇打",
@@ -2557,6 +2534,129 @@
         }
       ],
       "buffer_post_id": "6af6c8a3ac315c828ef52191"
+    },
+    {
+      "date_taipei": "2026-12-19",
+      "time_taipei": "10:00",
+      "id": "menu-burger-chuu",
+      "topic": "韓國老派漢堡店價目牌全韓文，拍給 @okie.chat 才發現 애그、더블、치즈、치킨 都是英文用韓文拼的",
+      "thread": [
+        {
+          "text": "韓國漢堡店菜單寫「애그 햄버거」 你猜是什麼口味？😂\n\n跟朋友經過一間超有年代感的漢堡店\n牆上價目牌只有韓文 大家看半天\n我拍下來丟到群組 讓LINE裡的AI小幫手 @okie.chat 解謎\n\n答案是 egg 蛋堡🥚\n除了불고기是韓式烤肉\n其他像더블是double、치즈是cheese、치킨是chicken\n全都是英文 用韓文拼出來而已\n\n下次看不懂韓文菜單 先念念看！",
+          "images": [
+            {
+              "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/chuu_travel/menu-burger-chuu/01_board.jpg",
+              "alt": "韓國老派漢堡店牆上價目牌實拍：불고기 햄버거 6,000、더블 햄버거 5,500、애그 햄버거 5,000、치즈 햄버거 5,000、치킨 햄버거 4,500、애그,치즈 햄버거 5,500"
+            },
+            {
+              "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/chuu_travel/menu-burger-chuu/02_chat.jpg",
+              "alt": "LINE 群組截圖：傳價目牌照片，鉛筆說這間好有感覺但完全看不懂，我問這幾個漢堡差在哪；okie 回：除了불고기是韓文其他都是英文用韓文拼出來，햄버거＝hamburger，불고기韓式烤肉 ₩6,000、더블 double雙層 ₩5,500、애그 egg蛋 ₩5,000、치즈 cheese起司 ₩5,000、치킨 chicken雞肉 ₩4,500、애그,치즈 蛋＋起司 ₩5,500"
+            }
+          ]
+        }
+      ],
+      "threads_topic": "韓國旅遊",
+      "buffer_post_id": "6b0fd4e988d9be09f5d66ca0"
+    },
+    {
+      "date_taipei": "2026-12-19",
+      "time_taipei": "17:00",
+      "id": "hotel-kyoto-c2",
+      "topic": "228 連假京都：京都站前大和魯內 PREMIER 4星 9.5分，Trip.com 一晚 TWD2,679、3晚 8,036、免費取消；AI助理找京都車站附近4星3,000內",
+      "thread": [
+        {
+          "text": "離京都車站300多公尺的4星飯店 228連假一晚才2,679😳\n\n跟朋友228要去京都 我負責訂住的\n想說連假住車站旁一定很貴\n先在LINE群組叫AI助理找「京都車站附近 4星 一晚3,000以內」\n它排第一的就是京都站前的大和魯內PREMIER\n\n我再去Trip.com看 評分9.5 12/27前還能免費取消\n兩個人分 一晚一人才1,340左右\n直接先訂起來再說🙌\n\n其實AI助理查到的還更便宜 一晚2,297\n只是我習慣用Trip.com 想再省一點的 可以直接訂它找到的那個網站\n提醒一下 京都的住宿稅要到飯店另外付\n還有飯店早餐餐廳整修到3月中 這次早餐要自己找\n\n228要去京都的 趁還有房趕快卡位！AI助理連結放留言👇",
+          "images": [
+            {
+              "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/chuu_travel/hotel-kyoto-c2/01_trip.jpg",
+              "alt": "Trip.com 手機版截圖：京都 2月26日–3月1日 2位成人，大和魯內飯店-京都站前 PREMIER 四星 9.5/10 極佳 896 則評論，標準雙人房-禁菸 免費取消（12/27 前）・付費早餐（早餐餐廳整修到 2027 年 3 月中），原價 TWD2,912 特別優惠 -8% TWD2,679，總價 TWD8,036（1間×3晚 含稅項及費用、可能額外收費）"
+            },
+            {
+              "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/chuu_travel/hotel-kyoto-c2/02_ai.jpg",
+              "alt": "LINE 群組截圖（示意）：我請 okie 找 2/26-3/1 京都車站附近、兩個人一間、4星、一晚 3,000 以內；okie 的住宿卡：京都車站 2/26（五）–3/1（一）3 晚 2 人 1 間房，Google Hotels 即時價格（18:33 查詢），第 1 間京都站前大和Roynet飯店PREMIER 每間每晚 NT$2,297、4.4（1,700）4 星級、3 晚共 NT$6,891；朋友說第一間離車站超近、評分也高"
+            }
+          ]
+        },
+        {
+          "text": "AI助理連結：https://okie.chat/line?utm_source=threads.chu",
+          "images": []
+        }
+      ],
+      "threads_topic": "京都旅遊"
+    },
+    {
+      "date_taipei": "2026-12-20",
+      "time_taipei": "10:00",
+      "id": "hotel-naha-c3",
+      "topic": "228 沖繩國際通：Trip.com 上 La'gent 3,242 vs THE NEST 3,261 只差19塊；問AI助理 La'gent 哪裡訂最便宜 → Ikyu 2,516、2/18前免費退訂，3晚少 2,178",
+      "thread": [
+        {
+          "text": "沖繩國際通這兩間飯店 一晚只差19塊 我差點選錯😅\n\n228要跟朋友去沖繩 想住國際通附近\nTrip.com上看到這兩間 評分都9分以上\n本來想說才差19塊 那就選這個價能免費取消的THE NEST\n\n後來想說問一下 La'gent換別的網站會不會比較便宜\n就在LINE群組問AI助理\n它說Ikyu一晚只要2,516 而且2/18前也能免費取消🤯\n3晚比Trip.com少了2千多 兩個人分 一人省1千多\n\n結果同一間飯店換個網站 差的比兩間飯店還多\n只是各網站的房型不一定一樣 訂之前記得點進去看清楚喔\n\n現在訂飯店我都先問一句「哪裡訂最便宜」\nAI助理連結放留言👇",
+          "images": [
+            {
+              "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/chuu_travel/hotel-naha-c3/01_trip.jpg",
+              "alt": "Trip.com 手機版截圖：那霸 2月26日–3月1日 2位成人，沖繩那霸柔婕閣飯店 La'gent Hotel Okinawa Naha 9.0/10 1,979 則評論，標準雙人房 付費早餐 TWD3,242、總價 TWD9,725；THE NEST那霸 9.2/10 796 則評論 免費取消 TWD3,261、總價 TWD9,783（1間×3晚 含稅項及費用）"
+            },
+            {
+              "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/chuu_travel/hotel-naha-c3/02_ai.jpg",
+              "alt": "LINE 群組截圖（示意）：我問 okie La'gent Hotel 沖繩那霸國際通 2/26-3/1 哪裡訂最便宜；okie 的「各訂房網站價格」卡（18:21 查詢）★4.1（657），第 1 個 Ikyu.com 每間每晚 NT$2,516、3 晚共 NT$7,548、2月18日前免費取消，第 2 個 klook NT$2,727；朋友說 Ikyu 也能免費取消那就它了"
+            }
+          ]
+        },
+        {
+          "text": "AI助理連結：https://okie.chat/line?utm_source=threads.chu",
+          "images": []
+        }
+      ],
+      "threads_topic": "沖繩旅遊"
+    },
+    {
+      "date_taipei": "2026-12-20",
+      "time_taipei": "17:00",
+      "id": "p-planner-c1",
+      "topic": "計劃型P人＋路痴在大阪心齋橋：在旅遊群組分享位置，問 LINE 裡的 AI助理 附近能坐的咖啡廳，一次就走到",
+      "thread": [
+        {
+          "text": "計劃型P人+路痴本人 這次在大阪終於沒有迷路😭\n\n我是那種出發前存一堆景點 到了再看心情的P人\n偏偏又是路痴 看 Google 地圖永遠走反方向\n以前逛到腳酸想找地方坐 都要站在路邊滑半天\n\n這次出發前一晚在整理景點 竟然發現LINE有個AI助理 @okie.chat\n想說路痴應該用得到 就先拉進我們的旅遊群組\n\n結果在心齋橋逛到第3個小時 大家腳都快斷了\n我在群組丟了位置 tag 它問附近哪裡可以坐\n它馬上給了兩間咖啡廳 最近那間走路2分鐘而已\n路痴如我 這次真的一次就走到🥹\n\n坐下來的時候朋友問「妳這次怎麼都沒在滑地圖」\n我說 找店這件事已經外包了😆\n\n有跟我一樣又P又路痴的朋友 趕快tag她！",
+          "images": [
+            {
+              "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/chuu_travel/p-planner-c1/01_ask.jpg",
+              "alt": "LINE 群組截圖（示意）：12/2（三）下午 4:09 星球說逛 3 個小時了腳要斷了；我分享位置 大丸心斎橋店 本館（大阪府大阪市中央区心斎橋筋1-7-1），再 tag okie 問「附近哪裡可以坐下來休息？」；okie 回附近可以坐著休息的咖啡廳：ドトール 心斎橋１丁目店（走路約 2 分鐘，開到晚上 10:30）、コメダ珈琲店 心斎橋店（走路約 3 分鐘，開到晚上 11 點）；鉛筆說「2分鐘！！走走走」"
+            }
+          ]
+        },
+        {
+          "text": "我們用的 AI助理在這 LINE 加好友 拉進群組就能用👇\nhttps://okie.chat/line?utm_source=threads.chu",
+          "images": []
+        }
+      ],
+      "threads_topic": "P人旅遊"
+    },
+    {
+      "date_taipei": "2026-12-21",
+      "time_taipei": "12:00",
+      "id": "j-planner-c2",
+      "topic": "跟三個P人出國的J人：把 LINE 裡的 AI助理 拉進 4 人群組，朋友自己 tag 它問（日文怎麼說、退房提醒），整趟第一次不用一個人查全部",
+      "thread": [
+        {
+          "text": "跟三個P人出國的J人 這次終於不用一個人查全部了🥲\n\n以前出國 行程是我排 住宿是我訂 連錢都是我在算\n路上還要一直被問「下一站去哪」「幾點集合」\n回國都覺得比上班還累\n\n這次在排行程的時候 竟然發現LINE有個AI助理 @okie.chat\n我直接把它拉進我們4個人的群組\n\n結果他們有問題都自己 tag 它\n有人要刷卡 直接問它日文怎麼說\n有人睡前丟一句「明天10點退房 日本時間9:30提醒大家」\n隔天9:30 它真的在群組叫所有人準備退房\n整趟沒有人再來問我「幾點集合」😭\n\n最後一晚朋友說「這次妳好像比較有在玩欸」\n我才發現 這是我第一次出國沒有一直在查東西🥹\n\n趕快分享給每次出國都在當導遊的那個J人朋友！",
+          "images": [
+            {
+              "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/chuu_travel/j-planner-c2/01_ask.jpg",
+              "alt": "LINE 群組截圖（示意）：12/4（五）星球說「福岡到了！！」；鉛筆 tag okie 問「可以刷卡嗎」日文怎麼說，okie 回「カードで払えますか？」（kādo de haraemasu ka），店員點頭就是可以刷；晚上高山 tag okie「明天10點退房 日本時間9:30提醒大家」，okie 回明天日本時間 09:30 會 tag 所有人提醒 10 點退房；我說「你們現在都不問我了欸」"
+            },
+            {
+              "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/chuu_travel/j-planner-c2/02_rest.jpg",
+              "alt": "LINE 群組截圖（示意）：12/5（六）上午 9:30 okie 發 @All「30 分鐘後就要 10 點退房囉」，星球說在收行李了；12/7（一）晚上鉛筆說「這次妳好像比較有在玩欸」，我回「真的 第一次沒有一直在查東西」，高山說「下次也把它帶上」"
+            }
+          ]
+        },
+        {
+          "text": "我們用的是這個👇 LINE加好友 再拉進旅遊群組 誰都可以 tag 它\nhttps://okie.chat/line?utm_source=threads.chu",
+          "images": []
+        }
+      ],
+      "threads_topic": "旅遊"
     },
     {
       "date_taipei": "2026-12-22",

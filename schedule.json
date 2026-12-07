@@ -2663,6 +2663,58 @@
       "buffer_post_id": "6b16fe5726c4a332f5314fee"
     },
     {
+      "date_taipei": "2026-12-21",
+      "time_taipei": "17:00",
+      "id": "pocket-fuk-c5",
+      "topic": "只會截圖不會去的P人：福岡美食 Threads 清單截圖丟進旅遊群組，LINE裡的AI助理 @okie.chat 對地圖存好，分店多的先問，到當地點卡片導航",
+      "thread": [
+        {
+          "text": "存了半年的福岡美食截圖 這次終於派上用場😭\n\n我是那種看到美食文就截圖 但從來不會再打開的P人\n出發前一晚翻相簿 光截圖就幾百張…\n\n結果竟然發現LINE有個AI助理 @okie.chat 可以幫忙存\n把 Threads 那篇清單截圖丟進旅遊群組 說「幫我存這些」\n它一間間幫我存好 有一間分店太多 還先問我要哪間\n\n到了福岡 每天都直接點卡片導航\n清單上的店 這次吃了6間🥹\n\n跟我一樣只會截圖的朋友 快tag出來！",
+          "images": [
+            {
+              "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/chuu_travel/pocket-fuk-c5/01_save.jpg",
+              "alt": "LINE 群組截圖（示意）：我傳一張 Threads 貼文截圖（帳號模糊）「福岡吃了五次還想再吃的 筆記起來」列 8 間：元祖長浜屋、Shin-Shin 天神本店、博多一幸舎 総本店、鉄なべ 中洲本店、ひらお、牧のうどん 博多バスターミナル店、博多もつ鍋 前田屋 総本店、河太郎 中洲本店；我說「@okie 幫我存這些」；okie 回「收到！我一間一間對地圖存📌」「存好 7 間了✅ 只有「ひらお」福岡有好幾間分店，原文沒寫哪一間，怕存錯先沒存」「你們住哪一區？我幫你存最近的那間」"
+            },
+            {
+              "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/chuu_travel/pocket-fuk-c5/02_cards.jpg",
+              "alt": "LINE 群組截圖（示意）：okie 的地圖卡片 元祖長浜屋（福岡県福岡市中央区長浜2-5-25），按鈕「在地圖上看」「看評論」；鉛筆說「我們住天神 ひらお要天神アクロス那間」「妳那幾百張截圖終於有用了😂」"
+            }
+          ]
+        },
+        {
+          "text": "我用的 AI助理在這 LINE 加好友 拉進旅遊群組就能用👇\nhttps://okie.chat/line?utm_source=threads.chu",
+          "images": []
+        }
+      ],
+      "threads_topic": "P人旅遊"
+    },
+    {
+      "date_taipei": "2026-12-22",
+      "time_taipei": "12:00",
+      "id": "photo-seoul-c4",
+      "topic": "P人去首爾行程只排第一天，看不懂的都拍照丟群組問 LINE 裡的 AI助理 @okie.chat：市場攤販價目、小吃店要用自助機結帳",
+      "thread": [
+        {
+          "text": "P人去首爾 行程只排了第一天 剩下全靠拍照😂\n\n出發前一晚 竟然發現LINE有個AI助理 @okie.chat 看得懂照片\n想說試試看 就拉進我們的旅遊群組\n\n市場攤販牌子全韓文 拍給它才知道是鯛魚燒 有卡士達跟紅豆口味\n小吃店店員一直指旁邊 拍牌子問 原來要先去機台點餐\n\n這趟幾乎沒做功課 但一次都沒點錯🥹\n出國都「到時候再說」的朋友 快tag出來！",
+          "images": [
+            {
+              "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/chuu_travel/photo-seoul-c4/01_stall.jpg",
+              "alt": "LINE 群組截圖（示意）：我傳一張韓國市場小吃攤照片（牌子寫 붕어빵（슈크림·단팥）、매운 오뎅），問「@okie 這攤賣什麼」；okie 回：붕어빵｜鯛魚燒，有卡士達（슈크림）跟紅豆（단팥）；매운 오뎅｜辣魚板串，3串一起買比較便宜；中間那盤紅紅的看起來是辣炒年糕（떡볶이）"
+            },
+            {
+              "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/chuu_travel/photo-seoul-c4/02_kiosk.jpg",
+              "alt": "LINE 群組截圖（示意）：我傳一張韓國小吃店櫃檯照片，問「@okie 店員一直指旁邊 黃色牌子寫什麼」；okie 回黃牌子寫「계산은 무인기를 이용해 주세요」＝結帳請用自助點餐機，要先去旁邊的機台點餐付錢，不是跟店員點喔；鉛筆說「難怪她一直搖頭🤣」"
+            }
+          ]
+        },
+        {
+          "text": "我們用的 AI助理在這 LINE 加好友 拉進旅遊群組就能用👇\nhttps://okie.chat/line?utm_source=threads.chu",
+          "images": []
+        }
+      ],
+      "threads_topic": "P人旅遊"
+    },
+    {
       "date_taipei": "2026-12-22",
       "time_taipei": "20:00",
       "id": "fare-payday-c7",
@@ -2684,6 +2736,28 @@
       ],
       "threads_topic": "便宜機票",
       "buffer_post_id": "6b0d9ad23197e736ca8ae51f"
+    },
+    {
+      "date_taipei": "2026-12-23",
+      "time_taipei": "12:00",
+      "id": "drugstore-feet-c6",
+      "topic": "P人沒查藥妝必買，走到腳快廢掉，在藥妝店門口拍手寫價格卡問 LINE 裡的 AI助理 @okie.chat 哪個是貼腳的：休足時間 vs めぐりズム 足パック（兩個都是涼感）",
+      "thread": [
+        {
+          "text": "走到腳快廢掉的那晚 在藥妝店門口站了10分鐘😵‍💫\n\nP人如我 連藥妝必買都沒查\n門口一堆手寫價格卡 只看得懂數字\n\n還好出發前剛好發現 LINE有個AI助理 @okie.chat 看得懂照片\n拍給它問「哪個是貼腳的」\n它說選「休足時間」 晚上貼著睡就好\n\n隔天起來腳輕鬆很多🥹\n出國都狂走的朋友 下次直接買這個！",
+          "images": [
+            {
+              "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/chuu_travel/drugstore-feet-c6/01_chat.jpg",
+              "alt": "LINE 群組截圖（示意）：我傳一張日本藥妝店門口手寫價格卡照片，問「@okie 哪個是貼腳的」；okie 回：足すっきりシート 休足時間｜貼小腿、腳底的涼感貼片，晚上貼著睡；めぐりズム 足パック｜也是涼感，含炭酸的凝膠貼片，涼感大約6小時；想貼著睡到早上的話，選「休足時間」，貼之前腳擦乾，早上起來再撕掉就好"
+            }
+          ]
+        },
+        {
+          "text": "我用的 AI助理在這 LINE 加好友 拍照丟給它就能問👇\nhttps://okie.chat/line?utm_source=threads.chu",
+          "images": []
+        }
+      ],
+      "threads_topic": "P人旅遊"
     }
   ]
 }

@@ -2547,6 +2547,30 @@
   },
   {
    "date_taipei": "2026-12-14",
+   "time_taipei": "08:00",
+   "id": "photo-p-o3",
+   "topic": "P人旅遊",
+   "text": "P人出國不用做功課 看不懂的直接拍照問📸\n\n我現在出國都這樣用 AI助理 okie（LINE上面就能用）：\n・手寫菜單看不懂 → 拍菜單問「推薦怎麼點」\n・藥妝店招牌全日文 → 拍招牌問「這在寫什麼」\n・食券機一整排按鈕 → 拍機器問「沖繩麵按哪個」\n\n照片丟進旅遊群組 tag 它就好\n連食券機角落的缺貨公告都會順便講🫣",
+   "images": [
+    {
+     "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/okie_chat/photo-p-o3/01_menu.jpg",
+     "alt": "LINE 群組截圖（示意）：我傳一張那霸海鮮食堂的手寫菜單照片，問「@okie 2個人第一次來 推薦怎麼點」；okie 回：マクブ頭カマ マース煮｜高級魚的魚頭和下巴鹽水煮 ¥2,280、アバサー汁｜刺河豚湯 ¥1,380、海ぶどう｜海葡萄 ¥580，一共 ¥4,240，指日文給店員看就好"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/okie_chat/photo-p-o3/02_sign.jpg",
+     "alt": "LINE 群組截圖（示意）：我傳一張日本藥妝店（ヒグチ）門口招牌照片，問「@okie 這招牌在寫什麼」；okie 回：ヒグチポイントカード会員様がお得｜辦點數卡比較划算；毎月22日 ヒグチポイント全品20倍｜每月22號全部商品點數20倍（指定垃圾袋等部分商品除外）；入会年会費無料｜入會費、年費都免費；左邊的 TaxFree 標誌＝這間是免稅店"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/okie_chat/photo-p-o3/03_ticket.jpg",
+     "alt": "LINE 群組截圖（示意）：我傳那霸どん亭食券機照片，問「@okie 沖繩麵要按哪個😵」；okie 回沖繩麵按 ⑪（第2排第3顆）¥790、要加白飯就按 ⑲ ¥920，右上角公告寫軟骨排骨缺貨中，沖繩麵的肉暫時改成五花肉"
+    }
+   ],
+   "replies": [
+    "AI助理 okie 在這 LINE 加好友 拉進旅遊群組就能用👇\nhttps://okie.chat/line?utm_source=threads_okie\n\n趕快推給出國都「到時候再說」的P人旅伴😆"
+   ]
+  },
+  {
+   "date_taipei": "2026-12-14",
    "time_taipei": "20:00",
    "id": "holidays-2027",
    "topic": "出國旅遊",
@@ -2582,6 +2606,42 @@
     "想試的點主頁連結加好友，拉進旅遊群組\n大家打要吃什麼，再問它這張怎麼填就好"
    ],
    "buffer_post_id": "6b0fd4dbe9d5f2ddc40ac4b7"
+  },
+  {
+   "date_taipei": "2026-12-15",
+   "time_taipei": "12:00",
+   "id": "pocket-tokyo-o4",
+   "topic": "P人旅遊",
+   "text": "口袋名單不要再只存在相簿裡了🔖\n\n滑到 Threads／IG 的美食清單 這樣存：\n1. 截圖 或直接分享貼文連結\n2. 丟進旅遊群組 tag AI助理 okie（LINE上面就能用）說「幫我存這些」\n3. 它會一間間對 Google 地圖存好\n分店不只一間的 它會先問你要哪間 不會硬塞\n\n到了當地 點卡片上的「在地圖上看」就能出發\n不用再翻幾百張截圖找那一張了😂",
+   "images": [
+    {
+     "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/okie_chat/pocket-tokyo-o4/01_save.jpg",
+     "alt": "LINE 群組截圖（示意）：我傳一張 Threads 貼文截圖（帳號模糊）「東京吃過還想再去的 先存起來」列 8 間店：金子半之助 日本橋本店、AFURI 恵比寿、牛かつもと村 渋谷本店、つじ田 神田御茶ノ水店、根室花まる KITTE丸の内店、挽肉と米、銀座 篝 本店、大黒家天麩羅 本店；我說「@okie 幫我存這些」；okie 回「好，我來把截圖裡的店挖出來存起來📌」「這張共存到 7 間；「挽肉と米」東京有吉祥寺跟渋谷兩間，原文沒寫哪一間，怕存錯我先沒硬塞進去😅」「你們要去哪一間？跟我說我再幫你存」"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/okie_chat/pocket-tokyo-o4/02_cards.jpg",
+     "alt": "LINE 群組截圖（示意）：okie 的地圖卡片：金子半之助 日本橋本店（東京都中央区日本橋室町1-11-15），按鈕「在地圖上看」「看評論」；星球說「挽肉と米我們要去渋谷那間！」，高山說「終於不用再翻相簿找截圖了🤣」"
+    }
+   ],
+   "replies": [
+    "AI助理 okie 在這 LINE 加好友 拉進旅遊群組就能用👇\nhttps://okie.chat/line?utm_source=threads_okie\n\n存了一堆清單但從來沒去過的P人旅伴 快推給他😆"
+   ]
+  },
+  {
+   "date_taipei": "2026-12-16",
+   "time_taipei": "08:00",
+   "id": "kr-2plus1-o5",
+   "topic": "韓國旅遊",
+   "text": "韓國便利商店冰箱上的牌子 看懂這3個就不吃虧🥛\n\n・2+1：買2個送1個\n・교차가능：可以混口味 不用買同一種\n・할인：直接降價 看箭頭後面的價格\n\n看不懂就拍給 AI助理 okie（LINE上面就能用）\n它會整排幫你翻好 連哪幾種能混都講",
+   "images": [
+    {
+     "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/okie_chat/kr-2plus1-o5/01_chat.jpg",
+     "alt": "LINE 群組截圖（示意）：我傳一張韓國便利商店冰箱照片（粉紅色 2+1 牌子、할인 牌子，下面一排香蕉牛奶），問「@okie 粉紅色牌子什麼意思」；okie 回：2+1｜買2個送1個；교차가능｜可以混著買，這排덴마크優酪乳5種口味都能混；할인｜直接降價，看箭頭後的價格；下面是빙그레牛奶，香蕉、草莓、哈密瓜口味都有，Light 是低卡版；拿3個隨便配，結帳只算2個"
+    }
+   ],
+   "replies": [
+    "AI助理 okie 在這 LINE 加好友 拍照問就好👇\nhttps://okie.chat/line?utm_source=threads_okie\n\n要去韓國的朋友 快丟給他😆"
+   ]
   }
  ]
 }

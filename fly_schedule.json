@@ -1,1215 +1,1281 @@
 {
- "_readme": "Threads posting queue for @fly.kiam (NOT okie.chat or chuu.travel). A cloud routine runs at Taipei 10:00, 12:00, 17:00, 18:00, 21:00 (slots: weekdays 12/18/21, weekends 10/17/21; up to 3 posts a day) and publishes the entry whose date_taipei + time_taipei match the current slot, via Buffer shareNow with metadata.threads.topic = entry.topic. A slot with no entry is skipped. An entry may have \"replies\": self-reply texts posted as the rest of the thread (no images).",
- "channel_id": "6af5809462b70b94b0052e4e",
- "organization_id": "6aec374ace73907529f5e6d6",
- "slots": [
-  "12:00",
-  "17:00",
-  "21:00"
- ],
- "posts": [
-  {
-   "date_taipei": "2026-11-14",
-   "time_taipei": "10:00",
-   "id": "fly-12",
-   "topic": "日本旅遊",
-   "text": "2027 春節去大阪，晚 5 天出發，機票差 NT$9,488😵‍💫\n\n2027 行事曆出來，大家都在算怎麼請假📅 我順便查了機票，連假一開始就出發真的最貴💸\n\n春節請 2/11、2/12 可以放 11 天👉 前半段在家過年，後半段再出國\n多用這 2 天假，大阪來回就省快一萬🧧\n\n清明也一樣，晚 4 天出發、多請 2 天假，省 NT$6,977🌸\n但別在連假前一天出發，那天反而最貴🙅\n\n哪天出發、請幾天、多少錢都整理在圖裡，排假前先存📌 也傳給要一起出國的人\n\n票價每天在變，我都丟給 LINE 群組裡的 AI @okie.chat 幫我盯，用法放留言～",
-   "images": [
+  "_readme": "Threads posting queue for @fly.kiam (NOT okie.chat or chuu.travel). A cloud routine runs at Taipei 10:00, 12:00, 17:00, 18:00, 21:00 (slots: weekdays 12/18/21, weekends 10/17/21; up to 3 posts a day) and publishes the entry whose date_taipei + time_taipei match the current slot, via Buffer shareNow with metadata.threads.topic = entry.topic. A slot with no entry is skipped. An entry may have \"replies\": self-reply texts posted as the rest of the thread (no images).",
+  "channel_id": "6af5809462b70b94b0052e4e",
+  "organization_id": "6aec374ace73907529f5e6d6",
+  "slots": [
+    "12:00",
+    "17:00",
+    "21:00"
+  ],
+  "posts": [
     {
-     "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/fly_kiam/fly-12/01_card.jpg",
-     "alt": "2027 請假攻略機票省錢版（iPhone 備忘錄）：第 1 頁，春節、清明晚幾天出發的大阪來回票價，和清明別在連假前一天出發"
+      "date_taipei": "2026-11-14",
+      "time_taipei": "10:00",
+      "id": "fly-12",
+      "topic": "日本旅遊",
+      "text": "2027 春節去大阪，晚 5 天出發，機票差 NT$9,488😵‍💫\n\n2027 行事曆出來，大家都在算怎麼請假📅 我順便查了機票，連假一開始就出發真的最貴💸\n\n春節請 2/11、2/12 可以放 11 天👉 前半段在家過年，後半段再出國\n多用這 2 天假，大阪來回就省快一萬🧧\n\n清明也一樣，晚 4 天出發、多請 2 天假，省 NT$6,977🌸\n但別在連假前一天出發，那天反而最貴🙅\n\n哪天出發、請幾天、多少錢都整理在圖裡，排假前先存📌 也傳給要一起出國的人\n\n票價每天在變，我都丟給 LINE 群組裡的 AI @okie.chat 幫我盯，用法放留言～",
+      "images": [
+        {
+          "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/fly_kiam/fly-12/01_card.jpg",
+          "alt": "2027 請假攻略機票省錢版（iPhone 備忘錄）：第 1 頁，春節、清明晚幾天出發的大阪來回票價，和清明別在連假前一天出發"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/fly_kiam/fly-12/02_card.jpg",
+          "alt": "2027 請假攻略機票省錢版（iPhone 備忘錄）：第 2 頁，東京票價、兩趟加起來省多少和排假前 checklist"
+        }
+      ],
+      "replies": [
+        "機票我都叫群組裡的 @okie.chat 幫我盯，像是「幫我盯 2/9–2/13 台北飛大阪來回，降價跟我們說」，降價它會直接在群組講，不用每天自己刷😂\n\nLINE 搜尋 @okie.chat 加好友，拉進旅遊群組就能用"
+      ],
+      "buffer_post_id": "6af6cec8f66277c9ba42d38d"
     },
     {
-     "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/fly_kiam/fly-12/02_card.jpg",
-     "alt": "2027 請假攻略機票省錢版（iPhone 備忘錄）：第 2 頁，東京票價、兩趟加起來省多少和排假前 checklist"
-    }
-   ],
-   "replies": [
-    "機票我都叫群組裡的 @okie.chat 幫我盯，像是「幫我盯 2/9–2/13 台北飛大阪來回，降價跟我們說」，降價它會直接在群組講，不用每天自己刷😂\n\nLINE 搜尋 @okie.chat 加好友，拉進旅遊群組就能用"
-   ],
-   "buffer_post_id": "6af6cec8f66277c9ba42d38d"
-  },
-  {
-   "date_taipei": "2026-11-14",
-   "time_taipei": "17:00",
-   "id": "fly-01",
-   "topic": "日本旅遊",
-   "text": "同樣去日本刷 NT$3 萬，做對做錯至少差 NT$1,650😵‍💫\n\n我自己算過，整理成這份刷卡換錢小筆記💰\n\n結帳問要不要付台幣，我一律選日圓💴\n\n回饋卡要先綁「帳戶自動扣繳」，而且早一期帳單就設好，不然回饋直接縮水💳\n\n在日本 7-11 ATM 領錢也一樣，畫面問要不要換成台幣，選日圓🏧\n\n5 個做法跟我怎麼算的都在圖裡，出發前先存起來，到時候照著做📌\n\n旅伴誰先墊錢，我都丟給 LINE 群組裡的 AI @okie.chat 記帳，用法放留言～",
-   "images": [
-    {
-     "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/fly_kiam/post01/01_card.jpg",
-     "alt": "去日本刷卡、換錢省錢小筆記（iPhone 備忘錄）：第 1 頁"
+      "date_taipei": "2026-11-14",
+      "time_taipei": "17:00",
+      "id": "fly-01",
+      "topic": "日本旅遊",
+      "text": "同樣去日本刷 NT$3 萬，做對做錯至少差 NT$1,650😵‍💫\n\n我自己算過，整理成這份刷卡換錢小筆記💰\n\n結帳問要不要付台幣，我一律選日圓💴\n\n回饋卡要先綁「帳戶自動扣繳」，而且早一期帳單就設好，不然回饋直接縮水💳\n\n在日本 7-11 ATM 領錢也一樣，畫面問要不要換成台幣，選日圓🏧\n\n5 個做法跟我怎麼算的都在圖裡，出發前先存起來，到時候照著做📌\n\n旅伴誰先墊錢，我都丟給 LINE 群組裡的 AI @okie.chat 記帳，用法放留言～",
+      "images": [
+        {
+          "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/fly_kiam/post01/01_card.jpg",
+          "alt": "去日本刷卡、換錢省錢小筆記（iPhone 備忘錄）：第 1 頁"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/fly_kiam/post01/02_card.jpg",
+          "alt": "去日本刷卡、換錢省錢小筆記（iPhone 備忘錄）：第 2 頁"
+        }
+      ],
+      "replies": [
+        "誰刷卡、誰先墊、哪筆不用平分，我都直接在群組叫 @okie.chat 記，回國它會算好誰要給誰多少，不用再對帳對到吵架😂\n\nLINE 搜尋 @okie.chat 加好友，拉進旅遊群組就能用"
+      ],
+      "buffer_post_id": "6af6c8a2ac315c828ef5216d"
     },
     {
-     "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/fly_kiam/post01/02_card.jpg",
-     "alt": "去日本刷卡、換錢省錢小筆記（iPhone 備忘錄）：第 2 頁"
-    }
-   ],
-   "replies": [
-    "誰刷卡、誰先墊、哪筆不用平分，我都直接在群組叫 @okie.chat 記，回國它會算好誰要給誰多少，不用再對帳對到吵架😂\n\nLINE 搜尋 @okie.chat 加好友，拉進旅遊群組就能用"
-   ],
-   "buffer_post_id": "6af6c8a2ac315c828ef5216d"
-  },
-  {
-   "date_taipei": "2026-11-15",
-   "time_taipei": "17:00",
-   "id": "fly-13",
-   "topic": "沖繩旅遊",
-   "text": "2027 春節去沖繩，晚 5 天出發，機票從 NT$19,167 變 NT$7,990😵‍💫\n\n2027 行事曆出來，大家都在算怎麼請假📅 我順便查了台北飛沖繩，連假一開始就出發真的貴很多💸\n\n春節請 2/11、2/12 可以放 11 天👉 前半段在家過年，後半段再去沖繩\n多請這 2 天假，來回就省 NT$11,177🧧\n\n清明也一樣，晚 4 天出發、多請 2 天假，省 NT$6,828🌺\n\n哪天出發、請幾天、多少錢都整理在圖裡，排假前先存📌 也傳給要一起去沖繩的人\n\n票價每天在變，我都丟給 LINE 群組裡的 AI @okie.chat 幫我盯，用法放留言～",
-   "images": [
-    {
-     "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/fly_kiam/fly-13/01_card.jpg",
-     "alt": "2027 請假攻略沖繩機票省錢版（iPhone 備忘錄）：第 1 頁，春節、清明哪天出發的沖繩來回票價，和清明別在連假前一天出發"
+      "date_taipei": "2026-11-15",
+      "time_taipei": "17:00",
+      "id": "fly-13",
+      "topic": "沖繩旅遊",
+      "text": "2027 春節去沖繩，晚 5 天出發，機票從 NT$19,167 變 NT$7,990😵‍💫\n\n2027 行事曆出來，大家都在算怎麼請假📅 我順便查了台北飛沖繩，連假一開始就出發真的貴很多💸\n\n春節請 2/11、2/12 可以放 11 天👉 前半段在家過年，後半段再去沖繩\n多請這 2 天假，來回就省 NT$11,177🧧\n\n清明也一樣，晚 4 天出發、多請 2 天假，省 NT$6,828🌺\n\n哪天出發、請幾天、多少錢都整理在圖裡，排假前先存📌 也傳給要一起去沖繩的人\n\n票價每天在變，我都丟給 LINE 群組裡的 AI @okie.chat 幫我盯，用法放留言～",
+      "images": [
+        {
+          "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/fly_kiam/fly-13/01_card.jpg",
+          "alt": "2027 請假攻略沖繩機票省錢版（iPhone 備忘錄）：第 1 頁，春節、清明哪天出發的沖繩來回票價，和清明別在連假前一天出發"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/fly_kiam/fly-13/02_card.jpg",
+          "alt": "2027 請假攻略沖繩機票省錢版（iPhone 備忘錄）：第 2 頁，兩趟加起來省多少和排假前 checklist"
+        }
+      ],
+      "replies": [
+        "機票我都叫群組裡的 @okie.chat 幫我盯，像是「幫我盯 2/9–2/13 台北飛沖繩來回，降價跟我們說」，降價它會直接在群組講，不用每天自己刷😂\n\nLINE 搜尋 @okie.chat 加好友，拉進旅遊群組就能用"
+      ],
+      "buffer_post_id": "6af6cef3d8381a679efe04da"
     },
     {
-     "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/fly_kiam/fly-13/02_card.jpg",
-     "alt": "2027 請假攻略沖繩機票省錢版（iPhone 備忘錄）：第 2 頁，兩趟加起來省多少和排假前 checklist"
-    }
-   ],
-   "replies": [
-    "機票我都叫群組裡的 @okie.chat 幫我盯，像是「幫我盯 2/9–2/13 台北飛沖繩來回，降價跟我們說」，降價它會直接在群組講，不用每天自己刷😂\n\nLINE 搜尋 @okie.chat 加好友，拉進旅遊群組就能用"
-   ],
-   "buffer_post_id": "6af6cef3d8381a679efe04da"
-  },
-  {
-   "date_taipei": "2026-11-15",
-   "time_taipei": "21:00",
-   "id": "fly-08",
-   "topic": "日本旅遊",
-   "text": "Suica 儲 ¥2 萬，刷 J 卡比付現金最多省 NT$292🚃\n\nSuica 就是日本的悠遊卡，怎麼儲最划算我自己算過💰\n\n車站買的 Suica 卡只能投現金加值，我都直接在 iPhone 錢包開一張，就能用信用卡儲💳\n\n富邦 J 卡用 iPhone 錢包儲 Suica，一次儲滿 NT$2,000 回饋最高 10%，活動到 12/31⏰\n\n其中 7% 要另外上 Fubon+ App 登錄，跟刷卡加碼是不同活動，11/18 下午 4 點開搶、限量📝\n\n4 個做法跟我怎麼算的都在圖裡，出發前先存起來，到日本照著儲📌\n\nSuica 各刷各的，但計程車、新幹線常常一個人先付，我都叫群組裡的 AI @okie.chat 記，用法放留言～",
-   "images": [
-    {
-     "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/fly_kiam/post08/01_card.jpg",
-     "alt": "日本 Suica 開在 iPhone，刷卡儲值拿回饋（iPhone 備忘錄）：第 1 頁"
+      "date_taipei": "2026-11-15",
+      "time_taipei": "21:00",
+      "id": "fly-08",
+      "topic": "日本旅遊",
+      "text": "Suica 儲 ¥2 萬，刷 J 卡比付現金最多省 NT$292🚃\n\nSuica 就是日本的悠遊卡，怎麼儲最划算我自己算過💰\n\n車站買的 Suica 卡只能投現金加值，我都直接在 iPhone 錢包開一張，就能用信用卡儲💳\n\n富邦 J 卡用 iPhone 錢包儲 Suica，一次儲滿 NT$2,000 回饋最高 10%，活動到 12/31⏰\n\n其中 7% 要另外上 Fubon+ App 登錄，跟刷卡加碼是不同活動，11/18 下午 4 點開搶、限量📝\n\n4 個做法跟我怎麼算的都在圖裡，出發前先存起來，到日本照著儲📌\n\nSuica 各刷各的，但計程車、新幹線常常一個人先付，我都叫群組裡的 AI @okie.chat 記，用法放留言～",
+      "images": [
+        {
+          "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/fly_kiam/post08/01_card.jpg",
+          "alt": "日本 Suica 開在 iPhone，刷卡儲值拿回饋（iPhone 備忘錄）：第 1 頁"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/fly_kiam/post08/02_card.jpg",
+          "alt": "日本 Suica 開在 iPhone，刷卡儲值拿回饋（iPhone 備忘錄）：第 2 頁"
+        }
+      ],
+      "replies": [
+        "車錢誰先墊，我在群組打一句叫 @okie.chat 記就好，回國它會算好誰要給誰多少，不用再翻收據😂\n\nLINE 搜尋 @okie.chat 加好友，拉進旅遊群組就能用"
+      ],
+      "buffer_post_id": "6af6c8b26bb977bd3df1369a"
     },
     {
-     "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/fly_kiam/post08/02_card.jpg",
-     "alt": "日本 Suica 開在 iPhone，刷卡儲值拿回饋（iPhone 備忘錄）：第 2 頁"
-    }
-   ],
-   "replies": [
-    "車錢誰先墊，我在群組打一句叫 @okie.chat 記就好，回國它會算好誰要給誰多少，不用再翻收據😂\n\nLINE 搜尋 @okie.chat 加好友，拉進旅遊群組就能用"
-   ],
-   "buffer_post_id": "6af6c8b26bb977bd3df1369a"
-  },
-  {
-   "date_taipei": "2026-11-16",
-   "time_taipei": "12:00",
-   "id": "fly-02",
-   "topic": "韓國旅遊",
-   "text": "去韓國刷 NT$3 萬，做對做錯差 NT$2,500 多😵‍💫\n\n首爾 5 天我自己算過，刷卡、換錢、交通卡整理成這份小筆記💰\n\n店員問要刷台幣還韓元，我一律選韓元💳\n\n韓元現鈔我只先換一點，換太多回國再換回台幣，一來一回會虧💸\n\n在首爾天天搭地鐵，我改買氣候同行卡 5 天搭到飽，不用一直加值 T-money🚇\n\n4 個做法跟我怎麼算的都在圖裡，出發前先存起來，到時候照著做📌\n\n誰先墊錢、誰刷卡，我都丟給 LINE 群組裡的 AI @okie.chat 記帳，用法放留言👇",
-   "images": [
-    {
-     "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/fly_kiam/post02/01_card.jpg",
-     "alt": "韓國刷卡換錢小筆記（iPhone 備忘錄）：第 1 頁"
+      "date_taipei": "2026-11-16",
+      "time_taipei": "12:00",
+      "id": "fly-02",
+      "topic": "韓國旅遊",
+      "text": "去韓國刷 NT$3 萬，做對做錯差 NT$2,500 多😵‍💫\n\n首爾 5 天我自己算過，刷卡、換錢、交通卡整理成這份小筆記💰\n\n店員問要刷台幣還韓元，我一律選韓元💳\n\n韓元現鈔我只先換一點，換太多回國再換回台幣，一來一回會虧💸\n\n在首爾天天搭地鐵，我改買氣候同行卡 5 天搭到飽，不用一直加值 T-money🚇\n\n4 個做法跟我怎麼算的都在圖裡，出發前先存起來，到時候照著做📌\n\n誰先墊錢、誰刷卡，我都丟給 LINE 群組裡的 AI @okie.chat 記帳，用法放留言👇",
+      "images": [
+        {
+          "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/fly_kiam/post02/01_card.jpg",
+          "alt": "韓國刷卡換錢小筆記（iPhone 備忘錄）：第 1 頁"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/fly_kiam/post02/02_card.jpg",
+          "alt": "韓國刷卡換錢小筆記（iPhone 備忘錄）：第 2 頁"
+        }
+      ],
+      "replies": [
+        "富邦 J 卡在韓國實體店「每筆刷滿 NT$1,000，回饋再加 3%」要先上網登錄，11/20 下午 4 點開放、額滿就沒了，我直接在群組叫 @okie.chat 提醒我；誰先刷卡墊錢也叫它記，回國它會算好誰要給誰多少😂\n\nLINE 搜尋 @okie.chat 加好友，拉進旅遊群組就能用"
+      ],
+      "buffer_post_id": "6af6c8c86bb977bd3df13b2d"
     },
     {
-     "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/fly_kiam/post02/02_card.jpg",
-     "alt": "韓國刷卡換錢小筆記（iPhone 備忘錄）：第 2 頁"
-    }
-   ],
-   "replies": [
-    "富邦 J 卡在韓國實體店「每筆刷滿 NT$1,000，回饋再加 3%」要先上網登錄，11/20 下午 4 點開放、額滿就沒了，我直接在群組叫 @okie.chat 提醒我；誰先刷卡墊錢也叫它記，回國它會算好誰要給誰多少😂\n\nLINE 搜尋 @okie.chat 加好友，拉進旅遊群組就能用"
-   ],
-   "buffer_post_id": "6af6c8c86bb977bd3df13b2d"
-  },
-  {
-   "date_taipei": "2026-11-16",
-   "time_taipei": "18:00",
-   "id": "fly-14",
-   "topic": "日本旅遊",
-   "text": "2027 清明去福岡，晚 4 天出發，機票差 NT$14,297😵‍💫\n\n2027 行事曆出來，大家都在算怎麼請假📅 我順便查了台北飛福岡，連假一開始就出發真的最貴💸\n\n清明請 4/7–4/9 可以放 9 天👉 前 4 天連假先在台灣掃墓、休息，後面請假接週末再出國\n比連假第一天就飛多請 2 天假，福岡來回省 NT$14,297🌸\n\n春節也一樣，晚 5 天出發、多請 2 天假，省 NT$11,700🧧\n\n哪天出發、請幾天、多少錢都整理在圖裡，排假前先存📌 也傳給要一起去福岡的人\n\n票價每天在變，我都丟給 LINE 群組裡的 AI @okie.chat 幫我盯，用法放留言～",
-   "images": [
-    {
-     "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/fly_kiam/fly-14/01_card.jpg",
-     "alt": "2027 請假攻略福岡機票省錢版（iPhone 備忘錄）：第 1 頁，清明、春節哪天出發的福岡來回票價"
+      "date_taipei": "2026-11-16",
+      "time_taipei": "18:00",
+      "id": "fly-14",
+      "topic": "日本旅遊",
+      "text": "2027 清明去福岡，晚 4 天出發，機票差 NT$14,297😵‍💫\n\n2027 行事曆出來，大家都在算怎麼請假📅 我順便查了台北飛福岡，連假一開始就出發真的最貴💸\n\n清明請 4/7–4/9 可以放 9 天👉 前 4 天連假先在台灣掃墓、休息，後面請假接週末再出國\n比連假第一天就飛多請 2 天假，福岡來回省 NT$14,297🌸\n\n春節也一樣，晚 5 天出發、多請 2 天假，省 NT$11,700🧧\n\n哪天出發、請幾天、多少錢都整理在圖裡，排假前先存📌 也傳給要一起去福岡的人\n\n票價每天在變，我都丟給 LINE 群組裡的 AI @okie.chat 幫我盯，用法放留言～",
+      "images": [
+        {
+          "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/fly_kiam/fly-14/01_card.jpg",
+          "alt": "2027 請假攻略福岡機票省錢版（iPhone 備忘錄）：第 1 頁，清明、春節哪天出發的福岡來回票價"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/fly_kiam/fly-14/02_card.jpg",
+          "alt": "2027 請假攻略福岡機票省錢版（iPhone 備忘錄）：第 2 頁，清明前一天出發反而更貴、兩趟加起來省多少和排假前 checklist"
+        }
+      ],
+      "replies": [
+        "機票我都叫群組裡的 @okie.chat 幫我盯，像是「幫我盯 4/7–4/11 台北飛福岡來回，降價跟我們說」，降價它會直接在群組講，不用每天自己刷😂\n\nLINE 搜尋 @okie.chat 加好友，拉進旅遊群組就能用"
+      ],
+      "buffer_post_id": "6af6cef46d858908964d23ad"
     },
     {
-     "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/fly_kiam/fly-14/02_card.jpg",
-     "alt": "2027 請假攻略福岡機票省錢版（iPhone 備忘錄）：第 2 頁，清明前一天出發反而更貴、兩趟加起來省多少和排假前 checklist"
-    }
-   ],
-   "replies": [
-    "機票我都叫群組裡的 @okie.chat 幫我盯，像是「幫我盯 4/7–4/11 台北飛福岡來回，降價跟我們說」，降價它會直接在群組講，不用每天自己刷😂\n\nLINE 搜尋 @okie.chat 加好友，拉進旅遊群組就能用"
-   ],
-   "buffer_post_id": "6af6cef46d858908964d23ad"
-  },
-  {
-   "date_taipei": "2026-11-16",
-   "time_taipei": "21:00",
-   "id": "fly-24",
-   "topic": "便宜機票",
-   "text": "好奇大家都怎麼訂到萬元以下的來回機票嗎？\n\n我的方法：城市先不要定死✈️\n1月想去日本玩5天 東京大阪福岡都可以\n丟給LINE群組裡的 @okie.chat 一次比完\n同樣1/7出發 直飛來回\n東京10,264、福岡11,215\n大阪只要7,930（凌晨的班）\n跟福岡比 選大阪兩個人就省6千5😆\n\n反正我只是想去日本 去哪都開心\n多出來的錢拿去道頓堀吃章魚燒🐙",
-   "images": [
-    {
-     "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/fly_kiam/fly-24/01_card.jpg",
-     "alt": "2027 年 1 月去日本 5 天去哪最便宜（iPhone 備忘錄）：同樣 1/7 出發，東京、福岡跟大阪比，選大阪一人和兩人各省多少"
+      "date_taipei": "2026-11-16",
+      "time_taipei": "21:00",
+      "id": "fly-24",
+      "topic": "便宜機票",
+      "text": "好奇大家都怎麼訂到萬元以下的來回機票嗎？\n\n我的方法：城市先不要定死✈️\n1月想去日本玩5天 東京大阪福岡都可以\n丟給LINE群組裡的 @okie.chat 一次比完\n同樣1/7出發 直飛來回\n東京10,264、福岡11,215\n大阪只要7,930（凌晨的班）\n跟福岡比 選大阪兩個人就省6千5😆\n\n反正我只是想去日本 去哪都開心\n多出來的錢拿去道頓堀吃章魚燒🐙",
+      "images": [
+        {
+          "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/fly_kiam/fly-24/01_card.jpg",
+          "alt": "2027 年 1 月去日本 5 天去哪最便宜（iPhone 備忘錄）：同樣 1/7 出發，東京、福岡跟大阪比，選大阪一人和兩人各省多少"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/fly_kiam/fly-24/02_line.jpg",
+          "alt": "LINE 群組對話（示意）：問 okie 1/7 去 1/11 回、東京大阪福岡只要直飛哪裡最便宜，okie 一次比完三個城市，大阪最便宜"
+        }
+      ],
+      "buffer_post_id": "6afacc8560a910801c82e7a0"
     },
     {
-     "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/fly_kiam/fly-24/02_line.jpg",
-     "alt": "LINE 群組對話（示意）：問 okie 1/7 去 1/11 回、東京大阪福岡只要直飛哪裡最便宜，okie 一次比完三個城市，大阪最便宜"
-    }
-   ],
-   "buffer_post_id": "6afacc8560a910801c82e7a0"
-  },
-  {
-   "date_taipei": "2026-11-17",
-   "time_taipei": "12:00",
-   "id": "fly-19",
-   "topic": "韓國旅遊",
-   "text": "在首爾晚上搭計程車，這 3 個地方沒注意，一趟旅行可能多付約 NT$500😵‍💫\n\n我把首爾計程車的夜間價錢算了一下🚕\n\n晚上 11 點到凌晨 2 點，跳表直接加 4 成，過了 11 點還在車上也會跟著變貴，同一段路 11 點前坐完就便宜一截🌙\n\n黑色的模範計程車（比較高級的那種）起跳就比較貴，叫車選一般的橘色、銀色、白色車就好🚖\n\n首爾和仁川機場之間不能加「市外加成」（開出市區才加的錢），深夜加成以外又多加 20% 就要講✈️\n\n3 個地方怎麼避開、我怎麼算的都在圖裡，去首爾前先存📌 也傳給要一起去的人\n\n晚上要回飯店前，可以在 LINE 群組問 AI @okie.chat 末班地鐵大概幾點，它會上網幫大家查，用法放留言～",
-   "images": [
-    {
-     "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/fly_kiam/fly-19/01_card.jpg",
-     "alt": "首爾晚上搭計程車容易多付的 3 個地方 🚕（iPhone 備忘錄）：第 1 頁，晚上 11 點後跳表加 4 成、黑色模範計程車比較貴，各多付多少和怎麼避開"
+      "date_taipei": "2026-11-17",
+      "time_taipei": "12:00",
+      "id": "fly-19",
+      "topic": "韓國旅遊",
+      "text": "在首爾晚上搭計程車，這 3 個地方沒注意，一趟旅行可能多付約 NT$500😵‍💫\n\n我把首爾計程車的夜間價錢算了一下🚕\n\n晚上 11 點到凌晨 2 點，跳表直接加 4 成，過了 11 點還在車上也會跟著變貴，同一段路 11 點前坐完就便宜一截🌙\n\n黑色的模範計程車（比較高級的那種）起跳就比較貴，叫車選一般的橘色、銀色、白色車就好🚖\n\n首爾和仁川機場之間不能加「市外加成」（開出市區才加的錢），深夜加成以外又多加 20% 就要講✈️\n\n3 個地方怎麼避開、我怎麼算的都在圖裡，去首爾前先存📌 也傳給要一起去的人\n\n晚上要回飯店前，可以在 LINE 群組問 AI @okie.chat 末班地鐵大概幾點，它會上網幫大家查，用法放留言～",
+      "images": [
+        {
+          "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/fly_kiam/fly-19/01_card.jpg",
+          "alt": "首爾晚上搭計程車容易多付的 3 個地方 🚕（iPhone 備忘錄）：第 1 頁，晚上 11 點後跳表加 4 成、黑色模範計程車比較貴，各多付多少和怎麼避開"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/fly_kiam/fly-19/02_card.jpg",
+          "alt": "首爾晚上搭計程車容易多付的 3 個地方 🚕（iPhone 備忘錄）：第 2 頁，去仁川機場被多加市外加成、3 個加起來多少和晚上出門前 checklist"
+        }
+      ],
+      "replies": [
+        "在群組裡問 @okie.chat「明洞站往弘大方向的末班地鐵幾點？」，它會上網幫大家查，不用一群人各自滑手機查😂 出發前再用地圖 App 對一下就好\n\nLINE 搜尋 @okie.chat 加好友，拉進旅遊群組就能用"
+      ],
+      "buffer_post_id": "6afaf1010c2af02527dcf394"
     },
     {
-     "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/fly_kiam/fly-19/02_card.jpg",
-     "alt": "首爾晚上搭計程車容易多付的 3 個地方 🚕（iPhone 備忘錄）：第 2 頁，去仁川機場被多加市外加成、3 個加起來多少和晚上出門前 checklist"
-    }
-   ],
-   "replies": [
-    "在群組裡問 @okie.chat「明洞站往弘大方向的末班地鐵幾點？」，它會上網幫大家查，不用一群人各自滑手機查😂 出發前再用地圖 App 對一下就好\n\nLINE 搜尋 @okie.chat 加好友，拉進旅遊群組就能用"
-   ],
-   "buffer_post_id": "6afaf1010c2af02527dcf394"
-  },
-  {
-   "date_taipei": "2026-11-17",
-   "time_taipei": "18:00",
-   "id": "fly-16",
-   "topic": "北海道旅遊",
-   "text": "2027 清明去札幌，晚 4 天出發，機票差 NT$11,260😵‍💫\n\n2027 行事曆出來，大家都在算怎麼請假📅 我順便查了台北飛札幌，清明連假一開始就出發真的最貴💸\n\n清明請 4/7–4/9 可以放 9 天👉 前半段在台灣休息，後半段再去北海道\n比連假第一天出發多請 2 天假，札幌來回就省 NT$11,260🌸\n\n但春節去札幌，晚幾天出發也沒差多少，又剛好撞到雪祭❄️\n\n哪天出發、請幾天、多少錢都整理在圖裡，排假前先存📌 也傳給要一起去北海道的人\n\n票價每天在變，我都丟給 LINE 群組裡的 AI @okie.chat 幫我盯，用法放留言～",
-   "images": [
-    {
-     "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/fly_kiam/fly-16/01_card.jpg",
-     "alt": "2027 請假攻略札幌機票省錢版（iPhone 備忘錄）：第 1 頁，清明晚幾天出發的札幌來回票價，和清明別在連假前一天出發"
+      "date_taipei": "2026-11-17",
+      "time_taipei": "18:00",
+      "id": "fly-16",
+      "topic": "北海道旅遊",
+      "text": "2027 清明去札幌，晚 4 天出發，機票差 NT$11,260😵‍💫\n\n2027 行事曆出來，大家都在算怎麼請假📅 我順便查了台北飛札幌，清明連假一開始就出發真的最貴💸\n\n清明請 4/7–4/9 可以放 9 天👉 前半段在台灣休息，後半段再去北海道\n比連假第一天出發多請 2 天假，札幌來回就省 NT$11,260🌸\n\n但春節去札幌，晚幾天出發也沒差多少，又剛好撞到雪祭❄️\n\n哪天出發、請幾天、多少錢都整理在圖裡，排假前先存📌 也傳給要一起去北海道的人\n\n票價每天在變，我都丟給 LINE 群組裡的 AI @okie.chat 幫我盯，用法放留言～",
+      "images": [
+        {
+          "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/fly_kiam/fly-16/01_card.jpg",
+          "alt": "2027 請假攻略札幌機票省錢版（iPhone 備忘錄）：第 1 頁，清明晚幾天出發的札幌來回票價，和清明別在連假前一天出發"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/fly_kiam/fly-16/02_card.jpg",
+          "alt": "2027 請假攻略札幌機票省錢版（iPhone 備忘錄）：第 2 頁，春節去札幌晚出發也省不多（撞到雪祭）、清明後半段最划算，和排假前 checklist"
+        }
+      ],
+      "replies": [
+        "機票我都叫群組裡的 @okie.chat 幫我盯，像是「幫我盯 4/7–4/11 台北飛札幌來回，降價跟我們說」，降價它會直接在群組講，不用每天自己刷😂\n\nLINE 搜尋 @okie.chat 加好友，拉進旅遊群組就能用"
+      ],
+      "buffer_post_id": "6af6cef56da77f9a4687a704"
     },
     {
-     "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/fly_kiam/fly-16/02_card.jpg",
-     "alt": "2027 請假攻略札幌機票省錢版（iPhone 備忘錄）：第 2 頁，春節去札幌晚出發也省不多（撞到雪祭）、清明後半段最划算，和排假前 checklist"
-    }
-   ],
-   "replies": [
-    "機票我都叫群組裡的 @okie.chat 幫我盯，像是「幫我盯 4/7–4/11 台北飛札幌來回，降價跟我們說」，降價它會直接在群組講，不用每天自己刷😂\n\nLINE 搜尋 @okie.chat 加好友，拉進旅遊群組就能用"
-   ],
-   "buffer_post_id": "6af6cef56da77f9a4687a704"
-  },
-  {
-   "date_taipei": "2026-11-17",
-   "time_taipei": "21:00",
-   "id": "fly-23",
-   "topic": "便宜機票",
-   "text": "訂機票小撇步：過年想飛日本 過完年再出發✈️\n\n本來想除夕飛福岡玩5天\n直飛來回一個人要2萬8千多😱\n叫LINE群組裡的 @okie.chat 把整個2月翻一輪\n2/22出發只要9,281\n同樣5天 一人省快2萬\n\n大阪、東京也一樣\n過完年都不用1萬 一人省1萬多\n\n年夜飯照樣在家吃 過完年再飛\n錢包跟爸媽都開心🥹",
-   "images": [
-    {
-     "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/fly_kiam/fly-23/01_card.jpg",
-     "alt": "2027 過年去日本 5 天，過完年再出發省多少（iPhone 備忘錄）：福岡、大阪、東京各比除夕 2/5 出發和過完年最便宜那天，每人省多少"
+      "date_taipei": "2026-11-17",
+      "time_taipei": "21:00",
+      "id": "fly-23",
+      "topic": "便宜機票",
+      "text": "訂機票小撇步：過年想飛日本 過完年再出發✈️\n\n本來想除夕飛福岡玩5天\n直飛來回一個人要2萬8千多😱\n叫LINE群組裡的 @okie.chat 把整個2月翻一輪\n2/22出發只要9,281\n同樣5天 一人省快2萬\n\n大阪、東京也一樣\n過完年都不用1萬 一人省1萬多\n\n年夜飯照樣在家吃 過完年再飛\n錢包跟爸媽都開心🥹",
+      "images": [
+        {
+          "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/fly_kiam/fly-23/01_card.jpg",
+          "alt": "2027 過年去日本 5 天，過完年再出發省多少（iPhone 備忘錄）：福岡、大阪、東京各比除夕 2/5 出發和過完年最便宜那天，每人省多少"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/fly_kiam/fly-23/02_line.jpg",
+          "alt": "LINE 群組對話（示意）：問 okie 2 月去福岡玩 5 天哪天出發最便宜，okie 回「便宜的日子」卡，列出 2 月最便宜的 7 個出發日"
+        }
+      ],
+      "buffer_post_id": "6afacc8606e1675856df348b"
     },
     {
-     "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/fly_kiam/fly-23/02_line.jpg",
-     "alt": "LINE 群組對話（示意）：問 okie 2 月去福岡玩 5 天哪天出發最便宜，okie 回「便宜的日子」卡，列出 2 月最便宜的 7 個出發日"
-    }
-   ],
-   "buffer_post_id": "6afacc8606e1675856df348b"
-  },
-  {
-   "date_taipei": "2026-11-18",
-   "time_taipei": "12:00",
-   "id": "fly-25",
-   "topic": "日本旅遊",
-   "text": "銀座也吃得到便宜宵夜！一碗拉麵不到 ¥1,000\n\n住銀座凌晨1點餓到睡不著\n本來以為銀座吃什麼都很貴\n把飯店的 Google 地圖連結丟進LINE群組\n問 @okie.chat「這附近有推薦便宜的宵夜嗎？」\n結果還真的有\n\n很多AI連地圖連結都打不開 這個直接知道我在哪\n真的太好用",
-   "images": [
-    {
-     "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/fly_kiam/fly-25/01_ask.jpg",
-     "alt": "LINE 群組截圖：凌晨 1 點貼上銀座飯店的 Google 地圖連結，問 @okie 這附近有推薦便宜的宵夜嗎，okie 回日高屋東銀座店 24 小時、中華そば ¥420、拉麵煎餃套餐 ¥700，還有開到 4 點的函館らーめん 船見坂"
+      "date_taipei": "2026-11-18",
+      "time_taipei": "12:00",
+      "id": "fly-25",
+      "topic": "日本旅遊",
+      "text": "銀座也吃得到便宜宵夜！一碗拉麵不到 ¥1,000\n\n住銀座凌晨1點餓到睡不著\n本來以為銀座吃什麼都很貴\n把飯店的 Google 地圖連結丟進LINE群組\n問 @okie.chat「這附近有推薦便宜的宵夜嗎？」\n結果還真的有\n\n很多AI連地圖連結都打不開 這個直接知道我在哪\n真的太好用",
+      "images": [
+        {
+          "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/fly_kiam/fly-25/01_ask.jpg",
+          "alt": "LINE 群組截圖：凌晨 1 點貼上銀座飯店的 Google 地圖連結，問 @okie 這附近有推薦便宜的宵夜嗎，okie 回日高屋東銀座店 24 小時、中華そば ¥420、拉麵煎餃套餐 ¥700，還有開到 4 點的函館らーめん 船見坂"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/fly_kiam/fly-25/02_cards.jpg",
+          "alt": "LINE 群組截圖：okie 的店家卡片（日高屋 東銀座店，24 小時營業，中華そば ¥420 起），朋友回「420円？？在銀座？」「日高屋走起」"
+        }
+      ],
+      "buffer_post_id": "6afbdeb4df36f4d8256ccc72"
     },
     {
-     "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/fly_kiam/fly-25/02_cards.jpg",
-     "alt": "LINE 群組截圖：okie 的店家卡片（日高屋 東銀座店，24 小時營業，中華そば ¥420 起），朋友回「420円？？在銀座？」「日高屋走起」"
-    }
-   ],
-   "buffer_post_id": "6afbdeb4df36f4d8256ccc72"
-  },
-  {
-   "date_taipei": "2026-11-18",
-   "time_taipei": "18:00",
-   "id": "fly-15",
-   "topic": "泰國旅遊",
-   "text": "2027 春節去曼谷，晚 5 天出發，機票差 NT$7,591😵‍💫\n\n2027 行事曆出來，大家都在算怎麼請假📅 我順便查了台北飛曼谷，結果春節跟清明不太一樣💸\n\n春節請 2/11、2/12 可以放 11 天👉 前半段在家過年，後半段再去曼谷\n多用這 2 天假，來回省 NT$7,591🧧\n\n清明我查了，晚幾天出發沒有比較便宜，照連假出發就好，不用多請假🌴\n\n哪天出發、請幾天、多少錢都整理在圖裡，排假前先存📌 也傳給要一起去曼谷的人\n\n票價每天在變，我都丟給 LINE 群組裡的 AI @okie.chat 幫我盯，用法放留言～",
-   "images": [
-    {
-     "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/fly_kiam/fly-15/01_card_v2.jpg",
-     "alt": "2027 請假攻略曼谷機票省錢版（iPhone 備忘錄）：第 1 頁，春節、清明哪天出發的曼谷來回票價"
+      "date_taipei": "2026-11-18",
+      "time_taipei": "18:00",
+      "id": "fly-15",
+      "topic": "泰國旅遊",
+      "text": "2027 春節去曼谷，晚 5 天出發，機票差 NT$7,591😵‍💫\n\n2027 行事曆出來，大家都在算怎麼請假📅 我順便查了台北飛曼谷，結果春節跟清明不太一樣💸\n\n春節請 2/11、2/12 可以放 11 天👉 前半段在家過年，後半段再去曼谷\n多用這 2 天假，來回省 NT$7,591🧧\n\n清明我查了，晚幾天出發沒有比較便宜，照連假出發就好，不用多請假🌴\n\n哪天出發、請幾天、多少錢都整理在圖裡，排假前先存📌 也傳給要一起去曼谷的人\n\n票價每天在變，我都丟給 LINE 群組裡的 AI @okie.chat 幫我盯，用法放留言～",
+      "images": [
+        {
+          "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/fly_kiam/fly-15/01_card_v2.jpg",
+          "alt": "2027 請假攻略曼谷機票省錢版（iPhone 備忘錄）：第 1 頁，春節、清明哪天出發的曼谷來回票價"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/fly_kiam/fly-15/02_card.jpg",
+          "alt": "2027 請假攻略曼谷機票省錢版（iPhone 備忘錄）：第 2 頁，清明別在連假前一天出發、兩趟加起來省多少和排假前 checklist"
+        }
+      ],
+      "replies": [
+        "機票我都叫群組裡的 @okie.chat 幫我盯，像是「幫我盯 2/9–2/13 台北飛曼谷來回，降價跟我們說」，降價它會直接在群組講，不用每天自己刷😂\n\nLINE 搜尋 @okie.chat 加好友，拉進旅遊群組就能用"
+      ],
+      "buffer_post_id": "6af6cef66d858908964d255b"
     },
     {
-     "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/fly_kiam/fly-15/02_card.jpg",
-     "alt": "2027 請假攻略曼谷機票省錢版（iPhone 備忘錄）：第 2 頁，清明別在連假前一天出發、兩趟加起來省多少和排假前 checklist"
-    }
-   ],
-   "replies": [
-    "機票我都叫群組裡的 @okie.chat 幫我盯，像是「幫我盯 2/9–2/13 台北飛曼谷來回，降價跟我們說」，降價它會直接在群組講，不用每天自己刷😂\n\nLINE 搜尋 @okie.chat 加好友，拉進旅遊群組就能用"
-   ],
-   "buffer_post_id": "6af6cef66d858908964d255b"
-  },
-  {
-   "date_taipei": "2026-11-18",
-   "time_taipei": "21:00",
-   "id": "fly-31",
-   "topic": "滑雪",
-   "text": "一定要大推一下！⛷️\nLINE裡面直接追蹤滑雪巴士開賣 太方便了惹😻\n\n今年冬天要跟朋友去北海道滑雪\nKiroro的巴士套票一直不知道哪天開賣\n每天刷官網刷到懷疑人生\n\n後來直接在LINE群組叫 @okie.chat 每天幫我盯\n結果開賣那天一早就收到通知 手刀訂好四天！\n套票比分開買 兩個人省了快3萬日幣…\n\n真的超開心🥹\n每年都在搶滑雪巴士的 趕快用起來！",
-   "images": [
-    {
-     "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/fly_kiam/fly-31/01_alert.jpg",
-     "alt": "LINE 群組截圖（示意）：10/21 早上 okie 通知小樽出發到 Kiroro 的滑雪巴士套票開放預約了（巴士＋6 小時纜車券，每人 ¥9,000）；我問套票跟分開買哪個划算，okie 回套票比較划算：分開買要來回巴士 ¥4,400＋早鳥一日券 ¥8,200；套票每人每天省 ¥3,600，兩個人滑四天總共省 ¥28,800；鉛筆問手刀訂了嗎，我說四天都訂好了"
+      "date_taipei": "2026-11-18",
+      "time_taipei": "21:00",
+      "id": "fly-31",
+      "topic": "滑雪",
+      "text": "一定要大推一下！⛷️\nLINE裡面直接追蹤滑雪巴士開賣 太方便了惹😻\n\n今年冬天要跟朋友去北海道滑雪\nKiroro的巴士套票一直不知道哪天開賣\n每天刷官網刷到懷疑人生\n\n後來直接在LINE群組叫 @okie.chat 每天幫我盯\n結果開賣那天一早就收到通知 手刀訂好四天！\n套票比分開買 兩個人省了快3萬日幣…\n\n真的超開心🥹\n每年都在搶滑雪巴士的 趕快用起來！",
+      "images": [
+        {
+          "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/fly_kiam/fly-31/01_alert.jpg",
+          "alt": "LINE 群組截圖（示意）：10/21 早上 okie 通知小樽出發到 Kiroro 的滑雪巴士套票開放預約了（巴士＋6 小時纜車券，每人 ¥9,000）；我問套票跟分開買哪個划算，okie 回套票比較划算：分開買要來回巴士 ¥4,400＋早鳥一日券 ¥8,200；套票每人每天省 ¥3,600，兩個人滑四天總共省 ¥28,800；鉛筆問手刀訂了嗎，我說四天都訂好了"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/fly_kiam/fly-31/02_setup.jpg",
+          "alt": "LINE 群組截圖（示意）：10/16 鉛筆問 Kiroro 那條巴士到底什麼時候開賣，我說每天都在刷官網；我請 @okie 小樽到 Kiroro 的滑雪巴士也每天幫我看一下，開放預約再跟我說；okie 回 🔎 每天早上 9 點幫你查札幌國際、手稻和小樽到 Kiroro 的滑雪巴士，開放預約才通知你、沒變化就不吵你；鉛筆說終於不用每天刷官網了"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/fly_kiam/fly-31/03_page.jpg",
+          "alt": "北海道アクセスネットワーク「【12/19～3/14】キロロ：リフト券パック（小樽市内⇒キロロ⇒小樽市内）」頁面截圖：運行期間 2026年12月19日～2027年3月14日、毎日運行；旅行代金 往路1601便/1603便/1605便 大人 9,000円、小人 6,000円"
+        }
+      ],
+      "buffer_post_id": "6afd7eace6ccf7cfbbbdf2ef"
     },
     {
-     "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/fly_kiam/fly-31/02_setup.jpg",
-     "alt": "LINE 群組截圖（示意）：10/16 鉛筆問 Kiroro 那條巴士到底什麼時候開賣，我說每天都在刷官網；我請 @okie 小樽到 Kiroro 的滑雪巴士也每天幫我看一下，開放預約再跟我說；okie 回 🔎 每天早上 9 點幫你查札幌國際、手稻和小樽到 Kiroro 的滑雪巴士，開放預約才通知你、沒變化就不吵你；鉛筆說終於不用每天刷官網了"
+      "date_taipei": "2026-11-19",
+      "time_taipei": "12:00",
+      "id": "fly-22",
+      "topic": "便宜機票",
+      "text": "訂機票小撇步：日期先不要定死✈️\n\n明年3月想去大阪玩5天\n叫LINE群組裡的 @okie.chat 把整個3月翻一輪\n3/4出發每人7,750\n3/31出發要1萬5千多\n同樣5天 一人省快8千😵‍💫\n\n一天一天查會累死\n一句「3月隨便哪天出發 東京大阪都可以」它就翻完\n還會繼續幫我盯降價 省下來的拿去多吃幾餐燒肉🤤",
+      "images": [
+        {
+          "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/fly_kiam/fly-22/01_card.jpg",
+          "alt": "2027 年 3 月去日本 5 天哪天出發差多少（iPhone 備忘錄）：大阪 3/4 vs 3/31 出發、東京 3/10 vs 3/16 出發、東京大阪最便宜那天比較，各差多少"
+        }
+      ],
+      "buffer_post_id": "6afaf1030b49b20d0d105621"
     },
     {
-     "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/fly_kiam/fly-31/03_page.jpg",
-     "alt": "北海道アクセスネットワーク「【12/19～3/14】キロロ：リフト券パック（小樽市内⇒キロロ⇒小樽市内）」頁面截圖：運行期間 2026年12月19日～2027年3月14日、毎日運行；旅行代金 往路1601便/1603便/1605便 大人 9,000円、小人 6,000円"
-    }
-   ],
-   "buffer_post_id": "6afd7eace6ccf7cfbbbdf2ef"
-  },
-  {
-   "date_taipei": "2026-11-19",
-   "time_taipei": "12:00",
-   "id": "fly-22",
-   "topic": "便宜機票",
-   "text": "訂機票小撇步：日期先不要定死✈️\n\n明年3月想去大阪玩5天\n叫LINE群組裡的 @okie.chat 把整個3月翻一輪\n3/4出發每人7,750\n3/31出發要1萬5千多\n同樣5天 一人省快8千😵‍💫\n\n一天一天查會累死\n一句「3月隨便哪天出發 東京大阪都可以」它就翻完\n還會繼續幫我盯降價 省下來的拿去多吃幾餐燒肉🤤",
-   "images": [
-    {
-     "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/fly_kiam/fly-22/01_card.jpg",
-     "alt": "2027 年 3 月去日本 5 天哪天出發差多少（iPhone 備忘錄）：大阪 3/4 vs 3/31 出發、東京 3/10 vs 3/16 出發、東京大阪最便宜那天比較，各差多少"
-    }
-   ],
-   "buffer_post_id": "6afaf1030b49b20d0d105621"
-  },
-  {
-   "date_taipei": "2026-11-19",
-   "time_taipei": "18:00",
-   "id": "fly-26",
-   "topic": "日本旅遊",
-   "text": "在日本找吃的又怕貴又怕踩雷，我現在都直接丟位置問 AI\n\n以前一群人出國找吃的\n都要每個人低頭滑地圖 一間一間看評論\n\n上次住銀座 半夜1點大家都餓了\n我直接把飯店的 Google 地圖連結丟進LINE群組\n問 @okie.chat「這附近有推薦便宜的宵夜嗎？」\n結果還真的有\n24小時的日高屋 在銀座吃一碗拉麵才 ¥420！\n\n要去日本玩的趕快用起來！",
-   "images": [
-    {
-     "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/fly_kiam/fly-26/01_ask.jpg",
-     "alt": "LINE 群組截圖（示意）：朋友說好餓但怕貴又怕踩雷，凌晨 1 點貼上銀座飯店的 Google 地圖連結，問 @okie 這附近有推薦便宜的宵夜嗎，okie 回日高屋東銀座店 24 小時、中華そば ¥420、拉麵煎餃套餐 ¥700，還有開到 4 點的函館らーめん 船見坂"
+      "date_taipei": "2026-11-19",
+      "time_taipei": "18:00",
+      "id": "fly-26",
+      "topic": "日本旅遊",
+      "text": "在日本找吃的又怕貴又怕踩雷，我現在都直接丟位置問 AI\n\n以前一群人出國找吃的\n都要每個人低頭滑地圖 一間一間看評論\n\n上次住銀座 半夜1點大家都餓了\n我直接把飯店的 Google 地圖連結丟進LINE群組\n問 @okie.chat「這附近有推薦便宜的宵夜嗎？」\n結果還真的有\n24小時的日高屋 在銀座吃一碗拉麵才 ¥420！\n\n要去日本玩的趕快用起來！",
+      "images": [
+        {
+          "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/fly_kiam/fly-26/01_ask.jpg",
+          "alt": "LINE 群組截圖（示意）：朋友說好餓但怕貴又怕踩雷，凌晨 1 點貼上銀座飯店的 Google 地圖連結，問 @okie 這附近有推薦便宜的宵夜嗎，okie 回日高屋東銀座店 24 小時、中華そば ¥420、拉麵煎餃套餐 ¥700，還有開到 4 點的函館らーめん 船見坂"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/fly_kiam/fly-26/02_cards.jpg",
+          "alt": "LINE 群組截圖（示意）：okie 的店家卡片（日高屋 東銀座店 ★3.5、24 小時營業、中華そば ¥420 起），朋友回「日高屋是連鎖的 不會踩雷啦」「拉麵加煎餃才700円 我可以」"
+        }
+      ],
+      "buffer_post_id": "6afbdeb54b26315855c11166"
     },
     {
-     "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/fly_kiam/fly-26/02_cards.jpg",
-     "alt": "LINE 群組截圖（示意）：okie 的店家卡片（日高屋 東銀座店 ★3.5、24 小時營業、中華そば ¥420 起），朋友回「日高屋是連鎖的 不會踩雷啦」「拉麵加煎餃才700円 我可以」"
-    }
-   ],
-   "buffer_post_id": "6afbdeb54b26315855c11166"
-  },
-  {
-   "date_taipei": "2026-11-19",
-   "time_taipei": "21:00",
-   "id": "fly-10",
-   "topic": "日本旅遊",
-   "text": "4 個人去日本花 NT$8 萬，1 個人刷回饋卡最多能多拿 NT$2,400😵‍💫\n\n跟大家各刷沒回饋的卡比，我算過，差別只在用哪張卡刷💳\n\n在日本付的住宿、交通、聚餐，都由 1 個人刷日本回饋高、沒上限的卡，其他人再轉帳給他🏨\n\n刷卡的人出發前就要設好帳戶自動扣繳或電子帳單，不然回饋可能只剩 0.5%⚠️\n\n分錢照信用卡帳單上的台幣算，銀行多收的海外手續費也要一起分🧾\n\n4 個做法跟我怎麼算的都在圖裡，揪團前先存起來，傳給旅伴看📌\n\n誰刷了哪筆、誰該轉多少，我都叫 LINE 群組裡的 AI @okie.chat 記，用法放留言～",
-   "images": [
-    {
-     "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/fly_kiam/post10/01_card.jpg",
-     "alt": "揪團誰刷卡，一人刷高回饋卡、其他人轉帳（iPhone 備忘錄）：第 1 頁"
+      "date_taipei": "2026-11-19",
+      "time_taipei": "21:00",
+      "id": "fly-10",
+      "topic": "日本旅遊",
+      "text": "4 個人去日本花 NT$8 萬，1 個人刷回饋卡最多能多拿 NT$2,400😵‍💫\n\n跟大家各刷沒回饋的卡比，我算過，差別只在用哪張卡刷💳\n\n在日本付的住宿、交通、聚餐，都由 1 個人刷日本回饋高、沒上限的卡，其他人再轉帳給他🏨\n\n刷卡的人出發前就要設好帳戶自動扣繳或電子帳單，不然回饋可能只剩 0.5%⚠️\n\n分錢照信用卡帳單上的台幣算，銀行多收的海外手續費也要一起分🧾\n\n4 個做法跟我怎麼算的都在圖裡，揪團前先存起來，傳給旅伴看📌\n\n誰刷了哪筆、誰該轉多少，我都叫 LINE 群組裡的 AI @okie.chat 記，用法放留言～",
+      "images": [
+        {
+          "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/fly_kiam/post10/01_card.jpg",
+          "alt": "揪團誰刷卡，一人刷高回饋卡、其他人轉帳（iPhone 備忘錄）：第 1 頁"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/fly_kiam/post10/02_card.jpg",
+          "alt": "揪團誰刷卡，一人刷高回饋卡、其他人轉帳（iPhone 備忘錄）：第 2 頁"
+        }
+      ],
+      "replies": [
+        "刷卡的人在群組跟 @okie.chat 說「晚餐刷了 NT$5,100，4 個人分」，它就記下來；回國叫它算，誰要轉給誰多少一次列好，不用一個一個去催😂\n\nLINE 搜尋 @okie.chat 加好友，拉進旅遊群組就能用"
+      ],
+      "buffer_post_id": "6af6c9036bb977bd3df148a7"
     },
     {
-     "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/fly_kiam/post10/02_card.jpg",
-     "alt": "揪團誰刷卡，一人刷高回饋卡、其他人轉帳（iPhone 備忘錄）：第 2 頁"
-    }
-   ],
-   "replies": [
-    "刷卡的人在群組跟 @okie.chat 說「晚餐刷了 NT$5,100，4 個人分」，它就記下來；回國叫它算，誰要轉給誰多少一次列好，不用一個一個去催😂\n\nLINE 搜尋 @okie.chat 加好友，拉進旅遊群組就能用"
-   ],
-   "buffer_post_id": "6af6c9036bb977bd3df148a7"
-  },
-  {
-   "date_taipei": "2026-11-20",
-   "time_taipei": "12:00",
-   "id": "fly-07",
-   "topic": "日本旅遊",
-   "text": "日本花 ¥10 萬，刷錯卡最多差 NT$622😵‍💫\n\n我把換現金、刷卡、掃碼一個一個算過💰\n\n刷沒有日本回饋的卡，1.5% 海外手續費一毛都少不了💳\n\n掃 PayPay（日本很多店用的 QR code 付款）雖然免 1.5%，但匯率是銀行換現金的價，大筆跟回饋卡比不一定划算📱\n\n大筆我都刷富邦 J 卡或玉山熊本熊卡，回饋扣掉手續費還有剩🎌\n\n4 個做法跟我怎麼算的都在圖裡，出發前先存起來，結帳前看一眼📌\n\n要刷哪張卡，我都先在 LINE 群組問 AI @okie.chat，用法放留言～",
-   "images": [
-    {
-     "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/fly_kiam/post07/01_card.jpg",
-     "alt": "日本花 ¥10 萬，刷哪張卡、要不要掃碼（iPhone 備忘錄）：第 1 頁"
+      "date_taipei": "2026-11-20",
+      "time_taipei": "12:00",
+      "id": "fly-07",
+      "topic": "日本旅遊",
+      "text": "日本花 ¥10 萬，刷錯卡最多差 NT$622😵‍💫\n\n我把換現金、刷卡、掃碼一個一個算過💰\n\n刷沒有日本回饋的卡，1.5% 海外手續費一毛都少不了💳\n\n掃 PayPay（日本很多店用的 QR code 付款）雖然免 1.5%，但匯率是銀行換現金的價，大筆跟回饋卡比不一定划算📱\n\n大筆我都刷富邦 J 卡或玉山熊本熊卡，回饋扣掉手續費還有剩🎌\n\n4 個做法跟我怎麼算的都在圖裡，出發前先存起來，結帳前看一眼📌\n\n要刷哪張卡，我都先在 LINE 群組問 AI @okie.chat，用法放留言～",
+      "images": [
+        {
+          "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/fly_kiam/post07/01_card.jpg",
+          "alt": "日本花 ¥10 萬，刷哪張卡、要不要掃碼（iPhone 備忘錄）：第 1 頁"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/fly_kiam/post07/02_card.jpg",
+          "alt": "日本花 ¥10 萬，刷哪張卡、要不要掃碼（iPhone 備忘錄）：第 2 頁"
+        }
+      ],
+      "replies": [
+        "我會直接在旅遊群組問 @okie.chat「我有富邦 J 卡跟熊本熊卡，日本先刷哪張？」，它會跟我說先刷哪張、為什麼。誰刷卡、誰先墊也順便叫它記，回國它會算好誰要給誰多少😂\n\nLINE 搜尋 @okie.chat 加好友，拉進旅遊群組就能用"
+      ],
+      "buffer_post_id": "6af6c92a1d6346d52a67b1a3"
     },
     {
-     "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/fly_kiam/post07/02_card.jpg",
-     "alt": "日本花 ¥10 萬，刷哪張卡、要不要掃碼（iPhone 備忘錄）：第 2 頁"
-    }
-   ],
-   "replies": [
-    "我會直接在旅遊群組問 @okie.chat「我有富邦 J 卡跟熊本熊卡，日本先刷哪張？」，它會跟我說先刷哪張、為什麼。誰刷卡、誰先墊也順便叫它記，回國它會算好誰要給誰多少😂\n\nLINE 搜尋 @okie.chat 加好友，拉進旅遊群組就能用"
-   ],
-   "buffer_post_id": "6af6c92a1d6346d52a67b1a3"
-  },
-  {
-   "date_taipei": "2026-11-20",
-   "time_taipei": "18:00",
-   "id": "fly-34",
-   "topic": "台灣旅遊",
-   "text": "每次搭高鐵都買原價 錢包在哭😭\n\n明明知道有早鳥\n但每次都忘記提早訂\n想起來的時候 65 折早就賣完了🙃\n\n這次直接在群組叫 @okie.chat\n開放訂票那天早上 tag 我們全部人\n\n結果竟然 4 個人來回直接省了 4,200😳\n\n常常搭高鐵回家的 不要再買原價了！",
-   "images": [
-    {
-     "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/fly_kiam/fly-34/01_set.jpg",
-     "alt": "LINE 群組截圖：朋友說下個月底那個週末回高雄、這次一定要買早鳥，另一個說每次都忘記 65 折就沒了，我 tag @okie 請它下週五開放訂票那天早上 8 點 tag 大家提醒，它回「⏰ 好！下週五早上 8:00 會 tag 所有人提醒訂高鐵票」"
+      "date_taipei": "2026-11-20",
+      "time_taipei": "18:00",
+      "id": "fly-34",
+      "topic": "台灣旅遊",
+      "text": "每次搭高鐵都買原價 錢包在哭😭\n\n明明知道有早鳥\n但每次都忘記提早訂\n想起來的時候 65 折早就賣完了🙃\n\n這次直接在群組叫 @okie.chat\n開放訂票那天早上 tag 我們全部人\n\n結果竟然 4 個人來回直接省了 4,200😳\n\n常常搭高鐵回家的 不要再買原價了！",
+      "images": [
+        {
+          "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/fly_kiam/fly-34/01_set.jpg",
+          "alt": "LINE 群組截圖：朋友說下個月底那個週末回高雄、這次一定要買早鳥，另一個說每次都忘記 65 折就沒了，我 tag @okie 請它下週五開放訂票那天早上 8 點 tag 大家提醒，它回「⏰ 好！下週五早上 8:00 會 tag 所有人提醒訂高鐵票」"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/fly_kiam/fly-34/02_booked.jpg",
+          "alt": "LINE 群組截圖：早上 8:00 @okie @All「今天開放訂票了！記得去訂下個月底回高雄的高鐵🚄」，朋友回「訂到了！4 個人來回都是 65 折🥹」「台北到左營原價 1,490 早鳥一張才 965」「4 個人來回直接省 4,200😳」"
+        }
+      ],
+      "replies": [
+        "想抄作業的👇\n🚄 台北⇄左營 原價 1,490 早鳥 65 折 965\n4 個人來回 11,920 → 7,720\n\n早鳥開放訂票那天就開賣 65 折限量要早點訂\n週末來回挑週五訂 去回程可以一起訂到\n\nLINE 搜尋 @okie.chat 加好友\n拉進群組就能叫它提醒"
+      ],
+      "buffer_post_id": "6affc5310f5eda1a57bd0d56"
     },
     {
-     "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/fly_kiam/fly-34/02_booked.jpg",
-     "alt": "LINE 群組截圖：早上 8:00 @okie @All「今天開放訂票了！記得去訂下個月底回高雄的高鐵🚄」，朋友回「訂到了！4 個人來回都是 65 折🥹」「台北到左營原價 1,490 早鳥一張才 965」「4 個人來回直接省 4,200😳」"
-    }
-   ],
-   "replies": [
-    "想抄作業的👇\n🚄 台北⇄左營 原價 1,490 早鳥 65 折 965\n4 個人來回 11,920 → 7,720\n\n早鳥開放訂票那天就開賣 65 折限量要早點訂\n週末來回挑週五訂 去回程可以一起訂到\n\nLINE 搜尋 @okie.chat 加好友\n拉進群組就能叫它提醒"
-   ],
-   "buffer_post_id": "6affc5310f5eda1a57bd0d56"
-  },
-  {
-   "date_taipei": "2026-11-20",
-   "time_taipei": "21:00",
-   "id": "fly-33",
-   "topic": "釜山旅遊",
-   "text": "室友：12月要不要去釜山 週五出發\n我：週末飯店一定很貴吧⋯\n（叫 @okie.chat 查了一下）\n結果改週一出發 兩個人直接省了1萬多😳\n\n機票其實沒差多少\n主要差在飯店 同一間週末一晚要5千多 平日才1千4😱\n請得到假的 趕快改平日出發！",
-   "images": [
-    {
-     "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/fly_kiam/fly-33/01_compare.jpg",
-     "alt": "LINE 群組截圖（示意）：鉛筆問 12 月要不要去釜山、週五出發週一回來請兩天假就好；我說週末飯店一定很貴吧；我問 @okie 12 月中去釜山 2 個人住海雲台 3 晚，週五出發跟週一出發哪個便宜；okie 回同一間釜山海雲台中心彩鴻酒店公寓（★4.8）：週一出發 12/14–12/17 台灣虎航每人 NT$5,508、每晚 NT$1,406 × 3 晚、2 人共 NT$15,234；週五出發 12/11–12/14 濟州航空每人 NT$5,851（凌晨 2:50 起飛）、每晚 NT$5,298 × 3 晚、2 人共 NT$27,596；週一出發 2 人省 NT$12,362，差最多的是飯店；鉛筆說差一萬多那週一走；我說我去請假"
+      "date_taipei": "2026-11-20",
+      "time_taipei": "21:00",
+      "id": "fly-33",
+      "topic": "釜山旅遊",
+      "text": "室友：12月要不要去釜山 週五出發\n我：週末飯店一定很貴吧⋯\n（叫 @okie.chat 查了一下）\n結果改週一出發 兩個人直接省了1萬多😳\n\n機票其實沒差多少\n主要差在飯店 同一間週末一晚要5千多 平日才1千4😱\n請得到假的 趕快改平日出發！",
+      "images": [
+        {
+          "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/fly_kiam/fly-33/01_compare.jpg",
+          "alt": "LINE 群組截圖（示意）：鉛筆問 12 月要不要去釜山、週五出發週一回來請兩天假就好；我說週末飯店一定很貴吧；我問 @okie 12 月中去釜山 2 個人住海雲台 3 晚，週五出發跟週一出發哪個便宜；okie 回同一間釜山海雲台中心彩鴻酒店公寓（★4.8）：週一出發 12/14–12/17 台灣虎航每人 NT$5,508、每晚 NT$1,406 × 3 晚、2 人共 NT$15,234；週五出發 12/11–12/14 濟州航空每人 NT$5,851（凌晨 2:50 起飛）、每晚 NT$5,298 × 3 晚、2 人共 NT$27,596；週一出發 2 人省 NT$12,362，差最多的是飯店；鉛筆說差一萬多那週一走；我說我去請假"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/fly_kiam/fly-33/02_google_flights.jpg",
+          "alt": "Google 航班截圖：臺北 TPE → 釜山 PUS，12 月 14 日週一 – 12 月 17 日週四來回，最低價格 $5,508 起，目前的票價偏低、比平常便宜 $1,383；台灣虎航 16:50 → 20:00 $5,508、釜山航空 13:25 → 17:00 $5,998（來回票價）"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/fly_kiam/fly-33/03_hotel_weekday.jpg",
+          "alt": "Google 飯店截圖：釜山海雲台中心彩鴻酒店公寓，超值優惠 $1,406、比市價便宜 30%，4.8 顆星（580）、4 星級飯店，12 月 14 日週一 – 12 月 17 日週四、2 位房客"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/fly_kiam/fly-33/04_hotel_weekend.jpg",
+          "alt": "Google 飯店截圖：同一間釜山海雲台中心彩鴻酒店公寓，$5,298，12 月 11 日週五 – 12 月 14 日週一、2 位房客"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/fly_kiam/fly-33/05_photos.jpg",
+          "alt": "Google 飯店的釜山海雲台中心彩鴻酒店公寓相片：高樓窗外的跨海大橋和海景、浴室、窗邊桌椅，下方 $1,406 超值優惠、12 月 14 日至 17 日"
+        }
+      ],
+      "replies": [
+        "想抄作業的👇\n✈️ 台灣虎航 週一16:50飛 回程週四21:00飛 來回一個人5,508\n🏨 釜山海雲台中心彩鴻酒店公寓 走路7分鐘到Centum City站 平日一晚1,406\n週五出發的話同一間一晚要5,298 而且Booking上那個週末已經沒房了\n\n11/19 中午查的 價格每天在變 要去的趕快查一下！"
+      ],
+      "buffer_post_id": "6afea4cf749099bdc71c279b"
     },
     {
-     "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/fly_kiam/fly-33/02_google_flights.jpg",
-     "alt": "Google 航班截圖：臺北 TPE → 釜山 PUS，12 月 14 日週一 – 12 月 17 日週四來回，最低價格 $5,508 起，目前的票價偏低、比平常便宜 $1,383；台灣虎航 16:50 → 20:00 $5,508、釜山航空 13:25 → 17:00 $5,998（來回票價）"
+      "date_taipei": "2026-11-21",
+      "time_taipei": "10:00",
+      "id": "fly-09",
+      "topic": "日本旅遊",
+      "text": "日本藥妝買 ¥3 萬，結帳疊對最多省 NT$1,480😵‍💫\n\n跟什麼都沒做比，優惠券＋退稅＋刷卡疊起來，我自己算過💊\n\n結帳前先拿手機裡的訪日優惠券給店員掃，結完帳通常就不能補了🎟️\n\n日本退稅 11/1 起改了：結帳先照付稅，出境給海關看過東西才退，所以免稅品別托運🧳\n\n退稅可能會被扣手續費，結帳時我都先問店員怎麼退、扣多少💴\n\n5 個做法跟我怎麼算的都在圖裡，出發前先存起來，到時候照著結帳📌\n\n藥妝誰刷的、誰該還多少，我都丟給 LINE 群組裡的 AI @okie.chat 記，用法放留言～",
+      "images": [
+        {
+          "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/fly_kiam/post09/01_card.jpg",
+          "alt": "日本藥妝結帳，優惠券＋退稅＋刷卡怎麼疊（iPhone 備忘錄）：第 1 頁"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/fly_kiam/post09/02_card.jpg",
+          "alt": "日本藥妝結帳，優惠券＋退稅＋刷卡怎麼疊（iPhone 備忘錄）：第 2 頁"
+        }
+      ],
+      "replies": [
+        "一起逛藥妝、一張卡結帳最划算，但回飯店就要算誰買了什麼😂 我都直接在群組跟 @okie.chat 說「這筆 ¥31,350 是我刷的，裡面 ¥8,000 是小美的」，回國它會算好誰要給誰多少\n\nLINE 搜尋 @okie.chat 加好友，拉進旅遊群組就能用"
+      ],
+      "buffer_post_id": "6af6c8dccf5e7843507f760c"
     },
     {
-     "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/fly_kiam/fly-33/03_hotel_weekday.jpg",
-     "alt": "Google 飯店截圖：釜山海雲台中心彩鴻酒店公寓，超值優惠 $1,406、比市價便宜 30%，4.8 顆星（580）、4 星級飯店，12 月 14 日週一 – 12 月 17 日週四、2 位房客"
+      "date_taipei": "2026-11-21",
+      "time_taipei": "17:00",
+      "id": "fly-35",
+      "topic": "追星人",
+      "text": "要去外縣市看演唱會的 真的拜託高鐵都買早鳥（我自己是上次原價買到心在痛 才學乖的啦）\n\n演唱會門票已經夠貴了\n以前都是快出發了才想到要訂車\n早鳥早就沒了 只能乖乖買原價🙃\n\n這次跟朋友搶到高雄場\n直接叫 @okie.chat 在開放訂票那天早上 tag 我們\n\n結果竟然 2 個人來回省了 2,100😳\n\n省下來的錢 剛好多買兩個周邊！",
+      "images": [
+        {
+          "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/fly_kiam/fly-35/01_set.jpg",
+          "alt": "LINE 群組截圖：朋友說高雄場搶到了、下個月底那個週末，這次高鐵一定要買早鳥、上次原價買到心在痛，我 tag okie 請它下週五開放訂那個週末的高鐵那天早上 8 點 tag 我們，它回「⏰ 好！下週五早上 8:00 會 tag 所有人提醒訂高鐵票」，朋友回「太好了 這次不要再當盤子了🤣」"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/fly_kiam/fly-35/02_booked.jpg",
+          "alt": "LINE 群組截圖：早上 8:00 okie @All「今天開放訂票了！記得去訂看演唱會的高鐵🚄」，朋友說「還好有 tag 我差點忘了」「訂到了！來回都是 65 折🙌」，我說「台北到左營原價 1,490 早鳥一張才 965」，朋友說「2 個人來回省 2,100 剛好多買兩個周邊🤣」"
+        }
+      ],
+      "replies": [
+        "想抄作業的👇\n🚄 台北⇄左營 原價 1,490 早鳥 965\n2 個人來回省 2,100\n\n早鳥限量 不是每班都有 開放第一天就要搶\n\nLINE 搜尋 @okie.chat 加好友\n拉進群組就能叫它提醒"
+      ],
+      "buffer_post_id": "6affc532738ce4635f84e60e"
     },
     {
-     "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/fly_kiam/fly-33/04_hotel_weekend.jpg",
-     "alt": "Google 飯店截圖：同一間釜山海雲台中心彩鴻酒店公寓，$5,298，12 月 11 日週五 – 12 月 14 日週一、2 位房客"
+      "date_taipei": "2026-11-21",
+      "time_taipei": "21:00",
+      "id": "fly-29",
+      "topic": "日本旅遊",
+      "text": "出國回來最怕的就是算錢😭\n日幣台幣換來換去 還要算誰欠誰 每次都算到懷疑人生\n\n這次去京都 誰付了什麼都順手跟群組裡的 @okie.chat 講一聲\n回來只說一句「結算 換成台幣」\n結果竟然直接算好誰要轉給誰！\n\n出國老是在幫朋友墊錢的 趕快用起來！",
+      "images": [
+        {
+          "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/fly_kiam/fly-29/01_settle.jpg",
+          "alt": "LINE 群組截圖（示意）：說「結算 換成台幣」，okie 回結算單：5 筆 ¥22,230，全部換成 TWD（1 JPY = 0.20645455 TWD，11/3 市場匯率）；Kiam 應收 NT$2,555、星球應收 NT$302、鉛筆應付 NT$2,857；轉帳（已簡化）鉛筆 → Kiam NT$2,555、鉛筆 → 星球 NT$302；換算尾差 +NT$1 由 Kiam 吸收"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/fly_kiam/fly-29/02_log.jpg",
+          "alt": "LINE 群組截圖（示意）：10/28 鉛筆說卡刷不過，我說「新幹線票 ¥13,870 我先幫鉛筆付」，okie 回已記帳卡片：新幹線票 ¥13,870，Kiam 付，10/28，鉛筆分攤 ¥13,870；鉛筆回感恩 回去再算"
+        }
+      ],
+      "buffer_post_id": "6afc2c84c809b57df24cdaef"
     },
     {
-     "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/fly_kiam/fly-33/05_photos.jpg",
-     "alt": "Google 飯店的釜山海雲台中心彩鴻酒店公寓相片：高樓窗外的跨海大橋和海景、浴室、窗邊桌椅，下方 $1,406 超值優惠、12 月 14 日至 17 日"
-    }
-   ],
-   "replies": [
-    "想抄作業的👇\n✈️ 台灣虎航 週一16:50飛 回程週四21:00飛 來回一個人5,508\n🏨 釜山海雲台中心彩鴻酒店公寓 走路7分鐘到Centum City站 平日一晚1,406\n週五出發的話同一間一晚要5,298 而且Booking上那個週末已經沒房了\n\n11/19 中午查的 價格每天在變 要去的趕快查一下！"
-   ],
-   "buffer_post_id": "6afea4cf749099bdc71c279b"
-  },
-  {
-   "date_taipei": "2026-11-21",
-   "time_taipei": "10:00",
-   "id": "fly-09",
-   "topic": "日本旅遊",
-   "text": "日本藥妝買 ¥3 萬，結帳疊對最多省 NT$1,480😵‍💫\n\n跟什麼都沒做比，優惠券＋退稅＋刷卡疊起來，我自己算過💊\n\n結帳前先拿手機裡的訪日優惠券給店員掃，結完帳通常就不能補了🎟️\n\n日本退稅 11/1 起改了：結帳先照付稅，出境給海關看過東西才退，所以免稅品別托運🧳\n\n退稅可能會被扣手續費，結帳時我都先問店員怎麼退、扣多少💴\n\n5 個做法跟我怎麼算的都在圖裡，出發前先存起來，到時候照著結帳📌\n\n藥妝誰刷的、誰該還多少，我都丟給 LINE 群組裡的 AI @okie.chat 記，用法放留言～",
-   "images": [
-    {
-     "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/fly_kiam/post09/01_card.jpg",
-     "alt": "日本藥妝結帳，優惠券＋退稅＋刷卡怎麼疊（iPhone 備忘錄）：第 1 頁"
+      "date_taipei": "2026-11-22",
+      "time_taipei": "10:00",
+      "id": "fly-21",
+      "topic": "日本旅遊",
+      "text": "成田機場到東京，選錯車 2 個人單程可能多付約 NT$690😵‍💫\n\n我把成田進市區常見的幾種車算了一下🚆\n\n住上野一帶，不一定要搭 Skyliner，京成的アクセス特急（Access 特急）不用買對號座，便宜一半，只是慢約 25 分鐘、白天多半要換一次車🚃\n\n真的想搭 Skyliner，先在網路買優惠票，比現場買便宜🎫\n\n住東京站、銀座，搭 ¥1,500 的機場巴士，比 JR 成田特快 N'EX 單程原價便宜一半以上🚌\n\n3 種情況怎麼選、我怎麼算的都在圖裡，去東京前先存📌 也傳給要一起去的人\n\n出發前我都在 LINE 群組問 AI @okie.chat，從成田到飯店附近那站有哪些車、各要多少錢，用法放留言～",
+      "images": [
+        {
+          "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/fly_kiam/fly-21/01_card.jpg",
+          "alt": "成田到東京市區選對車省多少 🚆（iPhone 備忘錄）：第 1 頁，住上野搭アクセス特急、要搭 Skyliner 先在網路買優惠票，兩人各省多少"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/fly_kiam/fly-21/02_card.jpg",
+          "alt": "成田到東京市區選對車省多少 🚆（iPhone 備忘錄）：第 2 頁，住東京站、銀座搭機場巴士比 N'EX 省多少，和出發前 checklist"
+        }
+      ],
+      "replies": [
+        "我會在群組問它「我們住上野，從成田過去有哪些車、各要多少錢？」，它會上網查好整理給大家，不用各自查😂 出發前再對一下官網就好\n\nLINE 搜尋 @okie.chat 加好友，拉進旅遊群組就能用"
+      ],
+      "buffer_post_id": "6afaf1040c2af02527dcf5c9"
     },
     {
-     "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/fly_kiam/post09/02_card.jpg",
-     "alt": "日本藥妝結帳，優惠券＋退稅＋刷卡怎麼疊（iPhone 備忘錄）：第 2 頁"
-    }
-   ],
-   "replies": [
-    "一起逛藥妝、一張卡結帳最划算，但回飯店就要算誰買了什麼😂 我都直接在群組跟 @okie.chat 說「這筆 ¥31,350 是我刷的，裡面 ¥8,000 是小美的」，回國它會算好誰要給誰多少\n\nLINE 搜尋 @okie.chat 加好友，拉進旅遊群組就能用"
-   ],
-   "buffer_post_id": "6af6c8dccf5e7843507f760c"
-  },
-  {
-   "date_taipei": "2026-11-21",
-   "time_taipei": "17:00",
-   "id": "fly-35",
-   "topic": "追星人",
-   "text": "要去外縣市看演唱會的 真的拜託高鐵都買早鳥（我自己是上次原價買到心在痛 才學乖的啦）\n\n演唱會門票已經夠貴了\n以前都是快出發了才想到要訂車\n早鳥早就沒了 只能乖乖買原價🙃\n\n這次跟朋友搶到高雄場\n直接叫 @okie.chat 在開放訂票那天早上 tag 我們\n\n結果竟然 2 個人來回省了 2,100😳\n\n省下來的錢 剛好多買兩個周邊！",
-   "images": [
-    {
-     "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/fly_kiam/fly-35/01_set.jpg",
-     "alt": "LINE 群組截圖：朋友說高雄場搶到了、下個月底那個週末，這次高鐵一定要買早鳥、上次原價買到心在痛，我 tag okie 請它下週五開放訂那個週末的高鐵那天早上 8 點 tag 我們，它回「⏰ 好！下週五早上 8:00 會 tag 所有人提醒訂高鐵票」，朋友回「太好了 這次不要再當盤子了🤣」"
+      "date_taipei": "2026-11-22",
+      "time_taipei": "17:00",
+      "id": "fly-03",
+      "topic": "泰國旅遊",
+      "text": "同樣去泰國刷 NT$2 萬、換 1 萬泰銖，做對做錯試算差約 NT$1,700😵‍💫\n\n我自己算過，整理成這份泰國刷卡換錢小筆記💰\n\n結帳時店員問要刷台幣還泰銖，我一律選泰銖🇹🇭\n\n要現金，我會帶台幣到曼谷的 SuperRich（很有名的換錢所）換，比在台灣先買泰銖划算💵\n\n真的要在泰國 ATM 領錢，每領一次就收一次手續費，所以我都一次領完🏧\n\n5 個做法跟我怎麼算的都在圖裡，出發前先存起來，到時候照著做📌\n\n在泰國誰先墊了多少，我都丟給 LINE 群組裡的 AI @okie.chat 記，用法放留言～",
+      "images": [
+        {
+          "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/fly_kiam/post03/01_card.jpg",
+          "alt": "去泰國刷卡、換錢省錢小筆記（iPhone 備忘錄）：第 1 頁"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/fly_kiam/post03/02_card.jpg",
+          "alt": "去泰國刷卡、換錢省錢小筆記（iPhone 備忘錄）：第 2 頁"
+        }
+      ],
+      "replies": [
+        "換錢、搭車、吃飯誰先墊，我都直接在群組叫 @okie.chat 記，回國它會算好誰要給誰多少，不用再對帳對到吵架😂\n\nLINE 搜尋 @okie.chat 加好友，拉進旅遊群組就能用"
+      ],
+      "buffer_post_id": "6af6c8ef3890f6d4a9ca5d11"
     },
     {
-     "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/fly_kiam/fly-35/02_booked.jpg",
-     "alt": "LINE 群組截圖：早上 8:00 okie @All「今天開放訂票了！記得去訂看演唱會的高鐵🚄」，朋友說「還好有 tag 我差點忘了」「訂到了！來回都是 65 折🙌」，我說「台北到左營原價 1,490 早鳥一張才 965」，朋友說「2 個人來回省 2,100 剛好多買兩個周邊🤣」"
-    }
-   ],
-   "replies": [
-    "想抄作業的👇\n🚄 台北⇄左營 原價 1,490 早鳥 965\n2 個人來回省 2,100\n\n早鳥限量 不是每班都有 開放第一天就要搶\n\nLINE 搜尋 @okie.chat 加好友\n拉進群組就能叫它提醒"
-   ],
-   "buffer_post_id": "6affc532738ce4635f84e60e"
-  },
-  {
-   "date_taipei": "2026-11-21",
-   "time_taipei": "21:00",
-   "id": "fly-29",
-   "topic": "日本旅遊",
-   "text": "出國回來最怕的就是算錢😭\n日幣台幣換來換去 還要算誰欠誰 每次都算到懷疑人生\n\n這次去京都 誰付了什麼都順手跟群組裡的 @okie.chat 講一聲\n回來只說一句「結算 換成台幣」\n結果竟然直接算好誰要轉給誰！\n\n出國老是在幫朋友墊錢的 趕快用起來！",
-   "images": [
-    {
-     "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/fly_kiam/fly-29/01_settle.jpg",
-     "alt": "LINE 群組截圖（示意）：說「結算 換成台幣」，okie 回結算單：5 筆 ¥22,230，全部換成 TWD（1 JPY = 0.20645455 TWD，11/3 市場匯率）；Kiam 應收 NT$2,555、星球應收 NT$302、鉛筆應付 NT$2,857；轉帳（已簡化）鉛筆 → Kiam NT$2,555、鉛筆 → 星球 NT$302；換算尾差 +NT$1 由 Kiam 吸收"
+      "date_taipei": "2026-11-22",
+      "time_taipei": "21:00",
+      "id": "fly-11",
+      "topic": "旅遊",
+      "text": "回國剩 ¥2 萬＋₩20 萬，賣回台幣、下次再買，我算過一來一回差 NT$1,036😵‍💫\n\n匯率照 11/13 台銀公告的算，整理成這份回國剩外幣小筆記💰\n\n銀行賣你外幣比較貴，跟你買回來比較便宜，韓元一來一回差快 15%💸\n\n所以剩的鈔票我都收好，下次去日本、韓國先用這包，不夠再換🧳\n\n真的要換回台幣，我會去市區分行，台銀機場分行換鈔要另收手續費🏦\n\n4 個做法跟我怎麼算的都在圖裡，先存起來，回國整理錢包時照著做📌\n\n回國跟旅伴分帳，我都丟給 LINE 群組裡的 AI @okie.chat 算，用法放留言～",
+      "images": [
+        {
+          "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/fly_kiam/post11/01_card.jpg",
+          "alt": "回國剩的外幣，賣回台銀虧多少 vs 留著下次用（iPhone 備忘錄）：第 1 頁"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/fly_kiam/post11/02_card.jpg",
+          "alt": "回國剩的外幣，賣回台銀虧多少 vs 留著下次用（iPhone 備忘錄）：第 2 頁"
+        }
+      ],
+      "replies": [
+        "回國最麻煩的除了剩的外幣，還有跟旅伴對帳。誰先墊、哪筆不用平分，我在旅途中就叫 @okie.chat 記，回國它會算好誰要給誰多少，不用再翻收據😂\n\nLINE 搜尋 @okie.chat 加好友，拉進旅遊群組就能用"
+      ],
+      "buffer_post_id": "6af6c93e6bb977bd3df155e8"
     },
     {
-     "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/fly_kiam/fly-29/02_log.jpg",
-     "alt": "LINE 群組截圖（示意）：10/28 鉛筆說卡刷不過，我說「新幹線票 ¥13,870 我先幫鉛筆付」，okie 回已記帳卡片：新幹線票 ¥13,870，Kiam 付，10/28，鉛筆分攤 ¥13,870；鉛筆回感恩 回去再算"
-    }
-   ],
-   "buffer_post_id": "6afc2c84c809b57df24cdaef"
-  },
-  {
-   "date_taipei": "2026-11-22",
-   "time_taipei": "10:00",
-   "id": "fly-21",
-   "topic": "日本旅遊",
-   "text": "成田機場到東京，選錯車 2 個人單程可能多付約 NT$690😵‍💫\n\n我把成田進市區常見的幾種車算了一下🚆\n\n住上野一帶，不一定要搭 Skyliner，京成的アクセス特急（Access 特急）不用買對號座，便宜一半，只是慢約 25 分鐘、白天多半要換一次車🚃\n\n真的想搭 Skyliner，先在網路買優惠票，比現場買便宜🎫\n\n住東京站、銀座，搭 ¥1,500 的機場巴士，比 JR 成田特快 N'EX 單程原價便宜一半以上🚌\n\n3 種情況怎麼選、我怎麼算的都在圖裡，去東京前先存📌 也傳給要一起去的人\n\n出發前我都在 LINE 群組問 AI @okie.chat，從成田到飯店附近那站有哪些車、各要多少錢，用法放留言～",
-   "images": [
-    {
-     "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/fly_kiam/fly-21/01_card.jpg",
-     "alt": "成田到東京市區選對車省多少 🚆（iPhone 備忘錄）：第 1 頁，住上野搭アクセス特急、要搭 Skyliner 先在網路買優惠票，兩人各省多少"
+      "date_taipei": "2026-11-23",
+      "time_taipei": "12:00",
+      "id": "fly-04",
+      "topic": "越南旅遊",
+      "text": "去越南刷卡、換錢、叫 Grab，做對做錯試算差約 NT$1,789😵‍💫\n\n我是用刷 NT$2 萬、換 500 萬越南盾（其中 200 萬叫 Grab）下去算的，整理成這份小筆記💰\n\n結帳時店員問要刷台幣還越南盾，我一律選越南盾💳\n\n在台灣我不直接買越南盾，會先換美金帶過去，到越南的銀行再換💵\n\n叫 Grab（東南亞的叫車 App）用台灣的卡付款，會多收 4%，所以我都選付現🚕\n\n5 個做法跟我怎麼算的都在圖裡，出發前先存起來，到時候照著做📌\n\n越南盾位數多到算不清，誰先墊多少，我都丟給 LINE 群組的 AI @okie.chat 記，用法放留言～",
+      "images": [
+        {
+          "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/fly_kiam/post04/01_card.jpg",
+          "alt": "去越南刷卡、換錢省錢小筆記（iPhone 備忘錄）：第 1 頁"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/fly_kiam/post04/02_card.jpg",
+          "alt": "去越南刷卡、換錢省錢小筆記（iPhone 備忘錄）：第 2 頁"
+        }
+      ],
+      "replies": [
+        "換錢、叫車、吃飯誰先墊，我都直接在群組叫 @okie.chat 記，回國它會算好誰要給誰多少，不用再對帳對到吵架😂\n\nLINE 搜尋 @okie.chat 加好友，拉進旅遊群組就能用"
+      ],
+      "buffer_post_id": "6af6c953ac315c828ef5473f"
     },
     {
-     "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/fly_kiam/fly-21/02_card.jpg",
-     "alt": "成田到東京市區選對車省多少 🚆（iPhone 備忘錄）：第 2 頁，住東京站、銀座搭機場巴士比 N'EX 省多少，和出發前 checklist"
-    }
-   ],
-   "replies": [
-    "我會在群組問它「我們住上野，從成田過去有哪些車、各要多少錢？」，它會上網查好整理給大家，不用各自查😂 出發前再對一下官網就好\n\nLINE 搜尋 @okie.chat 加好友，拉進旅遊群組就能用"
-   ],
-   "buffer_post_id": "6afaf1040c2af02527dcf5c9"
-  },
-  {
-   "date_taipei": "2026-11-22",
-   "time_taipei": "17:00",
-   "id": "fly-03",
-   "topic": "泰國旅遊",
-   "text": "同樣去泰國刷 NT$2 萬、換 1 萬泰銖，做對做錯試算差約 NT$1,700😵‍💫\n\n我自己算過，整理成這份泰國刷卡換錢小筆記💰\n\n結帳時店員問要刷台幣還泰銖，我一律選泰銖🇹🇭\n\n要現金，我會帶台幣到曼谷的 SuperRich（很有名的換錢所）換，比在台灣先買泰銖划算💵\n\n真的要在泰國 ATM 領錢，每領一次就收一次手續費，所以我都一次領完🏧\n\n5 個做法跟我怎麼算的都在圖裡，出發前先存起來，到時候照著做📌\n\n在泰國誰先墊了多少，我都丟給 LINE 群組裡的 AI @okie.chat 記，用法放留言～",
-   "images": [
-    {
-     "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/fly_kiam/post03/01_card.jpg",
-     "alt": "去泰國刷卡、換錢省錢小筆記（iPhone 備忘錄）：第 1 頁"
+      "date_taipei": "2026-11-23",
+      "time_taipei": "18:00",
+      "id": "fly-18",
+      "topic": "日本旅遊",
+      "text": "在東京搭一趟計程車，這 3 筆錢沒注意，可能多付約 NT$440😵‍💫\n\n我把東京計程車的加價算了一下🚕\n\n晚上 10 點到早上 5 點，跳表加 2 成，同一段路白天 ¥5,000，深夜搭約 ¥6,000🌙\n\n用 App 叫車，車子開過來要收「迎車費」，路邊直接攔就沒有📱\n\n指定幾點來接，還要再加預約費⏰\n\n3 筆怎麼避開、我怎麼算的都在圖裡，去日本前先存📌 也傳給要一起去的人\n\n晚上出門，我都先在 LINE 群組叫 AI @okie.chat 9 點半提醒大家準備走，10 點前搭完車，用法放留言～",
+      "images": [
+        {
+          "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/fly_kiam/fly-18/01_card.jpg",
+          "alt": "東京搭計程車容易多付的 3 筆錢 🚕（iPhone 備忘錄）：第 1 頁，晚上 10 點後跳表加 2 成、App 叫車的迎車費，各多付多少和怎麼避開"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/fly_kiam/fly-18/02_card.jpg",
+          "alt": "東京搭計程車容易多付的 3 筆錢 🚕（iPhone 備忘錄）：第 2 頁，指定時間的預約費、3 筆加起來多少和晚上出門前 checklist"
+        }
+      ],
+      "replies": [
+        "我會在群組跟它說「今晚 9 點半提醒大家準備回飯店」，時間到它會在群組 tag 所有人，不用一直有人盯著錶😂\n\nLINE 搜尋 @okie.chat 加好友，拉進旅遊群組就能用"
+      ],
+      "buffer_post_id": "6afaf1060c2af02527dcf6ec"
     },
     {
-     "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/fly_kiam/post03/02_card.jpg",
-     "alt": "去泰國刷卡、換錢省錢小筆記（iPhone 備忘錄）：第 2 頁"
-    }
-   ],
-   "replies": [
-    "換錢、搭車、吃飯誰先墊，我都直接在群組叫 @okie.chat 記，回國它會算好誰要給誰多少，不用再對帳對到吵架😂\n\nLINE 搜尋 @okie.chat 加好友，拉進旅遊群組就能用"
-   ],
-   "buffer_post_id": "6af6c8ef3890f6d4a9ca5d11"
-  },
-  {
-   "date_taipei": "2026-11-22",
-   "time_taipei": "21:00",
-   "id": "fly-11",
-   "topic": "旅遊",
-   "text": "回國剩 ¥2 萬＋₩20 萬，賣回台幣、下次再買，我算過一來一回差 NT$1,036😵‍💫\n\n匯率照 11/13 台銀公告的算，整理成這份回國剩外幣小筆記💰\n\n銀行賣你外幣比較貴，跟你買回來比較便宜，韓元一來一回差快 15%💸\n\n所以剩的鈔票我都收好，下次去日本、韓國先用這包，不夠再換🧳\n\n真的要換回台幣，我會去市區分行，台銀機場分行換鈔要另收手續費🏦\n\n4 個做法跟我怎麼算的都在圖裡，先存起來，回國整理錢包時照著做📌\n\n回國跟旅伴分帳，我都丟給 LINE 群組裡的 AI @okie.chat 算，用法放留言～",
-   "images": [
-    {
-     "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/fly_kiam/post11/01_card.jpg",
-     "alt": "回國剩的外幣，賣回台銀虧多少 vs 留著下次用（iPhone 備忘錄）：第 1 頁"
+      "date_taipei": "2026-11-23",
+      "time_taipei": "21:00",
+      "id": "fly-30",
+      "topic": "日本旅遊",
+      "text": "出國刷卡刷到失去知覺🫠\n每天都不知道自己到底花了多少\n\n用LINE裡的旅遊AI記帳超方便，隨時用問的可以知道目前花多少\n這次跟朋友去京都 每一筆都順手跟群組裡的 @okie.chat 講一聲\n結果竟然連朋友付的那幾筆也一起算進去了😳\n\n怕回國看到帳單嚇一跳的 真的可以用用看",
+      "images": [
+        {
+          "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/fly_kiam/fly-30/01_ask.jpg",
+          "alt": "LINE 群組截圖（示意）：鉛筆說「計程車 ¥2,400 我付 三個人分」，okie 回已記帳卡片（計程車 ¥2,400，鉛筆付，10/28，三人各 ¥800）；我問「目前花多少？」，okie 回目前共 4 筆、都還沒結算：¥20,970；鉛筆回新幹線那筆就一萬多了吧"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/fly_kiam/fly-30/02_log.jpg",
+          "alt": "LINE 群組截圖（示意）：我說「伏見稻荷御守 ¥1,500 我付 三個人分」，okie 回已記帳卡片：伏見稻荷御守 ¥1,500，Kiam 付，10/28，Kiam、鉛筆、星球各 ¥500；朋友回保佑我們不要再超支"
+        }
+      ],
+      "buffer_post_id": "6afc2c86b587675a0d1198fb"
     },
     {
-     "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/fly_kiam/post11/02_card.jpg",
-     "alt": "回國剩的外幣，賣回台銀虧多少 vs 留著下次用（iPhone 備忘錄）：第 2 頁"
-    }
-   ],
-   "replies": [
-    "回國最麻煩的除了剩的外幣，還有跟旅伴對帳。誰先墊、哪筆不用平分，我在旅途中就叫 @okie.chat 記，回國它會算好誰要給誰多少，不用再翻收據😂\n\nLINE 搜尋 @okie.chat 加好友，拉進旅遊群組就能用"
-   ],
-   "buffer_post_id": "6af6c93e6bb977bd3df155e8"
-  },
-  {
-   "date_taipei": "2026-11-23",
-   "time_taipei": "12:00",
-   "id": "fly-04",
-   "topic": "越南旅遊",
-   "text": "去越南刷卡、換錢、叫 Grab，做對做錯試算差約 NT$1,789😵‍💫\n\n我是用刷 NT$2 萬、換 500 萬越南盾（其中 200 萬叫 Grab）下去算的，整理成這份小筆記💰\n\n結帳時店員問要刷台幣還越南盾，我一律選越南盾💳\n\n在台灣我不直接買越南盾，會先換美金帶過去，到越南的銀行再換💵\n\n叫 Grab（東南亞的叫車 App）用台灣的卡付款，會多收 4%，所以我都選付現🚕\n\n5 個做法跟我怎麼算的都在圖裡，出發前先存起來，到時候照著做📌\n\n越南盾位數多到算不清，誰先墊多少，我都丟給 LINE 群組的 AI @okie.chat 記，用法放留言～",
-   "images": [
-    {
-     "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/fly_kiam/post04/01_card.jpg",
-     "alt": "去越南刷卡、換錢省錢小筆記（iPhone 備忘錄）：第 1 頁"
+      "date_taipei": "2026-11-24",
+      "time_taipei": "12:00",
+      "id": "fly-28",
+      "topic": "峇里島旅遊",
+      "text": "每次出國回來都不知道錢到底花去哪💸\n\n這次去峇里島，收據一張張丟給 @okie.chat\n回來問它一句 結果竟然整趟帳都幫我分析好了！\n\n跟朋友出國懶得手動記帳的 真的可以用用看🫶🏻",
+      "images": [
+        {
+          "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/fly_kiam/fly-28/01_analysis.jpg",
+          "alt": "LINE 群組截圖（11/3）：問 @okie 幫忙分析一下這次的花費，okie 回看完 38 筆帳，最大單筆是衝浪營 NT$30,765，三段機票現金合計 NT$20,126（還沒算 22,000 哩），Gili T 兩晚住宿 NT$2,369，下次想省先盯活動套裝跟跨島交通"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/fly_kiam/fly-28/02_receipt.jpg",
+          "alt": "LINE 群組截圖：傳峇里島機場 WHSmith 的收據照片，說幫忙記帳，okie 回已記帳卡片：IDR 865,000，Kiam 付，10/18，兩人各分攤 IDR 432,500"
+        }
+      ],
+      "buffer_post_id": "6afc2c85b587675a0d11989e"
     },
     {
-     "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/fly_kiam/post04/02_card.jpg",
-     "alt": "去越南刷卡、換錢省錢小筆記（iPhone 備忘錄）：第 2 頁"
-    }
-   ],
-   "replies": [
-    "換錢、叫車、吃飯誰先墊，我都直接在群組叫 @okie.chat 記，回國它會算好誰要給誰多少，不用再對帳對到吵架😂\n\nLINE 搜尋 @okie.chat 加好友，拉進旅遊群組就能用"
-   ],
-   "buffer_post_id": "6af6c953ac315c828ef5473f"
-  },
-  {
-   "date_taipei": "2026-11-23",
-   "time_taipei": "18:00",
-   "id": "fly-18",
-   "topic": "日本旅遊",
-   "text": "在東京搭一趟計程車，這 3 筆錢沒注意，可能多付約 NT$440😵‍💫\n\n我把東京計程車的加價算了一下🚕\n\n晚上 10 點到早上 5 點，跳表加 2 成，同一段路白天 ¥5,000，深夜搭約 ¥6,000🌙\n\n用 App 叫車，車子開過來要收「迎車費」，路邊直接攔就沒有📱\n\n指定幾點來接，還要再加預約費⏰\n\n3 筆怎麼避開、我怎麼算的都在圖裡，去日本前先存📌 也傳給要一起去的人\n\n晚上出門，我都先在 LINE 群組叫 AI @okie.chat 9 點半提醒大家準備走，10 點前搭完車，用法放留言～",
-   "images": [
-    {
-     "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/fly_kiam/fly-18/01_card.jpg",
-     "alt": "東京搭計程車容易多付的 3 筆錢 🚕（iPhone 備忘錄）：第 1 頁，晚上 10 點後跳表加 2 成、App 叫車的迎車費，各多付多少和怎麼避開"
+      "date_taipei": "2026-11-24",
+      "time_taipei": "18:00",
+      "id": "fly-17",
+      "topic": "日本旅遊",
+      "text": "在日本吃飯沒注意這 3 筆錢，4 個人一晚可能多付約 NT$880😵‍💫\n\n我把常見的幾筆額外費用算了一下💸\n\n居酒屋一坐下就上一小碟「お通し」，沒點也要收錢，一人 ¥300–500🍶\n\n有些酒吧收「チャージ」（座位費），坐下就算，一人幾百到一千多日圓都有🍸\n\n家庭餐廳ガスト晚上 10 點後點餐，要多加 10% 深夜料金🌙\n\n3 筆怎麼避開、我怎麼算的都在圖裡，去日本前先存📌 也傳給要一起去的人\n\n菜單看不懂的話，我都拍照丟給 LINE 群組裡的 AI @okie.chat，問它有沒有寫要另外收的錢，用法放留言～",
+      "images": [
+        {
+          "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/fly_kiam/fly-17/01_card.jpg",
+          "alt": "在日本吃飯容易多付的 3 筆錢 🍶（iPhone 備忘錄）：第 1 頁，居酒屋お通し、酒吧チャージ各多付多少和怎麼避開"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/fly_kiam/fly-17/02_card.jpg",
+          "alt": "在日本吃飯容易多付的 3 筆錢 🍶（iPhone 備忘錄）：第 2 頁，ガスト深夜料金、3 筆加起來多少和點餐前 checklist"
+        }
+      ],
+      "replies": [
+        "點菜前我會拍菜單丟群組，問 @okie.chat「這張菜單有寫お通し或チャージ嗎？」，它會照菜單上寫的翻給大家看，不用一群人對著日文猜😂\n\nLINE 搜尋 @okie.chat 加好友，拉進旅遊群組就能用"
+      ],
+      "buffer_post_id": "6af6db10b185663f9f9861e8"
     },
     {
-     "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/fly_kiam/fly-18/02_card.jpg",
-     "alt": "東京搭計程車容易多付的 3 筆錢 🚕（iPhone 備忘錄）：第 2 頁，指定時間的預約費、3 筆加起來多少和晚上出門前 checklist"
-    }
-   ],
-   "replies": [
-    "我會在群組跟它說「今晚 9 點半提醒大家準備回飯店」，時間到它會在群組 tag 所有人，不用一直有人盯著錶😂\n\nLINE 搜尋 @okie.chat 加好友，拉進旅遊群組就能用"
-   ],
-   "buffer_post_id": "6afaf1060c2af02527dcf6ec"
-  },
-  {
-   "date_taipei": "2026-11-23",
-   "time_taipei": "21:00",
-   "id": "fly-30",
-   "topic": "日本旅遊",
-   "text": "出國刷卡刷到失去知覺🫠\n每天都不知道自己到底花了多少\n\n用LINE裡的旅遊AI記帳超方便，隨時用問的可以知道目前花多少\n這次跟朋友去京都 每一筆都順手跟群組裡的 @okie.chat 講一聲\n結果竟然連朋友付的那幾筆也一起算進去了😳\n\n怕回國看到帳單嚇一跳的 真的可以用用看",
-   "images": [
-    {
-     "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/fly_kiam/fly-30/01_ask.jpg",
-     "alt": "LINE 群組截圖（示意）：鉛筆說「計程車 ¥2,400 我付 三個人分」，okie 回已記帳卡片（計程車 ¥2,400，鉛筆付，10/28，三人各 ¥800）；我問「目前花多少？」，okie 回目前共 4 筆、都還沒結算：¥20,970；鉛筆回新幹線那筆就一萬多了吧"
+      "date_taipei": "2026-11-24",
+      "time_taipei": "21:00",
+      "id": "applist-fly-01",
+      "topic": "旅遊",
+      "text": "分享可以抓到便宜機票的工具 ⤵",
+      "images": [
+        {
+          "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/fly_kiam/applist-fly-01/01_apps.jpg",
+          "alt": "一排工具圖示：虎航低價地圖、Google 航班、ShopBack、okie（布丁圖示加 LINE 標誌）"
+        }
+      ],
+      "replies": [
+        "1. 虎航低價地圖 🗺️\n從桃園飛哪裡最便宜 官網地圖直接看\n我上次看沖繩、濟州 單人來回未稅 2,398 起\n\n2. Google 航班 ✈️\n先用探索看飛哪裡便宜\n看中了就開追蹤價格 大降價會寄信通知\n\n3. ShopBack 💰\n機票省完 住宿也要省\n從它點進 Trip.com 訂房、買 eSIM 還有現金回饋\n\n4. okie 🍮\n拉進 LINE 群組叫它盯機票 有便宜就通知\n終於不用自己每天刷了！\nLINE 搜尋 @okie.chat 加好友"
+      ],
+      "buffer_post_id": "6b041a1920edac4e0c2c24a0"
     },
     {
-     "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/fly_kiam/fly-30/02_log.jpg",
-     "alt": "LINE 群組截圖（示意）：我說「伏見稻荷御守 ¥1,500 我付 三個人分」，okie 回已記帳卡片：伏見稻荷御守 ¥1,500，Kiam 付，10/28，Kiam、鉛筆、星球各 ¥500；朋友回保佑我們不要再超支"
-    }
-   ],
-   "buffer_post_id": "6afc2c86b587675a0d1198fb"
-  },
-  {
-   "date_taipei": "2026-11-24",
-   "time_taipei": "12:00",
-   "id": "fly-28",
-   "topic": "峇里島旅遊",
-   "text": "每次出國回來都不知道錢到底花去哪💸\n\n這次去峇里島，收據一張張丟給 @okie.chat\n回來問它一句 結果竟然整趟帳都幫我分析好了！\n\n跟朋友出國懶得手動記帳的 真的可以用用看🫶🏻",
-   "images": [
-    {
-     "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/fly_kiam/fly-28/01_analysis.jpg",
-     "alt": "LINE 群組截圖（11/3）：問 @okie 幫忙分析一下這次的花費，okie 回看完 38 筆帳，最大單筆是衝浪營 NT$30,765，三段機票現金合計 NT$20,126（還沒算 22,000 哩），Gili T 兩晚住宿 NT$2,369，下次想省先盯活動套裝跟跨島交通"
+      "date_taipei": "2026-11-25",
+      "time_taipei": "12:00",
+      "id": "fly-05",
+      "topic": "沖繩旅遊",
+      "text": "去沖繩現金、刷卡用錯，一個人就差 NT$398😵‍💫\n\n我自己算過，哪裡只收現金、哪裡能刷卡，整理成這份小筆記🌺\n\n沖繩單軌電車（ゆいレール）每站都能拿信用卡直接感應進站，但一天搭 4 趟以上，我會改買 1 日券🚝\n\n沖縄バス不找零，車上只能拿千元鈔換零錢，所以千元鈔我在台灣就先換好🚌\n\n美麗海水族館（美ら海）門票能刷卡，我都用日本回饋高的卡刷，扣掉 1.5% 手續費還划算💳\n\n4 個做法跟我怎麼算的都在圖裡，出發前先存起來，到時候照著做📌\n\n誰付現金、誰刷卡，我都丟給 LINE 群組裡的 AI @okie.chat 記帳，用法放留言👇",
+      "images": [
+        {
+          "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/fly_kiam/post05/01_card.jpg",
+          "alt": "沖繩哪裡只收現金、哪裡能刷（iPhone 備忘錄）：第 1 頁"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/fly_kiam/post05/02_card.jpg",
+          "alt": "沖繩哪裡只收現金、哪裡能刷（iPhone 備忘錄）：第 2 頁"
+        }
+      ],
+      "replies": [
+        "沖繩一下付現金、一下刷卡，帳最容易亂。我都在群組直接跟 @okie.chat 說「巴士錢我先付現金」「美ら海門票我刷的」，回國它會算好誰要給誰多少😂\n\nLINE 搜尋 @okie.chat 加好友，拉進旅遊群組就能用"
+      ],
+      "buffer_post_id": "6af6c96a3890f6d4a9ca7ec5"
     },
     {
-     "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/fly_kiam/fly-28/02_receipt.jpg",
-     "alt": "LINE 群組截圖：傳峇里島機場 WHSmith 的收據照片，說幫忙記帳，okie 回已記帳卡片：IDR 865,000，Kiam 付，10/18，兩人各分攤 IDR 432,500"
-    }
-   ],
-   "buffer_post_id": "6afc2c85b587675a0d11989e"
-  },
-  {
-   "date_taipei": "2026-11-24",
-   "time_taipei": "18:00",
-   "id": "fly-17",
-   "topic": "日本旅遊",
-   "text": "在日本吃飯沒注意這 3 筆錢，4 個人一晚可能多付約 NT$880😵‍💫\n\n我把常見的幾筆額外費用算了一下💸\n\n居酒屋一坐下就上一小碟「お通し」，沒點也要收錢，一人 ¥300–500🍶\n\n有些酒吧收「チャージ」（座位費），坐下就算，一人幾百到一千多日圓都有🍸\n\n家庭餐廳ガスト晚上 10 點後點餐，要多加 10% 深夜料金🌙\n\n3 筆怎麼避開、我怎麼算的都在圖裡，去日本前先存📌 也傳給要一起去的人\n\n菜單看不懂的話，我都拍照丟給 LINE 群組裡的 AI @okie.chat，問它有沒有寫要另外收的錢，用法放留言～",
-   "images": [
-    {
-     "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/fly_kiam/fly-17/01_card.jpg",
-     "alt": "在日本吃飯容易多付的 3 筆錢 🍶（iPhone 備忘錄）：第 1 頁，居酒屋お通し、酒吧チャージ各多付多少和怎麼避開"
+      "date_taipei": "2026-11-25",
+      "time_taipei": "18:00",
+      "id": "fly-32",
+      "topic": "滑雪",
+      "text": "以前滑雪票都買貴了吧😭\n\n每次去札幌滑雪 巴士跟纜車票都是分開買\n從來沒想過要比一下哪個便宜\n\n這次手稻的巴士是 @okie.chat 幫我盯的\n開賣那天我順口問它 套票有比較划算嗎\n結果竟然兩個人直接省了一萬多日幣…\n\n真的買得超開心🥹\n要去札幌滑雪的 買票前先叫它算一下！",
+      "images": [
+        {
+          "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/fly_kiam/fly-32/01_math.jpg",
+          "alt": "LINE 群組截圖（示意）：10/28 早上 okie 通知手稻 Bigruns 的滑雪巴士開放預約了，來回巴士＋7 小時纜車券套票每人 ¥11,000；我問跟分開買比哪個便宜；okie 回套票比較划算，分開買要來回巴士 ¥8,000＋網路預購一日券 ¥8,800，套票每人省 ¥5,800，兩個人省 ¥11,600；鉛筆說一萬多欸，1/5 就訂這個"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/fly_kiam/fly-32/02_page.jpg",
+          "alt": "サッポロテイネ官網「BIGRUNS BUS PACK ビッグランズ号バスパック（予約制）」頁面截圖：運行期間 2026年12月5日～3月28日、利用日 10 天前要訂、10月中旬開始網路預約；料金表：リフト・ゴンドラ7時間券＋往復バス代 大人 11,000円、こども 7,500円，片道バス 4,000円，往復バス 8,000円"
+        }
+      ],
+      "buffer_post_id": "6afd7eae172d936229ee9e81"
     },
     {
-     "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/fly_kiam/fly-17/02_card.jpg",
-     "alt": "在日本吃飯容易多付的 3 筆錢 🍶（iPhone 備忘錄）：第 2 頁，ガスト深夜料金、3 筆加起來多少和點餐前 checklist"
-    }
-   ],
-   "replies": [
-    "點菜前我會拍菜單丟群組，問 @okie.chat「這張菜單有寫お通し或チャージ嗎？」，它會照菜單上寫的翻給大家看，不用一群人對著日文猜😂\n\nLINE 搜尋 @okie.chat 加好友，拉進旅遊群組就能用"
-   ],
-   "buffer_post_id": "6af6db10b185663f9f9861e8"
-  },
-  {
-   "date_taipei": "2026-11-24",
-   "time_taipei": "21:00",
-   "id": "applist-fly-01",
-   "topic": "旅遊",
-   "text": "分享可以抓到便宜機票的工具 ⤵",
-   "images": [
-    {
-     "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/fly_kiam/applist-fly-01/01_apps.jpg",
-     "alt": "一排工具圖示：虎航低價地圖、Google 航班、ShopBack、okie（布丁圖示加 LINE 標誌）"
-    }
-   ],
-   "replies": [
-    "1. 虎航低價地圖 🗺️\n從桃園飛哪裡最便宜 官網地圖直接看\n我上次看沖繩、濟州 單人來回未稅 2,398 起\n\n2. Google 航班 ✈️\n先用探索看飛哪裡便宜\n看中了就開追蹤價格 大降價會寄信通知\n\n3. ShopBack 💰\n機票省完 住宿也要省\n從它點進 Trip.com 訂房、買 eSIM 還有現金回饋\n\n4. okie 🍮\n拉進 LINE 群組叫它盯機票 有便宜就通知\n終於不用自己每天刷了！\nLINE 搜尋 @okie.chat 加好友"
-   ],
-   "buffer_post_id": "6b041a1920edac4e0c2c24a0"
-  },
-  {
-   "date_taipei": "2026-11-25",
-   "time_taipei": "12:00",
-   "id": "fly-05",
-   "topic": "沖繩旅遊",
-   "text": "去沖繩現金、刷卡用錯，一個人就差 NT$398😵‍💫\n\n我自己算過，哪裡只收現金、哪裡能刷卡，整理成這份小筆記🌺\n\n沖繩單軌電車（ゆいレール）每站都能拿信用卡直接感應進站，但一天搭 4 趟以上，我會改買 1 日券🚝\n\n沖縄バス不找零，車上只能拿千元鈔換零錢，所以千元鈔我在台灣就先換好🚌\n\n美麗海水族館（美ら海）門票能刷卡，我都用日本回饋高的卡刷，扣掉 1.5% 手續費還划算💳\n\n4 個做法跟我怎麼算的都在圖裡，出發前先存起來，到時候照著做📌\n\n誰付現金、誰刷卡，我都丟給 LINE 群組裡的 AI @okie.chat 記帳，用法放留言👇",
-   "images": [
-    {
-     "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/fly_kiam/post05/01_card.jpg",
-     "alt": "沖繩哪裡只收現金、哪裡能刷（iPhone 備忘錄）：第 1 頁"
+      "date_taipei": "2026-11-25",
+      "time_taipei": "21:00",
+      "id": "remind-passport-fly",
+      "topic": "出國旅遊",
+      "text": "跟朋友出國 每次都有人忘記帶東西😭\n\n上次朋友到了機場才發現沒帶護照\n回家拿來不及 那張 5 千多的廉航機票就這樣浪費了⋯\n\n這次出發前一晚 改用這個AI小幫手\n睡前自動提醒他帶護照 隔天一早再提醒全部人起床\n最後 4 個人都準時到機場 一張票都沒浪費🥹\n\n有這種朋友的 出國前趕快用起來！",
+      "images": [
+        {
+          "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/fly_kiam/remind-passport-fly/00_lock.jpg",
+          "alt": "iPhone 鎖定畫面截圖（星期六清晨 4:30）：LINE 通知「okie／Mentioned you – 東京衝衝衝✈️／@All 早安！該起床了，6 點機場集合✈️」"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/fly_kiam/remind-passport-fly/01_set.jpg",
+          "alt": "LINE 群組截圖：鉛筆問行李都收好了嗎，星球說明天 6 點機場集合，鉛筆提醒高山這次護照記得帶，高山說上次那張票到現在還在心痛；我請 okie 今晚 10 點提醒高山帶護照、明天早上 4 點半 tag 大家起床、6 點機場集合，okie 回「⏰ 好！今晚 10 點會 tag 高山，明天 04:30 會 tag 所有人」"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/fly_kiam/remind-passport-fly/02_fire.jpg",
+          "alt": "LINE 群組截圖：晚上 10 點 okie 發「@高山 記得把護照放進包包，明天別忘囉」，高山回放了；今天早上 4:30 okie 發「@All 早安！該起床了，6 點機場集合✈️」，星球回起來了，高山 5:52 說護照在手上這次沒忘"
+        }
+      ],
+      "replies": [
+        "LINE 搜尋 “@okie.chat” 加好友 拉進旅遊群組就能用～"
+      ],
+      "buffer_post_id": "6b0513eb9a4bd32ca3f35c18"
     },
     {
-     "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/fly_kiam/post05/02_card.jpg",
-     "alt": "沖繩哪裡只收現金、哪裡能刷（iPhone 備忘錄）：第 2 頁"
-    }
-   ],
-   "replies": [
-    "沖繩一下付現金、一下刷卡，帳最容易亂。我都在群組直接跟 @okie.chat 說「巴士錢我先付現金」「美ら海門票我刷的」，回國它會算好誰要給誰多少😂\n\nLINE 搜尋 @okie.chat 加好友，拉進旅遊群組就能用"
-   ],
-   "buffer_post_id": "6af6c96a3890f6d4a9ca7ec5"
-  },
-  {
-   "date_taipei": "2026-11-25",
-   "time_taipei": "18:00",
-   "id": "fly-32",
-   "topic": "滑雪",
-   "text": "以前滑雪票都買貴了吧😭\n\n每次去札幌滑雪 巴士跟纜車票都是分開買\n從來沒想過要比一下哪個便宜\n\n這次手稻的巴士是 @okie.chat 幫我盯的\n開賣那天我順口問它 套票有比較划算嗎\n結果竟然兩個人直接省了一萬多日幣…\n\n真的買得超開心🥹\n要去札幌滑雪的 買票前先叫它算一下！",
-   "images": [
-    {
-     "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/fly_kiam/fly-32/01_math.jpg",
-     "alt": "LINE 群組截圖（示意）：10/28 早上 okie 通知手稻 Bigruns 的滑雪巴士開放預約了，來回巴士＋7 小時纜車券套票每人 ¥11,000；我問跟分開買比哪個便宜；okie 回套票比較划算，分開買要來回巴士 ¥8,000＋網路預購一日券 ¥8,800，套票每人省 ¥5,800，兩個人省 ¥11,600；鉛筆說一萬多欸，1/5 就訂這個"
+      "date_taipei": "2026-11-26",
+      "time_taipei": "12:00",
+      "id": "fly-06",
+      "topic": "歐洲旅遊",
+      "text": "同樣去歐洲刷 NT$5 萬，我算過做對做錯差 NT$3,150😵‍💫\n\n整理成這份歐洲刷卡領錢小筆記，結帳前看一眼就好💶\n\n刷卡機問要刷台幣還是當地貨幣，我一律選當地的（歐元區就是歐元），選台幣比較貴，手續費還照收💳\n\n路邊 Euronet 這種 ATM 也可能問要不要換成台幣，我都按不要換🏧\n\n回饋卡要先看在歐洲有沒有回饋，有些卡在歐盟、英國的實體店刷是不算的🔍\n\n3 個做法跟我怎麼算的都在圖裡，出發前先存起來，結帳時照著做📌\n\n旅伴誰先墊錢，我都丟給 LINE 群組裡的 AI @okie.chat 記帳，用法放留言～",
+      "images": [
+        {
+          "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/fly_kiam/post06/01_card.jpg",
+          "alt": "歐洲刷卡選台幣（DCC）最常被坑（iPhone 備忘錄）：第 1 頁"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/fly_kiam/post06/02_card.jpg",
+          "alt": "歐洲刷卡選台幣（DCC）最常被坑（iPhone 備忘錄）：第 2 頁"
+        }
+      ],
+      "replies": [
+        "在歐洲一天刷好幾筆，誰先墊、哪筆不用平分，我都直接在群組叫 @okie.chat 記，回國它會算好誰要給誰多少，不用再翻收據對帳😂\n\nLINE 搜尋 @okie.chat 加好友，拉進旅遊群組就能用"
+      ],
+      "buffer_post_id": "6af6c917ac315c828ef53aac"
     },
     {
-     "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/fly_kiam/fly-32/02_page.jpg",
-     "alt": "サッポロテイネ官網「BIGRUNS BUS PACK ビッグランズ号バスパック（予約制）」頁面截圖：運行期間 2026年12月5日～3月28日、利用日 10 天前要訂、10月中旬開始網路預約；料金表：リフト・ゴンドラ7時間券＋往復バス代 大人 11,000円、こども 7,500円，片道バス 4,000円，往復バス 8,000円"
-    }
-   ],
-   "buffer_post_id": "6afd7eae172d936229ee9e81"
-  },
-  {
-   "date_taipei": "2026-11-25",
-   "time_taipei": "21:00",
-   "id": "remind-passport-fly",
-   "topic": "出國旅遊",
-   "text": "跟朋友出國 每次都有人忘記帶東西😭\n\n上次朋友到了機場才發現沒帶護照\n回家拿來不及 那張 5 千多的廉航機票就這樣浪費了⋯\n\n這次出發前一晚 改用這個AI小幫手\n睡前自動提醒他帶護照 隔天一早再提醒全部人起床\n最後 4 個人都準時到機場 一張票都沒浪費🥹\n\n有這種朋友的 出國前趕快用起來！",
-   "images": [
-    {
-     "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/fly_kiam/remind-passport-fly/00_lock.jpg",
-     "alt": "iPhone 鎖定畫面截圖（星期六清晨 4:30）：LINE 通知「okie／Mentioned you – 東京衝衝衝✈️／@All 早安！該起床了，6 點機場集合✈️」"
+      "date_taipei": "2026-11-26",
+      "time_taipei": "18:00",
+      "id": "fly-27",
+      "topic": "日本旅遊",
+      "text": "半夜在銀座本來要去吃壽司，最後一個人少花兩千多😂\n\n凌晨1點大家都餓到睡不著\n我把飯店的 Google 地圖連結丟進LINE群組\n問 @okie.chat「這附近有推薦的宵夜嗎？」\n它馬上列了好幾間 連這時間還開著的壽司都有\n\n大家本來都要衝壽司了\n結果裡面還有一間24小時的日高屋\n拉麵加煎餃的套餐便宜到不行\n大家馬上倒戈改吃拉麵\n\n省下來的錢隔天拿去買藥妝剛好🤣\n真的太好用",
+      "images": [
+        {
+          "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/fly_kiam/fly-27/01_ask.jpg",
+          "alt": "LINE 群組截圖（示意）：凌晨 1 點朋友說想吃壽司，貼上銀座飯店的 Google 地圖連結問 @okie 這附近有推薦的宵夜嗎，okie 列出函館らーめん 船見坂（開到 4 點）、日高屋 東銀座店（24 小時）、すしざんまい 匠（開到 5 點）"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/fly_kiam/fly-27/02_cards.jpg",
+          "alt": "LINE 群組截圖（示意）：okie 的日高屋店家卡片，朋友說「壽司開到5點欸 但一個人要三四千吧…」，我回「日高屋拉麵加煎餃才700円」，朋友說「一人少花兩千多 日高屋走起」"
+        }
+      ],
+      "buffer_post_id": "6afbdeb64b26315855c1118c"
     },
     {
-     "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/fly_kiam/remind-passport-fly/01_set.jpg",
-     "alt": "LINE 群組截圖：鉛筆問行李都收好了嗎，星球說明天 6 點機場集合，鉛筆提醒高山這次護照記得帶，高山說上次那張票到現在還在心痛；我請 okie 今晚 10 點提醒高山帶護照、明天早上 4 點半 tag 大家起床、6 點機場集合，okie 回「⏰ 好！今晚 10 點會 tag 高山，明天 04:30 會 tag 所有人」"
+      "date_taipei": "2026-11-26",
+      "time_taipei": "21:00",
+      "id": "fly-20",
+      "topic": "日本旅遊",
+      "text": "2 個人住京都 3 晚，房價只差 ¥3,000，住宿稅卻差 ¥18,000（約 NT$3,760）😵‍💫\n\n京都 2026/3/1 起住宿稅漲了，我把幾個價位算了一下🏨\n\n稅看的是「一人一晚」多少錢：一晚房價（未稅、不含餐）除以人數，跨過一條線就跳一級📈\n\n一人一晚 ¥2 萬起，稅要 ¥1,000；¥5 萬起直接跳到 ¥4,000💸\n\n在訂房網站先付的房錢，很多不含住宿稅，到飯店還要付；確認信寫了已付稅的，櫃台就不用再付🧾\n\n3 個地方怎麼避開、我怎麼算的都在圖裡，訂京都住宿前先存📌 也傳給要一起去的人\n\n訂房前我都把候選飯店的房價丟到 LINE 群組，問 AI @okie.chat 一人一晚多少、住宿稅要付多少，用法放留言～",
+      "images": [
+        {
+          "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/fly_kiam/fly-20/01_card.jpg",
+          "alt": "京都住宿稅容易多付的 3 個地方 🏨（iPhone 備忘錄）：第 1 頁，一人一晚 ¥2 萬、¥5 萬兩條線的試算，房價差一點、稅差多少，選便宜一點的房能省多少"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/fly_kiam/fly-20/02_card.jpg",
+          "alt": "京都住宿稅容易多付的 3 個地方 🏨（iPhone 備忘錄）：第 2 頁，訂房時付過稅就別在飯店再付一次、房價差一點稅可以差多少，和訂京都住宿前 checklist"
+        }
+      ],
+      "replies": [
+        "我會在群組問它「這間一晚 ¥39,000 住 2 個人，京都住宿稅一人一晚多少？」，它會幫大家算好，不用自己翻規定😂\n\nLINE 搜尋 @okie.chat 加好友，拉進旅遊群組就能用"
+      ],
+      "buffer_post_id": "6afaf10837f9e5273be61f61"
     },
     {
-     "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/fly_kiam/remind-passport-fly/02_fire.jpg",
-     "alt": "LINE 群組截圖：晚上 10 點 okie 發「@高山 記得把護照放進包包，明天別忘囉」，高山回放了；今天早上 4:30 okie 發「@All 早安！該起床了，6 點機場集合✈️」，星球回起來了，高山 5:52 說護照在手上這次沒忘"
-    }
-   ],
-   "replies": [
-    "LINE 搜尋 “@okie.chat” 加好友 拉進旅遊群組就能用～"
-   ],
-   "buffer_post_id": "6b0513eb9a4bd32ca3f35c18"
-  },
-  {
-   "date_taipei": "2026-11-26",
-   "time_taipei": "12:00",
-   "id": "fly-06",
-   "topic": "歐洲旅遊",
-   "text": "同樣去歐洲刷 NT$5 萬，我算過做對做錯差 NT$3,150😵‍💫\n\n整理成這份歐洲刷卡領錢小筆記，結帳前看一眼就好💶\n\n刷卡機問要刷台幣還是當地貨幣，我一律選當地的（歐元區就是歐元），選台幣比較貴，手續費還照收💳\n\n路邊 Euronet 這種 ATM 也可能問要不要換成台幣，我都按不要換🏧\n\n回饋卡要先看在歐洲有沒有回饋，有些卡在歐盟、英國的實體店刷是不算的🔍\n\n3 個做法跟我怎麼算的都在圖裡，出發前先存起來，結帳時照著做📌\n\n旅伴誰先墊錢，我都丟給 LINE 群組裡的 AI @okie.chat 記帳，用法放留言～",
-   "images": [
-    {
-     "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/fly_kiam/post06/01_card.jpg",
-     "alt": "歐洲刷卡選台幣（DCC）最常被坑（iPhone 備忘錄）：第 1 頁"
+      "date_taipei": "2026-11-27",
+      "time_taipei": "12:00",
+      "id": "drinks-delivery-fly",
+      "topic": "省錢",
+      "text": "這個AI小幫手真的很棒耶 辦公室訂飲料大家講完它就整理好 根本是飲料股長的福星！\n\n以前都各叫各的 6 個人光外送費就快 200\n現在每週揪成一張單 外送費只付一次\n一個月下來省了快 700😳",
+      "images": [
+        {
+          "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/fly_kiam/drinks-delivery-fly/01_orders.jpg",
+          "alt": "LINE 辦公室群組截圖：我說今天下午揪一張單要的講；鉛筆烏龍拿鐵半糖、葉子烏龍拿鐵無糖、雲朵冬瓜檸檬微冰、星球跟鉛筆一樣+1、高山紅茶去冰"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/fly_kiam/drinks-delivery-fly/02_summary.jpg",
+          "alt": "LINE 辦公室群組截圖：我請 okie 統整剛剛大家點的，順便說我要紅茶去冰；okie 回「整理好了，共 6 杯」並列出烏龍拿鐵半糖×2（鉛筆、星球）、烏龍拿鐵無糖（葉子）、冬瓜檸檬微冰（雲朵）、紅茶去冰×2（高山、你）；葉子說一張單訂外送費只要付一次耶👍，我說好我直接下單囉，雲朵說股長辛苦了🙏"
+        }
+      ],
+      "replies": [
+        "LINE 搜尋 “@okie.chat” 加好友 拉進辦公室群組就能用～"
+      ],
+      "buffer_post_id": "6b053b21f1f04351232b1efe"
     },
     {
-     "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/fly_kiam/post06/02_card.jpg",
-     "alt": "歐洲刷卡選台幣（DCC）最常被坑（iPhone 備忘錄）：第 2 頁"
-    }
-   ],
-   "replies": [
-    "在歐洲一天刷好幾筆，誰先墊、哪筆不用平分，我都直接在群組叫 @okie.chat 記，回國它會算好誰要給誰多少，不用再翻收據對帳😂\n\nLINE 搜尋 @okie.chat 加好友，拉進旅遊群組就能用"
-   ],
-   "buffer_post_id": "6af6c917ac315c828ef53aac"
-  },
-  {
-   "date_taipei": "2026-11-26",
-   "time_taipei": "18:00",
-   "id": "fly-27",
-   "topic": "日本旅遊",
-   "text": "半夜在銀座本來要去吃壽司，最後一個人少花兩千多😂\n\n凌晨1點大家都餓到睡不著\n我把飯店的 Google 地圖連結丟進LINE群組\n問 @okie.chat「這附近有推薦的宵夜嗎？」\n它馬上列了好幾間 連這時間還開著的壽司都有\n\n大家本來都要衝壽司了\n結果裡面還有一間24小時的日高屋\n拉麵加煎餃的套餐便宜到不行\n大家馬上倒戈改吃拉麵\n\n省下來的錢隔天拿去買藥妝剛好🤣\n真的太好用",
-   "images": [
-    {
-     "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/fly_kiam/fly-27/01_ask.jpg",
-     "alt": "LINE 群組截圖（示意）：凌晨 1 點朋友說想吃壽司，貼上銀座飯店的 Google 地圖連結問 @okie 這附近有推薦的宵夜嗎，okie 列出函館らーめん 船見坂（開到 4 點）、日高屋 東銀座店（24 小時）、すしざんまい 匠（開到 5 點）"
+      "date_taipei": "2026-11-27",
+      "time_taipei": "18:00",
+      "id": "split-2q-fly",
+      "topic": "日本旅遊",
+      "text": "跟朋友出國回來必問兩大問題\n1. 要怎麼算錢💴\n2. 我照片在哪😍\n\n第一題這次秒解決 第二題還是沒人回🤣\n這趟誰付錢都叫 LINE 群組裡的AI小幫手 @okie.chat 記下來\n回家打「結算 換成台幣」 10 筆帳只要轉 3 次就結清\n真的太好用！",
+      "images": [
+        {
+          "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/fly_kiam/split-2q-fly/01_settle.jpg",
+          "alt": "LINE 群組截圖（示意）：鉛筆說「回到家了～所以要怎麼算錢💴」，星球說「還有我照片在哪😭」，我說「結算 換成台幣」；okie 回結算單：所有還沒結清的帳 10 筆 ¥61,540，全部換成 TWD（1 JPY = 0.196769 TWD，6/26 市場匯率）；Kiam 應收 NT$1,345、高山應收 NT$664、星球應付 NT$792、鉛筆應付 NT$1,217；轉帳（已簡化）鉛筆 → Kiam NT$1,217、星球 → 高山 NT$664、星球 → Kiam NT$128"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/fly_kiam/split-2q-fly/02_log.jpg",
+          "alt": "LINE 群組截圖（示意）：週四 6/18，高山說「京都牛也太好吃了吧🤤」，我傳一張紅家的收據照片（4 名，合計 ¥17,820），說「幫忙記帳 大家平分」；okie 回已記帳卡片：紅家 ¥17,820，付款 Kiam，6/18（四），四人各分攤 ¥4,455，看收據；鉛筆說「先欠你 回台灣轉你🙏」"
+        }
+      ],
+      "buffer_post_id": "6b07f0d87cb39d7aa362933f"
     },
     {
-     "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/fly_kiam/fly-27/02_cards.jpg",
-     "alt": "LINE 群組截圖（示意）：okie 的日高屋店家卡片，朋友說「壽司開到5點欸 但一個人要三四千吧…」，我回「日高屋拉麵加煎餃才700円」，朋友說「一人少花兩千多 日高屋走起」"
-    }
-   ],
-   "buffer_post_id": "6afbdeb64b26315855c1118c"
-  },
-  {
-   "date_taipei": "2026-11-26",
-   "time_taipei": "21:00",
-   "id": "fly-20",
-   "topic": "日本旅遊",
-   "text": "2 個人住京都 3 晚，房價只差 ¥3,000，住宿稅卻差 ¥18,000（約 NT$3,760）😵‍💫\n\n京都 2026/3/1 起住宿稅漲了，我把幾個價位算了一下🏨\n\n稅看的是「一人一晚」多少錢：一晚房價（未稅、不含餐）除以人數，跨過一條線就跳一級📈\n\n一人一晚 ¥2 萬起，稅要 ¥1,000；¥5 萬起直接跳到 ¥4,000💸\n\n在訂房網站先付的房錢，很多不含住宿稅，到飯店還要付；確認信寫了已付稅的，櫃台就不用再付🧾\n\n3 個地方怎麼避開、我怎麼算的都在圖裡，訂京都住宿前先存📌 也傳給要一起去的人\n\n訂房前我都把候選飯店的房價丟到 LINE 群組，問 AI @okie.chat 一人一晚多少、住宿稅要付多少，用法放留言～",
-   "images": [
-    {
-     "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/fly_kiam/fly-20/01_card.jpg",
-     "alt": "京都住宿稅容易多付的 3 個地方 🏨（iPhone 備忘錄）：第 1 頁，一人一晚 ¥2 萬、¥5 萬兩條線的試算，房價差一點、稅差多少，選便宜一點的房能省多少"
+      "date_taipei": "2026-11-28",
+      "time_taipei": "12:00",
+      "id": "refill-meds-fly",
+      "topic": "省錢",
+      "text": "我爸的慢箋每個月都要去領\n上次忘記 過期只好重新掛號 多花了快 500😭\n\n現在每次領完 就叫這個AI小幫手照慢箋上的日期 tag 他去領\n後面兩次都準時領到 那 500 再也沒白花過😎",
+      "images": [
+        {
+          "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/fly_kiam/refill-meds-fly/01_set.jpg",
+          "alt": "LINE 家庭群組截圖：爸說重新看好了，慢箋上寫 12/9 開始可以領下一次；我請 okie 12/9 早上 9 點提醒 @爸 去領慢箋，okie 回「⏰ 好！12/9 早上 9 點會 tag 爸」，媽說這樣好不然他每次都忘記😂"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/fly_kiam/refill-meds-fly/02_fire.jpg",
+          "alt": "LINE 家庭群組截圖：今天早上 9 點 okie 發「@爸 今天記得去領慢箋喔💊」，爸回好等等就去，10:40 爸說領好了，媽說難得這次沒忘記😂"
+        }
+      ],
+      "replies": [
+        "LINE 搜尋 “@okie.chat” 加好友 拉進家庭群組就能用～"
+      ],
+      "buffer_post_id": "6b053b22b34a1444db9384fc"
     },
     {
-     "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/fly_kiam/fly-20/02_card.jpg",
-     "alt": "京都住宿稅容易多付的 3 個地方 🏨（iPhone 備忘錄）：第 2 頁，訂房時付過稅就別在飯店再付一次、房價差一點稅可以差多少，和訂京都住宿前 checklist"
-    }
-   ],
-   "replies": [
-    "我會在群組問它「這間一晚 ¥39,000 住 2 個人，京都住宿稅一人一晚多少？」，它會幫大家算好，不用自己翻規定😂\n\nLINE 搜尋 @okie.chat 加好友，拉進旅遊群組就能用"
-   ],
-   "buffer_post_id": "6afaf10837f9e5273be61f61"
-  },
-  {
-   "date_taipei": "2026-11-27",
-   "time_taipei": "12:00",
-   "id": "drinks-delivery-fly",
-   "topic": "省錢",
-   "text": "這個AI小幫手真的很棒耶 辦公室訂飲料大家講完它就整理好 根本是飲料股長的福星！\n\n以前都各叫各的 6 個人光外送費就快 200\n現在每週揪成一張單 外送費只付一次\n一個月下來省了快 700😳",
-   "images": [
-    {
-     "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/fly_kiam/drinks-delivery-fly/01_orders.jpg",
-     "alt": "LINE 辦公室群組截圖：我說今天下午揪一張單要的講；鉛筆烏龍拿鐵半糖、葉子烏龍拿鐵無糖、雲朵冬瓜檸檬微冰、星球跟鉛筆一樣+1、高山紅茶去冰"
+      "date_taipei": "2026-11-28",
+      "time_taipei": "17:00",
+      "id": "chores-drink-fly",
+      "topic": "同居",
+      "text": "不到 100 塊 就讓男友搶著做家事🤣\n感謝 @okie.chat 這個LINE裡的AI幫手\n幫我們記家事點數\n存滿 300 點 我就請他喝一杯手搖\nCP值真的太高！",
+      "images": [
+        {
+          "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/fly_kiam/chores-drink-fly/01_set.jpg",
+          "alt": "LINE 兩人群組截圖：我說從今天開始 家事改集點制；我請 okie 存一個『家務價目表』晾衣服 100、洗碗 150、倒垃圾 50，再開一個『家務點數』，以後誰說做了表上的家務就照價目表加點、記日期、回報總點數；okie 回「存好了：家務價目表跟家務點數都開張了 🧹」「之後誰說做了表上的家務，我就幫他加點、記日期，順便公布目前戰績。」；阿哲問那做完有什麼獎勵嗎，我說存滿 300 點請你喝一杯手搖"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/fly_kiam/chores-drink-fly/02_points.jpg",
+          "alt": "LINE 兩人群組截圖：阿哲說「okie 我倒垃圾了」，okie 回「阿哲 倒垃圾 +50 點，家務點數目前累計 50 點。垃圾已被送往它該去的地方 🗑️」；阿哲說「okie 衣服晾好了」，okie 回「阿哲 晾衣服 +100 點，家務點數累計 150 點。衣服有家了，戰績也起飛 🧺」；我說才一個下午就 150 點，阿哲說手搖我要大杯的"
+        }
+      ],
+      "replies": [
+        "把okie加進你們的LINE群組後，跟它說\n「okie 幫我存一個『家務價目表』：晾衣服 100、洗碗 150、倒垃圾 50\n再開一個『家務點數』，以後誰說做了表上的家務，就照價目表幫他加點、記日期，回報他的總點數」"
+      ],
+      "buffer_post_id": "6b056d9cf58b414a3734cccf"
     },
     {
-     "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/fly_kiam/drinks-delivery-fly/02_summary.jpg",
-     "alt": "LINE 辦公室群組截圖：我請 okie 統整剛剛大家點的，順便說我要紅茶去冰；okie 回「整理好了，共 6 杯」並列出烏龍拿鐵半糖×2（鉛筆、星球）、烏龍拿鐵無糖（葉子）、冬瓜檸檬微冰（雲朵）、紅茶去冰×2（高山、你）；葉子說一張單訂外送費只要付一次耶👍，我說好我直接下單囉，雲朵說股長辛苦了🙏"
-    }
-   ],
-   "replies": [
-    "LINE 搜尋 “@okie.chat” 加好友 拉進辦公室群組就能用～"
-   ],
-   "buffer_post_id": "6b053b21f1f04351232b1efe"
-  },
-  {
-   "date_taipei": "2026-11-27",
-   "time_taipei": "18:00",
-   "id": "split-2q-fly",
-   "topic": "日本旅遊",
-   "text": "跟朋友出國回來必問兩大問題\n1. 要怎麼算錢💴\n2. 我照片在哪😍\n\n第一題這次秒解決 第二題還是沒人回🤣\n這趟誰付錢都叫 LINE 群組裡的AI小幫手 @okie.chat 記下來\n回家打「結算 換成台幣」 10 筆帳只要轉 3 次就結清\n真的太好用！",
-   "images": [
-    {
-     "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/fly_kiam/split-2q-fly/01_settle.jpg",
-     "alt": "LINE 群組截圖（示意）：鉛筆說「回到家了～所以要怎麼算錢💴」，星球說「還有我照片在哪😭」，我說「結算 換成台幣」；okie 回結算單：所有還沒結清的帳 10 筆 ¥61,540，全部換成 TWD（1 JPY = 0.196769 TWD，6/26 市場匯率）；Kiam 應收 NT$1,345、高山應收 NT$664、星球應付 NT$792、鉛筆應付 NT$1,217；轉帳（已簡化）鉛筆 → Kiam NT$1,217、星球 → 高山 NT$664、星球 → Kiam NT$128"
+      "date_taipei": "2026-11-29",
+      "time_taipei": "10:00",
+      "id": "split-escalate-fly",
+      "topic": "日本旅遊",
+      "text": "出發前：錢回來再算啦🤝\n出國第三天：我先墊我先墊🙋‍♀️\n回國對帳：這 ¥4,800 是誰的…🫠\n\n上次就是有一筆燒肉沒記到 幫朋友墊的 NT$600 多就這樣要不回來了😭\n這次學乖了 每筆都丟給 LINE 群組裡的AI小幫手 @okie.chat 記\n回家打「結算 換成台幣」 誰欠我多少直接列出來\n真的太好用！",
+      "images": [
+        {
+          "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/fly_kiam/split-escalate-fly/01_log.jpg",
+          "alt": "LINE 群組截圖（示意）：週日 6/21，我傳一張餃子の王将收據照片（中華そば ¥748、特選セットA ¥1,120、特セット餃子+3個 ¥165，合計 ¥2,033，2 人），說「幫忙記帳 拉麵是我的 套餐跟餃子是星球的」；okie 回已記帳卡片：餃子の王将 ¥2,033，付款 Kiam，6/21（日），分攤 Kiam ¥748、星球 ¥1,285，看收據；高山說「你們偷吃王將沒揪我😤」，星球說「這次終於沒漏記了🤣」"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/fly_kiam/split-escalate-fly/02_settle.jpg",
+          "alt": "LINE 群組截圖（示意）：我說「結算 換成台幣」，okie 回結算單：所有還沒結清的帳 8 筆 ¥37,913，全部換成 TWD（1 JPY = 0.196769 TWD，6/26 市場匯率）；Kiam 應收 NT$437、星球應收 NT$198、高山應付 NT$635；轉帳（已簡化）高山 → Kiam NT$437、高山 → 星球 NT$198"
+        }
+      ],
+      "buffer_post_id": "6b07f0d97cb39d7aa362939a"
     },
     {
-     "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/fly_kiam/split-2q-fly/02_log.jpg",
-     "alt": "LINE 群組截圖（示意）：週四 6/18，高山說「京都牛也太好吃了吧🤤」，我傳一張紅家的收據照片（4 名，合計 ¥17,820），說「幫忙記帳 大家平分」；okie 回已記帳卡片：紅家 ¥17,820，付款 Kiam，6/18（四），四人各分攤 ¥4,455，看收據；鉛筆說「先欠你 回台灣轉你🙏」"
-    }
-   ],
-   "buffer_post_id": "6b07f0d87cb39d7aa362933f"
-  },
-  {
-   "date_taipei": "2026-11-28",
-   "time_taipei": "12:00",
-   "id": "refill-meds-fly",
-   "topic": "省錢",
-   "text": "我爸的慢箋每個月都要去領\n上次忘記 過期只好重新掛號 多花了快 500😭\n\n現在每次領完 就叫這個AI小幫手照慢箋上的日期 tag 他去領\n後面兩次都準時領到 那 500 再也沒白花過😎",
-   "images": [
-    {
-     "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/fly_kiam/refill-meds-fly/01_set.jpg",
-     "alt": "LINE 家庭群組截圖：爸說重新看好了，慢箋上寫 12/9 開始可以領下一次；我請 okie 12/9 早上 9 點提醒 @爸 去領慢箋，okie 回「⏰ 好！12/9 早上 9 點會 tag 爸」，媽說這樣好不然他每次都忘記😂"
+      "date_taipei": "2026-11-29",
+      "time_taipei": "21:00",
+      "id": "age-date-fly",
+      "topic": "感情",
+      "text": "《24歲的約會 vs 30歲的約會》\n\n24歲的約會\n1. 月薪三萬出頭 還是每週吃燒肉\n2. 紀念日說走就走 機票多少根本沒在看\n3. 誰付錢不好意思講 心裡默默記帳\n4. 禮物分期付 覺得這才叫愛\n\n那時候很會寵對方\n寵到月底\n兩個人在超商分一個御飯糰\n\n30歲的約會\n1. 巷口麵攤也吃得很開心 重點是對面坐誰\n2. 紀念日不用硬要出國 在家煮一頓也很浪漫\n3. 這頓你請 下頓我請 不用再偷偷記帳\n4. 省下來的錢 存成下一趟旅行",
+      "images": [],
+      "buffer_post_id": "6b080dcbd91bf30768369e0d"
     },
     {
-     "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/fly_kiam/refill-meds-fly/02_fire.jpg",
-     "alt": "LINE 家庭群組截圖：今天早上 9 點 okie 發「@爸 今天記得去領慢箋喔💊」，爸回好等等就去，10:40 爸說領好了，媽說難得這次沒忘記😂"
-    }
-   ],
-   "replies": [
-    "LINE 搜尋 “@okie.chat” 加好友 拉進家庭群組就能用～"
-   ],
-   "buffer_post_id": "6b053b22b34a1444db9384fc"
-  },
-  {
-   "date_taipei": "2026-11-28",
-   "time_taipei": "17:00",
-   "id": "chores-drink-fly",
-   "topic": "同居",
-   "text": "不到 100 塊 就讓男友搶著做家事🤣\n感謝 @okie.chat 這個LINE裡的AI幫手\n幫我們記家事點數\n存滿 300 點 我就請他喝一杯手搖\nCP值真的太高！",
-   "images": [
-    {
-     "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/fly_kiam/chores-drink-fly/01_set.jpg",
-     "alt": "LINE 兩人群組截圖：我說從今天開始 家事改集點制；我請 okie 存一個『家務價目表』晾衣服 100、洗碗 150、倒垃圾 50，再開一個『家務點數』，以後誰說做了表上的家務就照價目表加點、記日期、回報總點數；okie 回「存好了：家務價目表跟家務點數都開張了 🧹」「之後誰說做了表上的家務，我就幫他加點、記日期，順便公布目前戰績。」；阿哲問那做完有什麼獎勵嗎，我說存滿 300 點請你喝一杯手搖"
+      "date_taipei": "2026-12-01",
+      "time_taipei": "12:00",
+      "id": "fare-sakura-f6",
+      "topic": "便宜機票",
+      "text": "不是我說，櫻花季去首爾機票比東京便宜 6,486\n\n我查了 4/1 出發玩5天，剛好接清明連假\n東京、大阪、首爾都是同一家廉航\n結果首爾便宜超多\n\n首爾一樣有櫻花，平年 4/8 左右開\n近幾年常提早到 3 月底、4 月初\n開花預測出來再對一下日期\n\n懶得一個一個查，直接在 LINE 問 @okie.chat\n「4/1去4/5回，台北飛東京、大阪、首爾哪裡最便宜？」\n\n櫻花季真的不一定要擠東京🌸",
+      "images": [
+        {
+          "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/fly_kiam/fare-sakura-f6/01_saved.jpg",
+          "alt": "奶油色整理卡：櫻花季玩 5 天別只看東京，4/1 出發、同一家廉航，每人來回 東京 NT$17,715、大阪 NT$18,307、首爾 NT$11,229，✅ 每人省 NT$6,486"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/fly_kiam/fare-sakura-f6/02_ask.jpg",
+          "alt": "LINE 對話示意：11/25 我問「@okie 4/1去4/5回，台北飛東京、大阪、首爾哪裡最便宜？想看櫻花」，小幫手回首爾最便宜、比東京每人少 NT$6,486，花期每年不一樣、開花預測出來再對一下日期，附比價卡：首爾 NT$11,229、東京 NT$17,715、大阪 NT$18,307（4/1 去 4/5 回）"
+        }
+      ],
+      "buffer_post_id": "6b0d9b1f1870f39419bb277e"
     },
     {
-     "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/fly_kiam/chores-drink-fly/02_points.jpg",
-     "alt": "LINE 兩人群組截圖：阿哲說「okie 我倒垃圾了」，okie 回「阿哲 倒垃圾 +50 點，家務點數目前累計 50 點。垃圾已被送往它該去的地方 🗑️」；阿哲說「okie 衣服晾好了」，okie 回「阿哲 晾衣服 +100 點，家務點數累計 150 點。衣服有家了，戰績也起飛 🧺」；我說才一個下午就 150 點，阿哲說手搖我要大杯的"
-    }
-   ],
-   "replies": [
-    "把okie加進你們的LINE群組後，跟它說\n「okie 幫我存一個『家務價目表』：晾衣服 100、洗碗 150、倒垃圾 50\n再開一個『家務點數』，以後誰說做了表上的家務，就照價目表幫他加點、記日期，回報他的總點數」"
-   ],
-   "buffer_post_id": "6b056d9cf58b414a3734cccf"
-  },
-  {
-   "date_taipei": "2026-11-29",
-   "time_taipei": "10:00",
-   "id": "split-escalate-fly",
-   "topic": "日本旅遊",
-   "text": "出發前：錢回來再算啦🤝\n出國第三天：我先墊我先墊🙋‍♀️\n回國對帳：這 ¥4,800 是誰的…🫠\n\n上次就是有一筆燒肉沒記到 幫朋友墊的 NT$600 多就這樣要不回來了😭\n這次學乖了 每筆都丟給 LINE 群組裡的AI小幫手 @okie.chat 記\n回家打「結算 換成台幣」 誰欠我多少直接列出來\n真的太好用！",
-   "images": [
-    {
-     "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/fly_kiam/split-escalate-fly/01_log.jpg",
-     "alt": "LINE 群組截圖（示意）：週日 6/21，我傳一張餃子の王将收據照片（中華そば ¥748、特選セットA ¥1,120、特セット餃子+3個 ¥165，合計 ¥2,033，2 人），說「幫忙記帳 拉麵是我的 套餐跟餃子是星球的」；okie 回已記帳卡片：餃子の王将 ¥2,033，付款 Kiam，6/21（日），分攤 Kiam ¥748、星球 ¥1,285，看收據；高山說「你們偷吃王將沒揪我😤」，星球說「這次終於沒漏記了🤣」"
+      "date_taipei": "2026-12-02",
+      "time_taipei": "21:00",
+      "id": "fare-proof-oka-01",
+      "topic": "便宜機票",
+      "text": "🇯🇵 1月要去沖繩的注意！\n盯了兩週 台北飛沖繩終於跌到4開頭「來回」‼️\n虎航直飛 4,315 一開始還要 5,590😳\n\n我是丟給 LINE 裡的 AI 盯，加好友跟它說\n「1/5去1/9回 台北飛沖繩 幫我盯 降價跟我說」\n降了它會自己跳通知 不用每天刷",
+      "images": [
+        {
+          "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/fly_kiam/fare-proof-oka-01/01_google.jpg",
+          "alt": "Google 航班截圖：來回、1 位、經濟艙，臺北市 TPE → 沖繩市 OKA，1月5日週二去、1月9日週六回；最低價格 $4,315 起，「目前的價格較低」；第一個航班台灣虎航直達，下午6:20 TPE → 晚上8:40 OKA，$4,315 來回票價"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/fly_kiam/fare-proof-oka-01/02_watch.jpg",
+          "alt": "LINE 對話示意：11/18 下午我傳「@okie 1/5去1/9回，台北飛沖繩，幫我盯，降價跟我說」，小幫手回幫你盯台北⇄沖繩 1/5–1/9（1 人），1/5（二）去、1/9（六）回，現在最便宜每人約 NT$5,590，價格明顯降下來就通知，沒算托運、先盯到 12/18，附「機票價格追蹤」卡"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/fly_kiam/fare-proof-oka-01/03_alert.jpg",
+          "alt": "LINE 對話示意：12/2 下午 1:54 小幫手通知台北⇄沖繩 1/5–1/9 降到每人 NT$4,315，比設的時候少了 NT$1,275，附價格卡（現在每人 NT$4,315、開始盯的時候 NT$5,590）；我回「來回四千多 也太扯」"
+        }
+      ],
+      "replies": [
+        "盯票 AI 連結：https://okie.chat/line?utm_source=threads.fly\n\n購票連結在這：\nhttps://www.google.com/travel/flights?q=Flights%20from%20TPE%20to%20OKA%20on%202027-01-05%20through%202027-01-09&curr=TWD&hl=zh-TW\n\n（虎航直飛、沒含托運行李；12/2 查的價格，隨時會變）"
+      ],
+      "buffer_post_id": "6b0fd53a88d9be09f5d68abd"
     },
     {
-     "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/fly_kiam/split-escalate-fly/02_settle.jpg",
-     "alt": "LINE 群組截圖（示意）：我說「結算 換成台幣」，okie 回結算單：所有還沒結清的帳 8 筆 ¥37,913，全部換成 TWD（1 JPY = 0.196769 TWD，6/26 市場匯率）；Kiam 應收 NT$437、星球應收 NT$198、高山應付 NT$635；轉帳（已簡化）高山 → Kiam NT$437、高山 → 星球 NT$198"
-    }
-   ],
-   "buffer_post_id": "6b07f0d97cb39d7aa362939a"
-  },
-  {
-   "date_taipei": "2026-11-29",
-   "time_taipei": "21:00",
-   "id": "age-date-fly",
-   "topic": "感情",
-   "text": "《24歲的約會 vs 30歲的約會》\n\n24歲的約會\n1. 月薪三萬出頭 還是每週吃燒肉\n2. 紀念日說走就走 機票多少根本沒在看\n3. 誰付錢不好意思講 心裡默默記帳\n4. 禮物分期付 覺得這才叫愛\n\n那時候很會寵對方\n寵到月底\n兩個人在超商分一個御飯糰\n\n30歲的約會\n1. 巷口麵攤也吃得很開心 重點是對面坐誰\n2. 紀念日不用硬要出國 在家煮一頓也很浪漫\n3. 這頓你請 下頓我請 不用再偷偷記帳\n4. 省下來的錢 存成下一趟旅行",
-   "images": [],
-   "buffer_post_id": "6b080dcbd91bf30768369e0d"
-  },
-  {
-   "date_taipei": "2026-12-01",
-   "time_taipei": "12:00",
-   "id": "fare-sakura-f6",
-   "topic": "便宜機票",
-   "text": "不是我說，櫻花季去首爾機票比東京便宜 6,486\n\n我查了 4/1 出發玩5天，剛好接清明連假\n東京、大阪、首爾都是同一家廉航\n結果首爾便宜超多\n\n首爾一樣有櫻花，平年 4/8 左右開\n近幾年常提早到 3 月底、4 月初\n開花預測出來再對一下日期\n\n懶得一個一個查，直接在 LINE 問 @okie.chat\n「4/1去4/5回，台北飛東京、大阪、首爾哪裡最便宜？」\n\n櫻花季真的不一定要擠東京🌸",
-   "images": [
-    {
-     "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/fly_kiam/fare-sakura-f6/01_saved.jpg",
-     "alt": "奶油色整理卡：櫻花季玩 5 天別只看東京，4/1 出發、同一家廉航，每人來回 東京 NT$17,715、大阪 NT$18,307、首爾 NT$11,229，✅ 每人省 NT$6,486"
+      "date_taipei": "2026-12-03",
+      "time_taipei": "12:00",
+      "id": "fare-khh-f7",
+      "topic": "便宜機票",
+      "text": "原來從高雄飛香港，一個人來回少 4,146\n\n我住高雄，以前出國都搭高鐵到桃園\n這次查 12/23 去香港玩5天\n同一家廉航，兩邊都是直飛\n結果高雄出發機票就比較便宜，還不用搭高鐵上去\n\n現在都直接在 LINE 問 @okie.chat\n「12/23去12/27回，台北或高雄飛香港，哪邊便宜？」\n\n住南部的 訂之前真的要比一下高雄出發！",
+      "images": [
+        {
+          "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/fly_kiam/fare-khh-f7/01_saved.jpg",
+          "alt": "奶油色整理卡：南部出發飛香港玩 5 天，12/23 出發、同一家廉航直飛，每人來回 桃園出發＋高鐵 NT$10,507（機票 7,847＋高鐵來回 2,660）、高雄出發 NT$6,361（小港機場），✅ 每人省 NT$4,146"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/fly_kiam/fare-khh-f7/02_ask.jpg",
+          "alt": "LINE 對話示意：11/30 我問「@okie 12/23去12/27回，台北或高雄飛香港，哪邊便宜？」，小幫手回高雄出發比較便宜每人 NT$6,361，台北出發每人 NT$7,847，兩邊都是直飛，附比價卡：高雄 → 香港 NT$6,361、台北 → 香港 NT$7,847"
+        }
+      ],
+      "buffer_post_id": "6b0d9b2c519a8704499a4518"
     },
     {
-     "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/fly_kiam/fare-sakura-f6/02_ask.jpg",
-     "alt": "LINE 對話示意：11/25 我問「@okie 4/1去4/5回，台北飛東京、大阪、首爾哪裡最便宜？想看櫻花」，小幫手回首爾最便宜、比東京每人少 NT$6,486，花期每年不一樣、開花預測出來再對一下日期，附比價卡：首爾 NT$11,229、東京 NT$17,715、大阪 NT$18,307（4/1 去 4/5 回）"
-    }
-   ],
-   "buffer_post_id": "6b0d9b1f1870f39419bb277e"
-  },
-  {
-   "date_taipei": "2026-12-02",
-   "time_taipei": "21:00",
-   "id": "fare-proof-oka-01",
-   "topic": "便宜機票",
-   "text": "🇯🇵 1月要去沖繩的注意！\n盯了兩週 台北飛沖繩終於跌到4開頭「來回」‼️\n虎航直飛 4,315 一開始還要 5,590😳\n\n我是丟給 LINE 裡的 AI 盯，加好友跟它說\n「1/5去1/9回 台北飛沖繩 幫我盯 降價跟我說」\n降了它會自己跳通知 不用每天刷",
-   "images": [
-    {
-     "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/fly_kiam/fare-proof-oka-01/01_google.jpg",
-     "alt": "Google 航班截圖：來回、1 位、經濟艙，臺北市 TPE → 沖繩市 OKA，1月5日週二去、1月9日週六回；最低價格 $4,315 起，「目前的價格較低」；第一個航班台灣虎航直達，下午6:20 TPE → 晚上8:40 OKA，$4,315 來回票價"
+      "date_taipei": "2026-12-04",
+      "time_taipei": "12:00",
+      "id": "fare-proof-osa-02",
+      "topic": "便宜機票",
+      "text": "誰說臨時買機票一定貴？😳\n下週二出發 台北飛大阪來回 6,958\n比我兩週前查的還少 1,163\n\n11月叫 LINE 裡的 AI 幫我盯，這週直接跳降價通知\n想試的加好友，跟它說「（日期、地點），幫我盯」就好",
+      "images": [
+        {
+          "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/fly_kiam/fare-proof-osa-02/01_flight.jpg",
+          "alt": "Google 航班截圖（只截航班）：泰國獅航直達 上午9:00 TPE → 中午12:20 KIX，2 小時 20 分鐘，$6,958 來回票價，標示分段購票"
+        }
+      ],
+      "replies": [
+        "盯票 AI 連結：https://okie.chat/line?utm_source=threads.fly\n\n購票連結在這：\nhttps://www.google.com/travel/flights?q=Flights%20from%20TPE%20to%20OSA%20on%202026-12-08%20through%202026-12-12&curr=TWD&hl=zh-TW\n\n（12/2 查的價格，隨時會變）"
+      ],
+      "old_buffer_post_id": "6b0fda1a841a104dfb31120b",
+      "note": "12/3 21:00 posted with 3-image carousel (cropped); deleted and reposted 12/4 12:00",
+      "reply_images": [
+        {
+          "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/fly_kiam/fare-proof-osa-02/02_watch.jpg",
+          "alt": "LINE 對話示意：11/21 上午我傳「@okie 12/8去12/12回，台北飛大阪，幫我盯，降價跟我說」，小幫手回幫你盯台北⇄大阪 12/8–12/12（1 人），12/8（二）去、12/12（六）回，現在最便宜每人約 NT$8,121，價格明顯降下來就通知，沒算托運、先盯到 12/8 出發，附「機票價格追蹤」卡"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/fly_kiam/fare-proof-osa-02/03_alert.jpg",
+          "alt": "LINE 對話示意：12/2 下午 4:52 小幫手通知台北⇄大阪 12/8–12/12 降到每人 NT$6,958，比設的時候少了 NT$1,163，附價格卡（現在每人 NT$6,958、開始盯的時候 NT$8,121）；我回「大阪來回不到七千 直接訂😳」"
+        }
+      ],
+      "buffer_post_id": "6b1228fa87adb08dd0b94293"
     },
     {
-     "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/fly_kiam/fare-proof-oka-01/02_watch.jpg",
-     "alt": "LINE 對話示意：11/18 下午我傳「@okie 1/5去1/9回，台北飛沖繩，幫我盯，降價跟我說」，小幫手回幫你盯台北⇄沖繩 1/5–1/9（1 人），1/5（二）去、1/9（六）回，現在最便宜每人約 NT$5,590，價格明顯降下來就通知，沒算托運、先盯到 12/18，附「機票價格追蹤」卡"
+      "date_taipei": "2026-12-04",
+      "time_taipei": "21:00",
+      "id": "fare-proof-cju-04",
+      "topic": "便宜機票",
+      "text": "1月去濟州來回才 4,356 🥹\n\n是真航空凌晨 2:45 的紅眼班機\n不想搭紅眼的 清晨 6:30 虎航那班也才 4,808\n\n機票是用 LINE 裡的 AI 助理幫我找的\n跟它說「1月去濟州玩5天，什麼時候最便宜？」就好\n順便叫它幫我盯 再降我就直接衝",
+      "images": [
+        {
+          "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/fly_kiam/fare-proof-cju-04/01_flight.jpg",
+          "alt": "Google 航班截圖（只截航班）：真航空直達 凌晨2:45 TPE → 清晨6:05 CJU $4,356 來回票價；台灣虎航直達 清晨6:30 → 上午9:20 $4,808 來回票價"
+        }
+      ],
+      "replies": [
+        "盯票 AI 連結：https://okie.chat/line?utm_source=threads.fly\n\n購票連結在這：\nhttps://www.google.com/travel/flights?q=Flights%20from%20TPE%20to%20CJU%20on%202027-01-02%20through%202027-01-06&curr=TWD&hl=zh-TW\n\n（12/3 查的價格，隨時會變）"
+      ],
+      "buffer_post_id": "6b1123bedd77196207575e4f",
+      "reply_images": [
+        {
+          "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/fly_kiam/fare-proof-cju-04/02_ask.jpg",
+          "alt": "LINE 對話示意：12/3 上午我問「@okie 1月想去濟州玩5天，哪天出發最便宜？」，小幫手回 1/2（六）、1/5（二）、1/12（二）出發每人都約 NT$4,356，1/3（日）出發約 NT$4,408，沒算托運；我再說「1/2去1/6回 幫我盯，降價跟我說」，小幫手回「機票價格追蹤」卡 TPE⇄CJU 1/2–1/6（1 人）"
+        }
+      ]
     },
     {
-     "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/fly_kiam/fare-proof-oka-01/03_alert.jpg",
-     "alt": "LINE 對話示意：12/2 下午 1:54 小幫手通知台北⇄沖繩 1/5–1/9 降到每人 NT$4,315，比設的時候少了 NT$1,275，附價格卡（現在每人 NT$4,315、開始盯的時候 NT$5,590）；我回「來回四千多 也太扯」"
-    }
-   ],
-   "replies": [
-    "盯票 AI 連結：https://okie.chat/line?utm_source=threads.fly\n\n購票連結在這：\nhttps://www.google.com/travel/flights?q=Flights%20from%20TPE%20to%20OKA%20on%202027-01-05%20through%202027-01-09&curr=TWD&hl=zh-TW\n\n（虎航直飛、沒含托運行李；12/2 查的價格，隨時會變）"
-   ],
-   "buffer_post_id": "6b0fd53a88d9be09f5d68abd"
-  },
-  {
-   "date_taipei": "2026-12-03",
-   "time_taipei": "12:00",
-   "id": "fare-khh-f7",
-   "topic": "便宜機票",
-   "text": "原來從高雄飛香港，一個人來回少 4,146\n\n我住高雄，以前出國都搭高鐵到桃園\n這次查 12/23 去香港玩5天\n同一家廉航，兩邊都是直飛\n結果高雄出發機票就比較便宜，還不用搭高鐵上去\n\n現在都直接在 LINE 問 @okie.chat\n「12/23去12/27回，台北或高雄飛香港，哪邊便宜？」\n\n住南部的 訂之前真的要比一下高雄出發！",
-   "images": [
-    {
-     "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/fly_kiam/fare-khh-f7/01_saved.jpg",
-     "alt": "奶油色整理卡：南部出發飛香港玩 5 天，12/23 出發、同一家廉航直飛，每人來回 桃園出發＋高鐵 NT$10,507（機票 7,847＋高鐵來回 2,660）、高雄出發 NT$6,361（小港機場），✅ 每人省 NT$4,146"
+      "date_taipei": "2026-12-05",
+      "time_taipei": "17:00",
+      "id": "fare-lny-f1",
+      "topic": "便宜機票",
+      "text": "不是我說，過年飛首爾搶除夕出發真的很盤，晚 5 天差 4,344\n\n我查了 2027 過年台北飛首爾玩5天\n同一家廉航，除夕出發比初五出發貴超多\n差別只是要多請兩天假\n\n懶得自己一天一天比，直接問 LINE 裡的 AI 助理\n「過年台北飛首爾玩5天，哪天出發最便宜？」\n\n多請兩天假 一人省 4,344\n拿去首爾多吃幾頓烤肉🥩",
+      "images": [
+        {
+          "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/fly_kiam/fare-lny-f1/01_saved.jpg",
+          "alt": "奶油色整理卡：台北⇄首爾 過年玩 5 天、晚 5 天出發，每人來回 除夕 2/5 出發 NT$13,963（連假內，不用請假）、初五 2/10 出發 NT$9,619（多請 2/11、2/12 兩天），✅ 每人省 NT$4,344"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/fly_kiam/fare-lny-f1/02_ask.jpg",
+          "alt": "LINE 對話示意：11/28 我問「@okie 過年台北飛首爾玩5天，哪天出發最便宜？」，小幫手回初五 2/10 出發最便宜、比除夕 2/5 出發每人少 NT$4,344，不過 2/11、2/12 要上班要請兩天假，附日期卡（每人來回，11/26–11/28 查詢）：2/5 去 2/9 回 NT$13,963、2/9 去 2/13 回 NT$12,229、2/10 去 2/14 回 NT$9,619"
+        }
+      ],
+      "buffer_post_id": "6b0d9b3aa75f12a6cbe59bb9",
+      "replies": [
+        "我用的 AI 在這：https://okie.chat/line?utm_source=threads.fly"
+      ]
     },
     {
-     "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/fly_kiam/fare-khh-f7/02_ask.jpg",
-     "alt": "LINE 對話示意：11/30 我問「@okie 12/23去12/27回，台北或高雄飛香港，哪邊便宜？」，小幫手回高雄出發比較便宜每人 NT$6,361，台北出發每人 NT$7,847，兩邊都是直飛，附比價卡：高雄 → 香港 NT$6,361、台北 → 香港 NT$7,847"
-    }
-   ],
-   "buffer_post_id": "6b0d9b2c519a8704499a4518"
-  },
-  {
-   "date_taipei": "2026-12-04",
-   "time_taipei": "12:00",
-   "id": "fare-proof-osa-02",
-   "topic": "便宜機票",
-   "text": "誰說臨時買機票一定貴？😳\n下週二出發 台北飛大阪來回 6,958\n比我兩週前查的還少 1,163\n\n11月叫 LINE 裡的 AI 幫我盯，這週直接跳降價通知\n想試的加好友，跟它說「（日期、地點），幫我盯」就好",
-   "images": [
-    {
-     "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/fly_kiam/fare-proof-osa-02/01_flight.jpg",
-     "alt": "Google 航班截圖（只截航班）：泰國獅航直達 上午9:00 TPE → 中午12:20 KIX，2 小時 20 分鐘，$6,958 來回票價，標示分段購票"
-    }
-   ],
-   "replies": [
-    "盯票 AI 連結：https://okie.chat/line?utm_source=threads.fly\n\n購票連結在這：\nhttps://www.google.com/travel/flights?q=Flights%20from%20TPE%20to%20OSA%20on%202026-12-08%20through%202026-12-12&curr=TWD&hl=zh-TW\n\n（12/2 查的價格，隨時會變）"
-   ],
-   "old_buffer_post_id": "6b0fda1a841a104dfb31120b",
-   "note": "12/3 21:00 posted with 3-image carousel (cropped); deleted and reposted 12/4 12:00",
-   "reply_images": [
-    {
-     "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/fly_kiam/fare-proof-osa-02/02_watch.jpg",
-     "alt": "LINE 對話示意：11/21 上午我傳「@okie 12/8去12/12回，台北飛大阪，幫我盯，降價跟我說」，小幫手回幫你盯台北⇄大阪 12/8–12/12（1 人），12/8（二）去、12/12（六）回，現在最便宜每人約 NT$8,121，價格明顯降下來就通知，沒算托運、先盯到 12/8 出發，附「機票價格追蹤」卡"
+      "date_taipei": "2026-12-05",
+      "time_taipei": "21:00",
+      "id": "fare-proof-sel-03",
+      "topic": "便宜機票",
+      "text": "4月想去首爾的先看這個🇰🇷\n週一去週五回 虎航直飛 來回才 5,729\n\n我直接問 LINE 裡的 AI\n「4月想去首爾玩5天，哪天出發最便宜？」\n它整個月翻一遍 挑了這組給我\n晚上 8 點飛、11 點半到，下班直接衝機場剛好",
+      "images": [
+        {
+          "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/fly_kiam/fare-proof-sel-03/01_flight.jpg",
+          "alt": "Google 航班截圖（只截航班）：台灣虎航直達 晚上8:00 TPE → 晚上11:30 ICN，2 小時 30 分鐘，$5,729 來回票價"
+        }
+      ],
+      "replies": [
+        "盯票 AI 連結：https://okie.chat/line?utm_source=threads.fly\n\n購票連結在這：\nhttps://www.google.com/travel/flights?q=Flights%20from%20TPE%20to%20SEL%20on%202027-04-12%20through%202027-04-16&curr=TWD&hl=zh-TW\n\n（12/2 查的價格，隨時會變）"
+      ],
+      "buffer_post_id": "6b0fda3288d9be09f5d8e771",
+      "reply_images": [
+        {
+          "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/fly_kiam/fare-proof-sel-03/02_ask.jpg",
+          "alt": "LINE 對話示意：12/2 早上我問「@okie 4月想去首爾玩5天，哪天出發最便宜？」，小幫手回 4 月出發玩 5 天（1 人），目前比較便宜的是 4/12（一）出發每人約 NT$5,729，4/10、4/11 出發約 NT$5,829，沒算托運；我再說「4/12去4/16回 幫我盯，降價跟我說」，小幫手回「機票價格追蹤」卡 TPE⇄SEL 4/12–4/16（1 人）"
+        }
+      ]
     },
     {
-     "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/fly_kiam/fare-proof-osa-02/03_alert.jpg",
-     "alt": "LINE 對話示意：12/2 下午 4:52 小幫手通知台北⇄大阪 12/8–12/12 降到每人 NT$6,958，比設的時候少了 NT$1,163，附價格卡（現在每人 NT$6,958、開始盯的時候 NT$8,121）；我回「大阪來回不到七千 直接訂😳」"
-    }
-   ],
-   "buffer_post_id": "6b1228fa87adb08dd0b94293"
-  },
-  {
-   "date_taipei": "2026-12-04",
-   "time_taipei": "21:00",
-   "id": "fare-proof-cju-04",
-   "topic": "便宜機票",
-   "text": "1月去濟州來回才 4,356 🥹\n\n是真航空凌晨 2:45 的紅眼班機\n不想搭紅眼的 清晨 6:30 虎航那班也才 4,808\n\n機票是用 LINE 裡的 AI 助理幫我找的\n跟它說「1月去濟州玩5天，什麼時候最便宜？」就好\n順便叫它幫我盯 再降我就直接衝",
-   "images": [
-    {
-     "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/fly_kiam/fare-proof-cju-04/01_flight.jpg",
-     "alt": "Google 航班截圖（只截航班）：真航空直達 凌晨2:45 TPE → 清晨6:05 CJU $4,356 來回票價；台灣虎航直達 清晨6:30 → 上午9:20 $4,808 來回票價"
-    }
-   ],
-   "replies": [
-    "盯票 AI 連結：https://okie.chat/line?utm_source=threads.fly\n\n購票連結在這：\nhttps://www.google.com/travel/flights?q=Flights%20from%20TPE%20to%20CJU%20on%202027-01-02%20through%202027-01-06&curr=TWD&hl=zh-TW\n\n（12/3 查的價格，隨時會變）"
-   ],
-   "buffer_post_id": "6b1123bedd77196207575e4f",
-   "reply_images": [
-    {
-     "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/fly_kiam/fare-proof-cju-04/02_ask.jpg",
-     "alt": "LINE 對話示意：12/3 上午我問「@okie 1月想去濟州玩5天，哪天出發最便宜？」，小幫手回 1/2（六）、1/5（二）、1/12（二）出發每人都約 NT$4,356，1/3（日）出發約 NT$4,408，沒算托運；我再說「1/2去1/6回 幫我盯，降價跟我說」，小幫手回「機票價格追蹤」卡 TPE⇄CJU 1/2–1/6（1 人）"
-    }
-   ]
-  },
-  {
-   "date_taipei": "2026-12-05",
-   "time_taipei": "17:00",
-   "id": "fare-lny-f1",
-   "topic": "便宜機票",
-   "text": "不是我說，過年飛首爾搶除夕出發真的很盤，晚 5 天差 4,344\n\n我查了 2027 過年台北飛首爾玩5天\n同一家廉航，除夕出發比初五出發貴超多\n差別只是要多請兩天假\n\n懶得自己一天一天比，直接問 LINE 裡的 AI 助理\n「過年台北飛首爾玩5天，哪天出發最便宜？」\n\n多請兩天假 一人省 4,344\n拿去首爾多吃幾頓烤肉🥩",
-   "images": [
-    {
-     "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/fly_kiam/fare-lny-f1/01_saved.jpg",
-     "alt": "奶油色整理卡：台北⇄首爾 過年玩 5 天、晚 5 天出發，每人來回 除夕 2/5 出發 NT$13,963（連假內，不用請假）、初五 2/10 出發 NT$9,619（多請 2/11、2/12 兩天），✅ 每人省 NT$4,344"
+      "date_taipei": "2026-12-06",
+      "time_taipei": "10:00",
+      "id": "hotel-airbnb-f1",
+      "topic": "北海道旅遊",
+      "text": "還好有這個AI助理 札幌4晚住宿讓我們省了6千多😳\n\n2月兩個人去札幌 本來要直接訂札幌站前的飯店\n就叫AI助理找「每晚不要超過四千 離車站越近越好」\n最近的是 APA 走路約9分鐘 4晚要15,976💸\n\n順手再問一句「Airbnb 也可以幫我查嗎」\n第一間就是房東寫 JR 白石站走路5分鐘的整間公寓\n服務費算進去 4晚才9,444\n\n同樣4晚差了6,532 當然選這間啊\n白石站坐JR到札幌站才7分鐘左右 單程270日圓 車錢扣掉還是省很多\n只是評價才3則 住宿稅也要另外算 要訂的自己看清楚喔\n\n要去札幌的 訂之前真的飯店跟Airbnb都問一下 AI助理連結放留言👇",
+      "images": [
+        {
+          "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/fly_kiam/hotel-airbnb-f1/01_hotels.jpg",
+          "alt": "LINE 群組截圖（示意）：我 tag okie 找 2/11-15 札幌附近的兩人房、每晚不要超過四千、離車站越近越好；住宿卡：近札幌站、每間每晚 NT$4,000 以下、排除青旅，第 1 間 APA Hotel TKP Sapporo-Ekimae 每間每晚 NT$3,994、步行約 9 分鐘、4 晚共 NT$15,976"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/fly_kiam/hotel-airbnb-f1/02_airbnb.jpg",
+          "alt": "LINE 群組截圖（示意）：我問 Airbnb 也可以幫我查嗎；Airbnb 卡：Sapporo 2/11（四）–2/15（一）4 晚 2 人、全程總價 NT$16,000 以下（18:10 查詢）；第 1 間 SR101 JR 白石站走路 5 分鐘、整間每晚 NT$2,361、★5.0（3）、4 晚共 NT$9,444、1 間臥室 2 張床"
+        }
+      ],
+      "replies": [
+        "AI助理連結：https://okie.chat/line?utm_source=threads.fly"
+      ],
+      "buffer_post_id": "6b128a3044355982207ecc19"
     },
     {
-     "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/fly_kiam/fare-lny-f1/02_ask.jpg",
-     "alt": "LINE 對話示意：11/28 我問「@okie 過年台北飛首爾玩5天，哪天出發最便宜？」，小幫手回初五 2/10 出發最便宜、比除夕 2/5 出發每人少 NT$4,344，不過 2/11、2/12 要上班要請兩天假，附日期卡（每人來回，11/26–11/28 查詢）：2/5 去 2/9 回 NT$13,963、2/9 去 2/13 回 NT$12,229、2/10 去 2/14 回 NT$9,619"
-    }
-   ],
-   "buffer_post_id": "6b0d9b3aa75f12a6cbe59bb9",
-   "replies": [
-    "我用的 AI 在這：https://okie.chat/line?utm_source=threads.fly"
-   ]
-  },
-  {
-   "date_taipei": "2026-12-05",
-   "time_taipei": "21:00",
-   "id": "fare-proof-sel-03",
-   "topic": "便宜機票",
-   "text": "4月想去首爾的先看這個🇰🇷\n週一去週五回 虎航直飛 來回才 5,729\n\n我直接問 LINE 裡的 AI\n「4月想去首爾玩5天，哪天出發最便宜？」\n它整個月翻一遍 挑了這組給我\n晚上 8 點飛、11 點半到，下班直接衝機場剛好",
-   "images": [
-    {
-     "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/fly_kiam/fare-proof-sel-03/01_flight.jpg",
-     "alt": "Google 航班截圖（只截航班）：台灣虎航直達 晚上8:00 TPE → 晚上11:30 ICN，2 小時 30 分鐘，$5,729 來回票價"
-    }
-   ],
-   "replies": [
-    "盯票 AI 連結：https://okie.chat/line?utm_source=threads.fly\n\n購票連結在這：\nhttps://www.google.com/travel/flights?q=Flights%20from%20TPE%20to%20SEL%20on%202027-04-12%20through%202027-04-16&curr=TWD&hl=zh-TW\n\n（12/2 查的價格，隨時會變）"
-   ],
-   "buffer_post_id": "6b0fda3288d9be09f5d8e771",
-   "reply_images": [
-    {
-     "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/fly_kiam/fare-proof-sel-03/02_ask.jpg",
-     "alt": "LINE 對話示意：12/2 早上我問「@okie 4月想去首爾玩5天，哪天出發最便宜？」，小幫手回 4 月出發玩 5 天（1 人），目前比較便宜的是 4/12（一）出發每人約 NT$5,729，4/10、4/11 出發約 NT$5,829，沒算托運；我再說「4/12去4/16回 幫我盯，降價跟我說」，小幫手回「機票價格追蹤」卡 TPE⇄SEL 4/12–4/16（1 人）"
-    }
-   ]
-  },
-  {
-   "date_taipei": "2026-12-06",
-   "time_taipei": "10:00",
-   "id": "hotel-airbnb-f1",
-   "topic": "北海道旅遊",
-   "text": "還好有這個AI助理 札幌4晚住宿讓我們省了6千多😳\n\n2月兩個人去札幌 本來要直接訂札幌站前的飯店\n就叫AI助理找「每晚不要超過四千 離車站越近越好」\n最近的是 APA 走路約9分鐘 4晚要15,976💸\n\n順手再問一句「Airbnb 也可以幫我查嗎」\n第一間就是房東寫 JR 白石站走路5分鐘的整間公寓\n服務費算進去 4晚才9,444\n\n同樣4晚差了6,532 當然選這間啊\n白石站坐JR到札幌站才7分鐘左右 單程270日圓 車錢扣掉還是省很多\n只是評價才3則 住宿稅也要另外算 要訂的自己看清楚喔\n\n要去札幌的 訂之前真的飯店跟Airbnb都問一下 AI助理連結放留言👇",
-   "images": [
-    {
-     "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/fly_kiam/hotel-airbnb-f1/01_hotels.jpg",
-     "alt": "LINE 群組截圖（示意）：我 tag okie 找 2/11-15 札幌附近的兩人房、每晚不要超過四千、離車站越近越好；住宿卡：近札幌站、每間每晚 NT$4,000 以下、排除青旅，第 1 間 APA Hotel TKP Sapporo-Ekimae 每間每晚 NT$3,994、步行約 9 分鐘、4 晚共 NT$15,976"
+      "date_taipei": "2026-12-06",
+      "time_taipei": "21:00",
+      "id": "fare-proof-hkg-05",
+      "topic": "便宜機票",
+      "text": "週四飛香港 週六回來 來回才 4,634😳\n請兩天假就能去吃一輪港點\n\n香港快運直飛 下午 1:55 出發 4 點就到\n\n這張是 LINE 裡的 AI 助理幫我找的\n想找便宜日期的 直接照抄問它\n「1月想去香港玩3天，哪天出發最便宜？」",
+      "images": [
+        {
+          "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/fly_kiam/fare-proof-hkg-05/01_google.jpg",
+          "alt": "Google 航班截圖（只截航班）：下午1:55 TPE → 下午4:00 HKG，直達 2 小時 5 分鐘，香港快運航空，$4,634 來回票價，標示分段購票"
+        }
+      ],
+      "replies": [
+        "盯票 AI 連結：https://okie.chat/line?utm_source=threads.fly\n\n購票連結在這：\nhttps://www.google.com/travel/flights?q=Flights%20from%20TPE%20to%20HKG%20on%202027-01-07%20through%202027-01-09&curr=TWD&hl=zh-TW\n\n（12/3 查的價格，隨時會變）"
+      ],
+      "buffer_post_id": "6b1129f5aec232a224e8c6ce",
+      "reply_images": [
+        {
+          "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/fly_kiam/fare-proof-hkg-05/02_ask.jpg",
+          "alt": "LINE 對話示意：12/2 中午我問「@okie 1月想去香港玩3天，哪天出發最便宜？」，小幫手回 1/7（四）、1/14（四）出發每人都約 NT$4,632，1/6、1/11、1/13、1/15 出發約 NT$4,716，沒算托運；我再說「1/7去1/9回 幫我盯，降價跟我說」，小幫手回「機票價格追蹤」卡 TPE⇄HKG 1/7–1/9（1 人）"
+        }
+      ]
     },
     {
-     "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/fly_kiam/hotel-airbnb-f1/02_airbnb.jpg",
-     "alt": "LINE 群組截圖（示意）：我問 Airbnb 也可以幫我查嗎；Airbnb 卡：Sapporo 2/11（四）–2/15（一）4 晚 2 人、全程總價 NT$16,000 以下（18:10 查詢）；第 1 間 SR101 JR 白石站走路 5 分鐘、整間每晚 NT$2,361、★5.0（3）、4 晚共 NT$9,444、1 間臥室 2 張床"
-    }
-   ],
-   "replies": [
-    "AI助理連結：https://okie.chat/line?utm_source=threads.fly"
-   ],
-   "buffer_post_id": "6b128a3044355982207ecc19"
-  },
-  {
-   "date_taipei": "2026-12-06",
-   "time_taipei": "21:00",
-   "id": "fare-proof-hkg-05",
-   "topic": "便宜機票",
-   "text": "週四飛香港 週六回來 來回才 4,634😳\n請兩天假就能去吃一輪港點\n\n香港快運直飛 下午 1:55 出發 4 點就到\n\n這張是 LINE 裡的 AI 助理幫我找的\n想找便宜日期的 直接照抄問它\n「1月想去香港玩3天，哪天出發最便宜？」",
-   "images": [
-    {
-     "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/fly_kiam/fare-proof-hkg-05/01_google.jpg",
-     "alt": "Google 航班截圖（只截航班）：下午1:55 TPE → 下午4:00 HKG，直達 2 小時 5 分鐘，香港快運航空，$4,634 來回票價，標示分段購票"
-    }
-   ],
-   "replies": [
-    "盯票 AI 連結：https://okie.chat/line?utm_source=threads.fly\n\n購票連結在這：\nhttps://www.google.com/travel/flights?q=Flights%20from%20TPE%20to%20HKG%20on%202027-01-07%20through%202027-01-09&curr=TWD&hl=zh-TW\n\n（12/3 查的價格，隨時會變）"
-   ],
-   "buffer_post_id": "6b1129f5aec232a224e8c6ce",
-   "reply_images": [
-    {
-     "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/fly_kiam/fare-proof-hkg-05/02_ask.jpg",
-     "alt": "LINE 對話示意：12/2 中午我問「@okie 1月想去香港玩3天，哪天出發最便宜？」，小幫手回 1/7（四）、1/14（四）出發每人都約 NT$4,632，1/6、1/11、1/13、1/15 出發約 NT$4,716，沒算托運；我再說「1/7去1/9回 幫我盯，降價跟我說」，小幫手回「機票價格追蹤」卡 TPE⇄HKG 1/7–1/9（1 人）"
-    }
-   ]
-  },
-  {
-   "date_taipei": "2026-12-07",
-   "time_taipei": "12:00",
-   "id": "fare-228-f4",
-   "topic": "便宜機票",
-   "text": "冷知識：228 連假晚一天出發，台北飛大阪差 1,336\n\n我查了 228 連假去大阪玩4天，都是直飛\n週五請假出發 vs 週六出發再請週二\n一樣都只請一天假，價錢差一截\n\n我懶得一天一天慢慢比，都丟給 LINE 裡的 AI 助理\n「228連假台北飛大阪玩4天，哪天出發最便宜？」\n\n晚一天出發 一人省 1,336！",
-   "images": [
-    {
-     "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/fly_kiam/fare-228-f4/01_saved.jpg",
-     "alt": "奶油色整理卡：台北⇄大阪 228 連假玩 4 天、晚一天出發，每人來回 2/26（五）出發 NT$13,211（請 2/26 一天）、2/27（六）出發 NT$11,875（請 3/2 一天），✅ 每人省 NT$1,336"
+      "date_taipei": "2026-12-07",
+      "time_taipei": "12:00",
+      "id": "fare-228-f4",
+      "topic": "便宜機票",
+      "text": "冷知識：228 連假晚一天出發，台北飛大阪差 1,336\n\n我查了 228 連假去大阪玩4天，都是直飛\n週五請假出發 vs 週六出發再請週二\n一樣都只請一天假，價錢差一截\n\n我懶得一天一天慢慢比，都丟給 LINE 裡的 AI 助理\n「228連假台北飛大阪玩4天，哪天出發最便宜？」\n\n晚一天出發 一人省 1,336！",
+      "images": [
+        {
+          "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/fly_kiam/fare-228-f4/01_saved.jpg",
+          "alt": "奶油色整理卡：台北⇄大阪 228 連假玩 4 天、晚一天出發，每人來回 2/26（五）出發 NT$13,211（請 2/26 一天）、2/27（六）出發 NT$11,875（請 3/2 一天），✅ 每人省 NT$1,336"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/fly_kiam/fare-228-f4/02_ask.jpg",
+          "alt": "LINE 對話示意：11/30 我問「@okie 228連假台北飛大阪玩4天，哪天出發最便宜？」，小幫手回 228 連假是 2/27（六）到 3/1（一），2/27 出發最便宜、比前一天 2/26 出發每人少 NT$1,336，兩個都是直飛、都只要請一天假，附日期卡（1 人、只看直飛，每人來回，11/30 查詢）：2/26 去 3/1 回 NT$13,211、2/27 去 3/2 回 NT$11,875"
+        }
+      ],
+      "buffer_post_id": "6b0d9b47e2c26961e19b0944",
+      "replies": [
+        "LINE AI 連結：https://okie.chat/line?utm_source=threads.fly"
+      ]
     },
     {
-     "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/fly_kiam/fare-228-f4/02_ask.jpg",
-     "alt": "LINE 對話示意：11/30 我問「@okie 228連假台北飛大阪玩4天，哪天出發最便宜？」，小幫手回 228 連假是 2/27（六）到 3/1（一），2/27 出發最便宜、比前一天 2/26 出發每人少 NT$1,336，兩個都是直飛、都只要請一天假，附日期卡（1 人、只看直飛，每人來回，11/30 查詢）：2/26 去 3/1 回 NT$13,211、2/27 去 3/2 回 NT$11,875"
+      "date_taipei": "2026-12-08",
+      "time_taipei": "21:00",
+      "id": "fare-ny-oka",
+      "topic": "便宜機票",
+      "text": "跨年飛沖繩 來回居然不用 1 萬？？\n12/31 晚上 6:20 起飛 8:50 到那霸 還趕得上跨年🎆\n\n上個月想說跨年去哪都好貴\n沖繩一查也要每人 10,390\n朋友跟我說LINE有個AI助理 @okie.chat 竟然可以幫忙盯機票\n就叫它盯著\n\n11/20 跳通知 降到 9,190\n12/6 再查 一樣 9,190\n一個人少 1,200\n\n跨年還沒想好去哪的 沖繩真的可以考慮！",
+      "images": [
+        {
+          "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/fly_kiam/fare-ny-oka/01_google.jpg",
+          "alt": "Google 航班截圖（只截航班）：樂桃航空直達 下午6:20 TPE → 晚上8:50 OKA，1 小時 30 分鐘，$9,190 來回票價"
+        }
+      ],
+      "replies": [
+        "我用的盯票 AI 在這：https://okie.chat/line?utm_source=threads.fly\n\n航班在這邊查：\nhttps://www.google.com/travel/flights?q=Flights%20from%20TPE%20to%20OKA%20on%202026-12-31%20through%202027-01-03&curr=TWD&hl=zh-TW\n\n（12/6 查的價格，隨時會變；廉航行李另計）"
+      ],
+      "reply_images": [
+        {
+          "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/fly_kiam/fare-ny-oka/02_chat.png",
+          "alt": "LINE 對話示意：11/6 晚上我傳「@okie 12/31去 1/3回 台北飛沖繩 幫我盯 降價跟我說」，AI助理回幫你盯台北⇄沖繩 12/31（四）去、1/3（日）回（1 人），現在最便宜每人約 NT$10,390；11/20 上午AI助理通知降到每人 NT$9,190，比設的時候少了 NT$1,200，我回「跨年沖繩不用一萬🎆」"
+        }
+      ]
+    },
+    {
+      "date_taipei": "2026-12-09",
+      "time_taipei": "12:00",
+      "id": "fare-after-f3",
+      "topic": "便宜機票",
+      "text": "只有我覺得機票都在我訂完之後才降價嗎？\n\n每次訂完機票，隔天一看又更便宜😮‍💨\n\n這次學乖了 先不急著訂\n叫 LINE 裡的 AI 助理幫我盯\n「2月高雄飛首爾直飛，玩5天，每人 9,000 以下跟我說」\n\n9 天後跳通知，一個人少付 1,600！\n\n不急著出發的票 真的先盯再訂",
+      "images": [
+        {
+          "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/fly_kiam/fare-after-f3/01_saved.jpg",
+          "alt": "奶油色整理卡（示意）：高雄⇄首爾 2 月玩 5 天，先盯再訂、盯了 9 天，每人來回 NT$10,244 → NT$8,644，✅ 少付 NT$1,600"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/fly_kiam/fare-after-f3/02_watch.jpg",
+          "alt": "LINE 對話示意：11/17 我傳「@okie 2月高雄飛首爾直飛，玩5天，每人 9,000 以下跟我說」，小幫手回幫你盯高雄⇄首爾 2 月出發玩 5 天（1 人）、只看直飛，現在最便宜 2/24 出發每人約 NT$10,244，降到 NT$9,000 以下就通知，附「機票價格追蹤」卡"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/fly_kiam/fare-after-f3/03_alert.jpg",
+          "alt": "LINE 對話示意：9 天後 11/26 早上 6 點多小幫手通知 KHH⇄SEL 2 月出發玩 5 天的機票降價了，2/24 去、2/28 回每人 NT$8,644，低於設的 NT$9,000，附價格卡；我回「少了1,600！直接訂」"
+        }
+      ],
+      "buffer_post_id": "6b0d9b5d1870f39419bb4cd1",
+      "replies": [
+        "盯票 AI 連結：https://okie.chat/line?utm_source=threads.fly"
+      ]
+    },
+    {
+      "date_taipei": "2026-12-09",
+      "time_taipei": "18:00",
+      "id": "fare-summer-oka",
+      "topic": "便宜機票",
+      "text": "暑假機票現在盯會不會太早？\n沖繩來回 已經比我一開始查的少 3 千多😳\n\n明年暑假想去沖繩 6/30 去 7/3 回\n11/4 先查了一下 每人 9,899\n本來想說還早 明年再買就好\n最近發現 AI助理 @okie.chat（LINE上面就能用）竟然會幫忙盯機票\n那就先丟給它盯 只看廉航\n\n結果 11/25 就跳降價通知了\n12/6 再查 每人 6,715\n\n所以真的不會太早 暑假要出國的現在就可以先盯起來",
+      "images": [
+        {
+          "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/fly_kiam/fare-summer-oka/01_google.jpg",
+          "alt": "Google 航班截圖（只截航班）：泰國獅航直達 下午4:00 TPE → 下午6:20 OKA，1 小時 20 分鐘，$6,715 來回票價，標示分段購票"
+        }
+      ],
+      "replies": [
+        "我用的盯票 AI 在這：https://okie.chat/line?utm_source=threads.fly\n\n航班在這邊查：\nhttps://www.google.com/travel/flights?q=Flights%20from%20TPE%20to%20OKA%20on%202027-06-30%20through%202027-07-03&curr=TWD&hl=zh-TW\n\n（12/6 查的價格，隨時會變；廉航行李另計）"
+      ],
+      "reply_images": [
+        {
+          "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/fly_kiam/fare-summer-oka/02_chat.png",
+          "alt": "LINE 對話示意：11/4 上午我傳「@okie 6/30去 7/3回 台北飛沖繩 2個人 只看廉航 幫我盯」，AI助理回幫你盯台北⇄沖繩 6/30（三）去、7/3（六）回（2 人），只看廉航，現在最便宜每人約 NT$9,899；11/25 中午前AI助理通知降到每人 NT$6,789，比設的時候少了 NT$3,110，我回「暑假的票居然先降了」"
+        }
+      ]
+    },
+    {
+      "date_taipei": "2026-12-09",
+      "time_taipei": "21:00",
+      "id": "chores-cleaner-fly",
+      "topic": "同居",
+      "text": "本來想請打掃阿姨 一次就要 2 千多😭\n後來改跟男友玩家事集點\n感謝 LINE 裡這個 AI 幫手\n現在他倒個垃圾都要跑來報點數🤣",
+      "images": [
+        {
+          "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/fly_kiam/chores-cleaner-fly/01_set.jpg",
+          "alt": "LINE 兩人群組截圖：我說請打掃阿姨太貴了 我們自己來；我請 okie 存一個『家務價目表』晾衣服 100、洗碗 150、倒垃圾 50，再開一個『家務點數』，以後誰說做了表上的家務就照價目表加點、記日期、回報總點數；okie 回「存好了：家務價目表跟家務點數都開張了 🧹」「之後誰說做了表上的家務，我就幫他加點、記日期，順便公布目前戰績。」；阿哲說好啦 那做滿 300 點要請我喝手搖喔"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/fly_kiam/chores-cleaner-fly/02_points.jpg",
+          "alt": "LINE 兩人群組截圖：阿哲說「okie 我倒垃圾了」，okie 回「阿哲 倒垃圾 +50 點，家務點數目前累計 50 點。垃圾已被送往它該去的地方 🗑️」；阿哲說「okie 衣服晾好了」，okie 回「阿哲 晾衣服 +100 點，家務點數累計 150 點。衣服有家了，戰績也起飛 🧺」；我說你是不是只是想集點，阿哲說對"
+        }
+      ],
+      "replies": [
+        "AI 幫手在這：https://okie.chat/line?utm_source=threads.fly\n\n把okie加進你們的LINE群組後，跟它說\n「okie 幫我存一個『家務價目表』：晾衣服 100、洗碗 150、倒垃圾 50\n再開一個『家務點數』，以後誰說做了表上的家務，就照價目表幫他加點、記日期，回報他的總點數」"
+      ],
+      "buffer_post_id": "6b056d9e5c81d3bca034b42b"
+    },
+    {
+      "date_taipei": "2026-12-10",
+      "time_taipei": "21:00",
+      "id": "fare-qm-pus",
+      "topic": "便宜機票",
+      "text": "清明連假票價貴到懷疑人生？\n高雄飛釜山 一人便宜了 6 千多😳\n\n想說 3/31 去 4/4 回 請 3 天假接清明連假\n11/5 一查 每人 18,734 根本不敢買\n後來竟然發現LINE有個AI助理 @okie.chat 可以幫忙盯機票\n就丟給它盯 不用自己每天刷\n11/26 早上跳通知 降到 12,417\n\n12/6 再查 直飛還有 11,925\n清明想出國的 現在盯還來得及",
+      "images": [
+        {
+          "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/fly_kiam/fare-qm-pus/01_google.jpg",
+          "alt": "Google 航班截圖（只截航班）：泰赫航空直達 下午5:55 KHH → 晚上9:40 PUS，2 小時 45 分鐘，$11,925 來回票價"
+        }
+      ],
+      "replies": [
+        "我用的盯票 AI 在這：https://okie.chat/line?utm_source=threads.fly\n\n航班在這邊查：\nhttps://www.google.com/travel/flights?q=Flights%20from%20KHH%20to%20PUS%20on%202027-03-31%20through%202027-04-04&curr=TWD&hl=zh-TW\n\n（12/6 查的價格，隨時會變；廉航行李另計）"
+      ],
+      "reply_images": [
+        {
+          "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/fly_kiam/fare-qm-pus/02_chat.png",
+          "alt": "LINE 對話示意：11/5 上午我傳「@okie 3/31去 4/4回 高雄飛釜山 幫我盯 降價跟我說」，AI助理回幫你盯高雄⇄釜山 3/31（三）去、4/4（日）回（1 人），現在最便宜每人約 NT$18,734；11/26 上午AI助理通知降到每人 NT$12,417，比設的時候少了 NT$6,317，我回「少六千多😳」"
+        }
+      ]
+    },
+    {
+      "date_taipei": "2026-12-11",
+      "time_taipei": "12:00",
+      "id": "fare-drop-f2",
+      "topic": "便宜機票",
+      "text": "原來機票真的會降，我盯了 11 天少付 1,659\n\n1月想去東京玩4天，一開始看到 10,793\n丟給 LINE 裡的 AI 幫我盯\n「1/19去1/22回，台北飛東京，降價跟我說」\n\n第 11 天一早真的跳通知\n那天降到 9,134，兩天後又漲回一萬多😮‍💨\n\n一個人少付 1,659！夠在東京多吃好幾碗拉麵🍜",
+      "images": [
+        {
+          "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/fly_kiam/fare-drop-f2/01_saved.jpg",
+          "alt": "奶油色整理卡（示意）：台北⇄東京 1 月玩 4 天，先盯再訂、盯了 11 天，每人來回 NT$10,793 → NT$9,134，✅ 少付 NT$1,659"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/fly_kiam/fare-drop-f2/02_watch.jpg",
+          "alt": "LINE 對話示意：11/17 傍晚我傳「@okie 1/19去1/22回，台北飛東京，降價跟我說」，小幫手回幫你盯台北⇄東京 1/19（二）去、1/22（五）回（1 人），現在最便宜每人約 NT$10,793，價格明顯降下來就通知，沒限直飛、沒算托運、先盯到 12/17，附「機票價格追蹤」卡"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/fly_kiam/fare-drop-f2/03_alert.jpg",
+          "alt": "LINE 對話示意：11/28 早上 6:14 小幫手通知台北⇄東京 1/19–1/22（1 人）降到每人 NT$9,134，比設的時候少了 NT$1,659，附價格卡（現在每人 NT$9,134、開始盯的時候 NT$10,793）；我回「真的降了！少了1,659」"
+        }
+      ],
+      "buffer_post_id": "6b0d9b6ff261fbd5e94623ee",
+      "replies": [
+        "有人問是哪個，在這👇\nhttps://okie.chat/line?utm_source=threads.fly"
+      ]
+    },
+    {
+      "date_taipei": "2026-12-12",
+      "time_taipei": "17:00",
+      "id": "menu-tanpin-fly",
+      "topic": "沖繩旅遊",
+      "text": "去日本吃定食的 先看菜單最下面這行🤫\n\n那天在沖繩 點了握壽司又想各點一份定食\n菜單整張手寫 完全看不懂\n只好拍下來 問LINE裡的AI小幫手怎麼點\n它說最下面有一行小字\n「所有定食減¥200可以改單品」\n\n反正有握壽司了 不用再多一碗白飯\n兩份都改單品 兩個人直接少付¥400\n大概台幣84塊 夠再點一貫壽司😂\n\n不是每家都有 但點之前看一眼最下面 真的不虧",
+      "images": [
+        {
+          "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/fly_kiam/menu-tanpin-fly/01_menu.jpg",
+          "alt": "沖繩那霸海鮮食堂的手寫午餐菜單實拍，全日文：県産！カツオ刺定食 ¥1,280、チヌマン煮付定食 ¥1,180，最下面小字「※全ての定食は、+380円でお刺身付に -200円で単品にできます」"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/fly_kiam/menu-tanpin-fly/02_chat.jpg",
+          "alt": "LINE 群組截圖：傳菜單照片，說我們有點握壽司，再各點カツオ跟チヌマン那兩個定食怎麼點比較省；okie 回：菜單最下面小字-200円で単品にできます，意思是定食減¥200可以改單品，通常就是不附白飯跟味噌湯；カツオ刺定食 生鰹魚 ¥1,080、チヌマン煮付定食 燉魚 ¥980（原本 ¥1,280、¥1,180），兩份少¥400，點的時候說単品で，順便跟店員確認這兩個也適用"
+        }
+      ],
+      "buffer_post_id": "6b0fd4f4841a104dfb2eabcf",
+      "replies": [
+        "拍菜單問的那個 AI：https://okie.chat/line?utm_source=threads.fly"
+      ]
+    },
+    {
+      "date_taipei": "2026-12-13",
+      "time_taipei": "17:00",
+      "id": "fare-early-f5",
+      "topic": "便宜機票",
+      "text": "老實說 我以前買機票，不是訂太早就是等太久\n\n這次跟朋友去福岡，先叫 LINE 裡的 AI 助理盯著\n「2月中去福岡6天，台北飛福岡直飛，2個人，降價跟我說」\n\n6 天後一早真的跳通知\n兩個人一共少付 5,960！\n\n現在不用再猜什麼時候買了 降價它會直接跟我講",
+      "images": [
+        {
+          "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/fly_kiam/fare-early-f5/01_saved.jpg",
+          "alt": "奶油色整理卡（示意）：台北⇄福岡 2 月玩 6 天，2 個人、盯了 6 天，每人來回 NT$16,061 → NT$13,081，✅ 兩人少付 NT$5,960"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/fly_kiam/fare-early-f5/02_watch.jpg",
+          "alt": "LINE 對話示意：11/18 晚上我傳「@okie 2月中去福岡6天，台北飛福岡直飛，2個人，降價跟我說」，小幫手回幫你盯台北⇄福岡 2月中玩6天（2 人），只看直飛，現在最便宜每人約 NT$16,061，價格明顯降下來就通知，沒算托運、先盯到 12/18，附「機票價格追蹤」卡"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/fly_kiam/fare-early-f5/03_alert.jpg",
+          "alt": "LINE 對話示意：11/25 早上 7:34 小幫手通知台北⇄福岡 2月中玩6天（2 人）降到每人 NT$13,081，比設的時候少了 NT$2,980，附價格卡（現在每人 NT$13,081、開始盯的時候 NT$16,061、2 人共 NT$26,162）；我回「兩個人少快六千」"
+        }
+      ],
+      "buffer_post_id": "6b0d9c2c519a8704499ab293",
+      "replies": [
+        "加好友就能用：https://okie.chat/line?utm_source=threads.fly"
+      ]
     }
-   ],
-   "buffer_post_id": "6b0d9b47e2c26961e19b0944",
-   "replies": [
-    "LINE AI 連結：https://okie.chat/line?utm_source=threads.fly"
-   ]
-  },
-  {
-   "date_taipei": "2026-12-09",
-   "time_taipei": "12:00",
-   "id": "fare-after-f3",
-   "topic": "便宜機票",
-   "text": "只有我覺得機票都在我訂完之後才降價嗎？\n\n每次訂完機票，隔天一看又更便宜😮‍💨\n\n這次學乖了 先不急著訂\n叫 LINE 裡的 AI 助理幫我盯\n「2月高雄飛首爾直飛，玩5天，每人 9,000 以下跟我說」\n\n9 天後跳通知，一個人少付 1,600！\n\n不急著出發的票 真的先盯再訂",
-   "images": [
-    {
-     "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/fly_kiam/fare-after-f3/01_saved.jpg",
-     "alt": "奶油色整理卡（示意）：高雄⇄首爾 2 月玩 5 天，先盯再訂、盯了 9 天，每人來回 NT$10,244 → NT$8,644，✅ 少付 NT$1,600"
-    },
-    {
-     "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/fly_kiam/fare-after-f3/02_watch.jpg",
-     "alt": "LINE 對話示意：11/17 我傳「@okie 2月高雄飛首爾直飛，玩5天，每人 9,000 以下跟我說」，小幫手回幫你盯高雄⇄首爾 2 月出發玩 5 天（1 人）、只看直飛，現在最便宜 2/24 出發每人約 NT$10,244，降到 NT$9,000 以下就通知，附「機票價格追蹤」卡"
-    },
-    {
-     "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/fly_kiam/fare-after-f3/03_alert.jpg",
-     "alt": "LINE 對話示意：9 天後 11/26 早上 6 點多小幫手通知 KHH⇄SEL 2 月出發玩 5 天的機票降價了，2/24 去、2/28 回每人 NT$8,644，低於設的 NT$9,000，附價格卡；我回「少了1,600！直接訂」"
-    }
-   ],
-   "buffer_post_id": "6b0d9b5d1870f39419bb4cd1",
-   "replies": [
-    "盯票 AI 連結：https://okie.chat/line?utm_source=threads.fly"
-   ]
-  },
-  {
-   "date_taipei": "2026-12-09",
-   "time_taipei": "21:00",
-   "id": "chores-cleaner-fly",
-   "topic": "同居",
-   "text": "本來想請打掃阿姨 一次就要 2 千多😭\n後來改跟男友玩家事集點\n感謝 LINE 裡這個 AI 幫手\n現在他倒個垃圾都要跑來報點數🤣",
-   "images": [
-    {
-     "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/fly_kiam/chores-cleaner-fly/01_set.jpg",
-     "alt": "LINE 兩人群組截圖：我說請打掃阿姨太貴了 我們自己來；我請 okie 存一個『家務價目表』晾衣服 100、洗碗 150、倒垃圾 50，再開一個『家務點數』，以後誰說做了表上的家務就照價目表加點、記日期、回報總點數；okie 回「存好了：家務價目表跟家務點數都開張了 🧹」「之後誰說做了表上的家務，我就幫他加點、記日期，順便公布目前戰績。」；阿哲說好啦 那做滿 300 點要請我喝手搖喔"
-    },
-    {
-     "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/fly_kiam/chores-cleaner-fly/02_points.jpg",
-     "alt": "LINE 兩人群組截圖：阿哲說「okie 我倒垃圾了」，okie 回「阿哲 倒垃圾 +50 點，家務點數目前累計 50 點。垃圾已被送往它該去的地方 🗑️」；阿哲說「okie 衣服晾好了」，okie 回「阿哲 晾衣服 +100 點，家務點數累計 150 點。衣服有家了，戰績也起飛 🧺」；我說你是不是只是想集點，阿哲說對"
-    }
-   ],
-   "replies": [
-    "AI 幫手在這：https://okie.chat/line?utm_source=threads.fly\n\n把okie加進你們的LINE群組後，跟它說\n「okie 幫我存一個『家務價目表』：晾衣服 100、洗碗 150、倒垃圾 50\n再開一個『家務點數』，以後誰說做了表上的家務，就照價目表幫他加點、記日期，回報他的總點數」"
-   ],
-   "buffer_post_id": "6b056d9e5c81d3bca034b42b"
-  },
-  {
-   "date_taipei": "2026-12-11",
-   "time_taipei": "12:00",
-   "id": "fare-drop-f2",
-   "topic": "便宜機票",
-   "text": "原來機票真的會降，我盯了 11 天少付 1,659\n\n1月想去東京玩4天，一開始看到 10,793\n丟給 LINE 裡的 AI 幫我盯\n「1/19去1/22回，台北飛東京，降價跟我說」\n\n第 11 天一早真的跳通知\n那天降到 9,134，兩天後又漲回一萬多😮‍💨\n\n一個人少付 1,659！夠在東京多吃好幾碗拉麵🍜",
-   "images": [
-    {
-     "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/fly_kiam/fare-drop-f2/01_saved.jpg",
-     "alt": "奶油色整理卡（示意）：台北⇄東京 1 月玩 4 天，先盯再訂、盯了 11 天，每人來回 NT$10,793 → NT$9,134，✅ 少付 NT$1,659"
-    },
-    {
-     "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/fly_kiam/fare-drop-f2/02_watch.jpg",
-     "alt": "LINE 對話示意：11/17 傍晚我傳「@okie 1/19去1/22回，台北飛東京，降價跟我說」，小幫手回幫你盯台北⇄東京 1/19（二）去、1/22（五）回（1 人），現在最便宜每人約 NT$10,793，價格明顯降下來就通知，沒限直飛、沒算托運、先盯到 12/17，附「機票價格追蹤」卡"
-    },
-    {
-     "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/fly_kiam/fare-drop-f2/03_alert.jpg",
-     "alt": "LINE 對話示意：11/28 早上 6:14 小幫手通知台北⇄東京 1/19–1/22（1 人）降到每人 NT$9,134，比設的時候少了 NT$1,659，附價格卡（現在每人 NT$9,134、開始盯的時候 NT$10,793）；我回「真的降了！少了1,659」"
-    }
-   ],
-   "buffer_post_id": "6b0d9b6ff261fbd5e94623ee",
-   "replies": [
-    "有人問是哪個，在這👇\nhttps://okie.chat/line?utm_source=threads.fly"
-   ]
-  },
-  {
-   "date_taipei": "2026-12-12",
-   "time_taipei": "17:00",
-   "id": "menu-tanpin-fly",
-   "topic": "沖繩旅遊",
-   "text": "去日本吃定食的 先看菜單最下面這行🤫\n\n那天在沖繩 點了握壽司又想各點一份定食\n菜單整張手寫 完全看不懂\n只好拍下來 問LINE裡的AI小幫手怎麼點\n它說最下面有一行小字\n「所有定食減¥200可以改單品」\n\n反正有握壽司了 不用再多一碗白飯\n兩份都改單品 兩個人直接少付¥400\n大概台幣84塊 夠再點一貫壽司😂\n\n不是每家都有 但點之前看一眼最下面 真的不虧",
-   "images": [
-    {
-     "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/fly_kiam/menu-tanpin-fly/01_menu.jpg",
-     "alt": "沖繩那霸海鮮食堂的手寫午餐菜單實拍，全日文：県産！カツオ刺定食 ¥1,280、チヌマン煮付定食 ¥1,180，最下面小字「※全ての定食は、+380円でお刺身付に -200円で単品にできます」"
-    },
-    {
-     "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/fly_kiam/menu-tanpin-fly/02_chat.jpg",
-     "alt": "LINE 群組截圖：傳菜單照片，說我們有點握壽司，再各點カツオ跟チヌマン那兩個定食怎麼點比較省；okie 回：菜單最下面小字-200円で単品にできます，意思是定食減¥200可以改單品，通常就是不附白飯跟味噌湯；カツオ刺定食 生鰹魚 ¥1,080、チヌマン煮付定食 燉魚 ¥980（原本 ¥1,280、¥1,180），兩份少¥400，點的時候說単品で，順便跟店員確認這兩個也適用"
-    }
-   ],
-   "buffer_post_id": "6b0fd4f4841a104dfb2eabcf",
-   "replies": [
-    "拍菜單問的那個 AI：https://okie.chat/line?utm_source=threads.fly"
-   ]
-  },
-  {
-   "date_taipei": "2026-12-13",
-   "time_taipei": "17:00",
-   "id": "fare-early-f5",
-   "topic": "便宜機票",
-   "text": "老實說 我以前買機票，不是訂太早就是等太久\n\n這次跟朋友去福岡，先叫 LINE 裡的 AI 助理盯著\n「2月中去福岡6天，台北飛福岡直飛，2個人，降價跟我說」\n\n6 天後一早真的跳通知\n兩個人一共少付 5,960！\n\n現在不用再猜什麼時候買了 降價它會直接跟我講",
-   "images": [
-    {
-     "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/fly_kiam/fare-early-f5/01_saved.jpg",
-     "alt": "奶油色整理卡（示意）：台北⇄福岡 2 月玩 6 天，2 個人、盯了 6 天，每人來回 NT$16,061 → NT$13,081，✅ 兩人少付 NT$5,960"
-    },
-    {
-     "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/fly_kiam/fare-early-f5/02_watch.jpg",
-     "alt": "LINE 對話示意：11/18 晚上我傳「@okie 2月中去福岡6天，台北飛福岡直飛，2個人，降價跟我說」，小幫手回幫你盯台北⇄福岡 2月中玩6天（2 人），只看直飛，現在最便宜每人約 NT$16,061，價格明顯降下來就通知，沒算托運、先盯到 12/18，附「機票價格追蹤」卡"
-    },
-    {
-     "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/fly_kiam/fare-early-f5/03_alert.jpg",
-     "alt": "LINE 對話示意：11/25 早上 7:34 小幫手通知台北⇄福岡 2月中玩6天（2 人）降到每人 NT$13,081，比設的時候少了 NT$2,980，附價格卡（現在每人 NT$13,081、開始盯的時候 NT$16,061、2 人共 NT$26,162）；我回「兩個人少快六千」"
-    }
-   ],
-   "buffer_post_id": "6b0d9c2c519a8704499ab293",
-   "replies": [
-    "加好友就能用：https://okie.chat/line?utm_source=threads.fly"
-   ]
-  }
- ]
+  ]
 }

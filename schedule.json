@@ -2085,6 +2085,32 @@
     },
     {
       "date_taipei": "2026-12-09",
+      "time_taipei": "17:00",
+      "id": "fare-xmas-pus",
+      "topic": "盯價真實案例：聖誕台中飛釜山 15,334→10,506，當天就訂",
+      "thread": [
+        {
+          "text": "跟朋友蹲聖誕節去釜山的機票\n\n11 月初查 台中飛釜山每人還要 15,000 多\n大家都說太貴了 再看看\n後來朋友竟然發現 LINE裡有個AI助理 @okie.chat 可以幫忙盯機票\n就把它拉進群組 叫它幫我們盯\n\n盯了快一個月 某天早上 LINE 突然跳出 10,506\n群組先安靜了 8 分鐘 然後開始有人催訂😂\n下班前大家就都訂好了 每人少了快 5 千\n\n今年聖誕節在釜山過🎄",
+          "images": [
+            {
+              "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/chuu_travel/fare-xmas-pus/01_alert.jpg",
+              "alt": "LINE 群組對話示意：12/1 上午 8:32 AI助理通知台中⇄釜山 12/22–12/26（4 人）降到每人 NT$10,506，比設的時候少了 NT$4,828；朋友回「等一下」「一萬零五？？？」「大家今天下班前都要訂好喔」，下午 4:38 我說訂好了、聖誕節釜山見"
+            },
+            {
+              "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/chuu_travel/fare-xmas-pus/02_setup.jpg",
+              "alt": "LINE 群組對話示意：11/5 晚上朋友說聖誕節去釜山一個人要一萬五，我請AI助理盯台中飛釜山 12/22 去 12/26 回 4 個人，它回現在每人約 NT$15,334、價格明顯降下來就在群組通知"
+            }
+          ]
+        },
+        {
+          "text": "我們用的 AI助理在這 LINE 加好友 拉進群組就能用👇\nhttps://okie.chat/line?utm_source=threads.chu",
+          "images": []
+        }
+      ],
+      "threads_topic": "便宜機票"
+    },
+    {
+      "date_taipei": "2026-12-09",
       "time_taipei": "20:00",
       "id": "ldr-ask-chuu",
       "topic": "問遠距情侶視訊都聊什麼，帶出 @okie.chat 每晚出一題",
@@ -2436,6 +2462,32 @@
       "buffer_post_id": "6afc2c81b587675a0d11975a"
     },
     {
+      "date_taipei": "2026-12-16",
+      "time_taipei": "20:00",
+      "id": "fare-lny-osa",
+      "topic": "盯價真實案例：過年（初一出發）台北飛大阪 23,746→20,237，通知後 42 分鐘就訂",
+      "thread": [
+        {
+          "text": "過年機票不是只會漲嗎？我們大阪一人少了 3,509\n\n過年想跟朋友去大阪 初一出發一查 每人 23,746\n大家都說過年本來就這個價 早買早安心\n結果朋友發現 AI助理 @okie.chat（LINE上面就能用）竟然可以幫忙盯機票\n就拉進群組 先叫它盯一下再說\n\n不到一週 某天早上就跳通知 降到 20,237\n我們不到 45 分鐘 3 張都訂好了🧧\n\n原來過年機票也有機會降\n早知道去年也這樣盯🤣",
+          "images": [
+            {
+              "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/chuu_travel/fare-lny-osa/01_alert.jpg",
+              "alt": "LINE 群組對話示意：11/12 上午 9:19 AI助理通知台北⇄大阪 2/6–2/9（3 人）降到每人 NT$20,237，比設的時候少了 NT$3,509；朋友回「過年機票也會降喔？？」「快買 等等又漲回去」，上午 10:01 我說 3 張都訂好了"
+            },
+            {
+              "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/chuu_travel/fare-lny-osa/02_setup.jpg",
+              "alt": "LINE 群組對話示意：11/6 晚上朋友說過年飛大阪一個人兩萬三、過年本來就貴吧，我請AI助理盯台北飛大阪 2/6 去 2/9 回 3 個人，它回現在每人約 NT$23,746、價格明顯降下來就在群組通知"
+            }
+          ]
+        },
+        {
+          "text": "想一起盯過年機票的 LINE 加好友拉進群組就能用👇\nhttps://okie.chat/line?utm_source=threads.chu",
+          "images": []
+        }
+      ],
+      "threads_topic": "便宜機票"
+    },
+    {
       "date_taipei": "2026-12-17",
       "time_taipei": "17:00",
       "id": "menu-awamori-chuu",
@@ -2457,6 +2509,28 @@
       ],
       "threads_topic": "沖繩旅遊",
       "buffer_post_id": "6b0fd4eff9cba2d54a8b4e18"
+    },
+    {
+      "date_taipei": "2026-12-18",
+      "time_taipei": "17:00",
+      "id": "fare-228-cju",
+      "topic": "盯價真實案例：228 連假最後一天出發 台北直飛濟州 7,859→4,508，隔天訂",
+      "thread": [
+        {
+          "text": "朋友：228 要不要去濟州\n我：連假機票一定很貴吧…\n（五天後）\n我：欸好啊！來回不到五千🍊\n\n我們挑連假最後一天 3/1 出發 再請 4 天假\n一查 台北直飛濟州每人還要 7,859\n後來發現LINE竟然有個AI助理 @okie.chat 可以幫忙盯機票\n就丟進群組叫它盯著\n\n第五天早上直接跳通知 降到 4,508\n我馬上在群組回「好啦 走」\n\n原來避開連假第一天 也撿得到便宜票\n現在要出去玩都先叫它盯",
+          "images": [
+            {
+              "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/chuu_travel/fare-228-cju/01_chat.jpg",
+              "alt": "LINE 兩人群組對話示意：11/20 上午我請AI助理盯 3/1 去 3/6 回台北飛濟州、只要直飛、2 個人，它回現在每人約 NT$7,859、降了就在群組通知；11/25 上午 10:45 AI助理通知降到每人 NT$4,508、比設的時候少了 NT$3,351，我回「好啦 走🍊」"
+            }
+          ]
+        },
+        {
+          "text": "我們用的就是這個 LINE 加好友拉進群組就能用👇\nhttps://okie.chat/line?utm_source=threads.chu",
+          "images": []
+        }
+      ],
+      "threads_topic": "便宜機票"
     },
     {
       "date_taipei": "2026-12-18",

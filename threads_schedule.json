@@ -2513,6 +2513,26 @@
   },
   {
    "date_taipei": "2026-12-12",
+   "time_taipei": "09:00",
+   "id": "fare-xmas-o10",
+   "topic": "便宜機票",
+   "text": "聖誕才想出國的P人 12/24千萬不要出發🎄\n\n一樣台北飛東京玩5天 每人來回（12/8 查的）\n12/24 平安夜出發 16,343\n12/31 跨年出發 9,262 晚一週走就差了7千💸\n\n日期還能喬的 直接丟這句給 okie AI助理：\n「12/24到1/10之間出發 東京玩5天 哪天最便宜？」",
+   "images": [
+    {
+     "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/okie_chat/fare-xmas-o10/01_days.jpg",
+     "alt": "LINE 對話示意（12/8）：我問「12/24到1/10之間出發 東京玩5天 哪天最便宜？」，okie 回便宜的日子卡（台北→東京，玩 5 天，每人來回，12/8 查到的價格）：1/9（六）–1/13（三）NT$9,130、12/31（四）–1/4（一）NT$9,262、1/8（五）–1/12（二）NT$10,055、12/30（三）–1/3（日）NT$10,273，每列有看航班按鈕，底下寫價格隨時會變"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/okie_chat/fare-xmas-o10/02_eve.jpg",
+     "alt": "同一個對話往下滑示意（上面只剩卡片最後兩列）：我問「那平安夜出發呢」，okie 回 12/24（四）出發玩 5 天現在每人 NT$16,343，比 12/31 出發每人多 NT$7,081，聖誕節前後最貴、跨年或 1 月初走便宜很多；我回「好 我們跨年走」"
+    }
+   ],
+   "replies": [
+    "想直接問它的 LINE加好友就能用👇\nhttps://okie.chat/line?utm_source=threads_okie\n\n快傳給聖誕還沒決定去哪的P人朋友😂"
+   ]
+  },
+  {
+   "date_taipei": "2026-12-12",
    "time_taipei": "12:00",
    "id": "fare-lny-days",
    "topic": "便宜機票",
@@ -2527,6 +2547,26 @@
     "想叫它幫你比過年機票的 LINE 加好友就能用👇\nhttps://okie.chat/line?utm_source=threads_okie"
    ],
    "buffer_post_id": "6b1643b6a5bed0ae3e3cf1bd"
+  },
+  {
+   "date_taipei": "2026-12-13",
+   "time_taipei": "09:00",
+   "id": "fare-copy-o11",
+   "topic": "便宜機票",
+   "text": "機票不用每天自己刷了 這三句直接複製👇\n\n①「1月想去首爾玩5天 哪天出發最便宜？」\n②「1/5去1/9回 台北飛首爾 每人8500以下通知我」\n③「每天早上跟我報一次價格」\n\n日期、城市改一改 貼給 AI助理 okie（LINE上面就能用）\n降到你設的價格 它就會自己跳通知",
+   "images": [
+    {
+     "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/okie_chat/fare-copy-o11/01_days.jpg",
+     "alt": "LINE 對話示意（12/8）：我問「1月想去首爾玩5天 哪天出發最便宜？」，okie 回便宜的日子卡（台北→首爾，1 月出發玩 5 天，每人來回，12/6–12/8 查到的價格）：1/5（二）–1/9（六）NT$9,286、1/8（五）–1/12（二）NT$9,294、1/13（三）–1/17（日）NT$9,634、1/1（五）–1/5（二）NT$9,660，底下寫價格隨時會變"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/okie_chat/fare-copy-o11/02_watch.jpg",
+     "alt": "同一個對話往下滑示意（上面只剩卡片底部）：我傳「1/5去1/9回 台北飛首爾 每人8500以下通知我」，okie 回幫你盯台北⇄首爾 1/5（二）去、1/9（六）回，現在最便宜每人約 NT$9,286，降到 NT$8,500 以下就通知你；我傳「每天早上跟我報一次價格」，okie 回好，台北⇄首爾 1/5-1/9 每天早上回報價格"
+    }
+   ],
+   "replies": [
+    "加好友就能直接貼👇\nhttps://okie.chat/line?utm_source=threads_okie\n\n快丟給每天都在刷機票的朋友😂"
+   ]
   },
   {
    "date_taipei": "2026-12-13",
@@ -2645,6 +2685,214 @@
     "AI助理 okie 在這 LINE 加好友 拍照問就好👇\nhttps://okie.chat/line?utm_source=threads_okie\n\n要去韓國的朋友 快丟給他😆"
    ],
    "buffer_post_id": "6b1711149a556b6460c22e35"
+  },
+  {
+   "date_taipei": "2026-12-16",
+   "time_taipei": "12:00",
+   "id": "fare-solo-o12",
+   "topic": "便宜機票",
+   "text": "一個人出國的 一定要開一個「機票雷達」群組✈️\n\n開一個LINE群組 只拉 AI助理 okie 進來\n丟一句「@okie 1/8去1/11回 台北飛名古屋 降價跟我說」\n中間它會問要不要再盯30天 按一下就好\n我這樣盯名古屋 一個月後它跳通知\n每人 20,330 → 15,520 一個人來回少了 4,810",
+   "images": [
+    {
+     "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/okie_chat/fare-solo-o12/01_set.jpg",
+     "alt": "LINE 群組「✈️ 我的機票雷達(2)」示意，群組裡只有我和 okie：10/20（二）晚上 11:29 我傳「@okie 1/8去1/11回 台北飛名古屋 降價跟我說」，okie 回幫你盯台北⇄名古屋 1/8（五）去、1/11（一）回，現在每人約 NT$20,330，價格明顯降下來就通知你，附機票價格追蹤卡（每天回報價格按鈕）"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/okie_chat/fare-solo-o12/02_alert.jpg",
+     "alt": "同一個群組示意：11/20（五）上午 7:46 okie 通知台北⇄名古屋 1/8-1/11 的機票降價了，最便宜的現在每人 NT$15,520（上次 NT$20,330，便宜 23%），附價格卡（現在每人 NT$15,520、目標價 NT$19,314）；我回「比我設的時候少了 4,810！！」"
+    }
+   ],
+   "replies": [
+    "LINE加好友 拉進自己開的群組就能用👇\nhttps://okie.chat/line?utm_source=threads_okie\n\n推給常常一個人說走就走的朋友"
+   ]
+  },
+  {
+   "date_taipei": "2026-12-17",
+   "time_taipei": "08:00",
+   "id": "fare-spring-o13",
+   "topic": "便宜機票",
+   "text": "打算清明連假去賞櫻的 機票會貴快一倍😳\n\n一樣台北飛東京玩5天 每人來回（12/8 查的）\n3/23 出發 8,285\n4/1 接清明連假 15,593\n\n還沒訂的 先問 okie AI助理：\n「3/21到3/31出發 玩5天 東京大阪釜山哪裡便宜？」",
+   "images": [
+    {
+     "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/okie_chat/fare-spring-o13/01_places.jpg",
+     "alt": "LINE 對話示意（12/8）：我先說「想跟朋友去賞櫻」，再問「3/21到3/31出發 玩5天 東京大阪釜山哪裡便宜？」，okie 回便宜的日子卡（台北出發，3/21–3/31 出發玩 5 天，每人來回，12/2–12/8 查到的價格）：3/23（二）–3/27（六）東京 NT$8,285、3/26（五）–3/30（二）釜山 NT$8,476、3/25（四）–3/29（一）大阪 NT$9,756，底下寫價格隨時會變"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/okie_chat/fare-spring-o13/02_qingming.jpg",
+     "alt": "同一個對話往下滑示意（上面只剩卡片底部）：我問「那接清明連假出發呢？」，okie 回 4/1（四）出發玩 5 天東京每人 NT$15,593、大阪 NT$18,307，4/2（五）出發釜山 NT$21,201，接到清明連假東京大阪貴快一倍、釜山貴超過一倍；我回「好 3月底先衝」"
+    }
+   ],
+   "replies": [
+    "LINE加好友就能問👇\nhttps://okie.chat/line?utm_source=threads_okie\n\n標記那個說好明年要一起去賞櫻的朋友🌸"
+   ]
+  },
+  {
+   "date_taipei": "2026-12-17",
+   "time_taipei": "12:00",
+   "id": "photo-elders-o16",
+   "topic": "韓國旅遊",
+   "text": "帶爸媽出國 點菜永遠是我的工作🥲\n\n我媽最常問「這個會不會辣？」 整面韓文我也答不出來\n現在直接拍菜單問 AI助理 okie（LINE上面就能用）\n「爸媽不吃辣 牙口也不好 我們3個人要點什麼？」\n它挑了不辣又好咬的 連套餐要2人以上才能點都先提醒",
+   "images": [
+    {
+     "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/okie_chat/photo-elders-o16/01_menu.jpg",
+     "alt": "LINE 家庭群組截圖（示意）：我傳一張韓國湯飯店（하동진）牆上菜單照片，媽問「這個會不會辣？」；我問「@okie 爸媽不吃辣 牙口也不好 我們3個人要點什麼？」；okie 回：3個人可以點 수육정식 ×3，수육정식｜白切豬肉套餐，豬肉是水煮的 軟 不辣，每人附一碗湯飯或麵 選 돼지국밥（豬肉湯飯），這個套餐要2人以上才能點，湯飯跟店員說「다대기 빼주세요」（不要放辣醬）；要避開的：얼큰모듬국밥｜「얼큰」就是辣的、비빔면｜辣拌冷麵；爸說湯飯好 我可以"
+    }
+   ],
+   "replies": [
+    "LINE加好友 拉進家庭群組就能用👇\nhttps://okie.chat/line?utm_source=threads_okie\n\n要帶爸媽出國的 傳給一起去的兄弟姊妹 下次換他點😆"
+   ]
+  },
+  {
+   "date_taipei": "2026-12-18",
+   "time_taipei": "08:00",
+   "id": "fare-lny-o14",
+   "topic": "便宜機票",
+   "text": "帶小孩過年出國 我勸你別選除夕出發😱\n\n同樣東京玩6天 大人每人來回：\n2/5 除夕出發 20,140（4個人約8萬）\n1/30 寒假出發 13,663（4個人約5.5萬）\n\n一家差了2.6萬💸 日期能挪的 先問 AI助理 okie：\n「寒假想帶2個小孩去東京 全家玩6天 1/21到2/5出發 哪天最便宜？」\n（12/3–12/8 查的大人票價，4個人是×4估的，小孩票價依航空公司會不同）",
+   "images": [
+    {
+     "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/okie_chat/fare-lny-o14/01_days.jpg",
+     "alt": "LINE 對話示意（12/8）：我先說「過年想帶小孩去日本」，再問「寒假想帶2個小孩去東京 全家玩6天 1/21到2/5出發 哪天最便宜？」，okie 回便宜的日子卡（台北→東京，1/21–2/5 出發玩 6 天，大人每人來回，12/3–12/8 查的）：1/30（六）–2/4（四）NT$13,663、2/4（四）–2/9（二）NT$18,448、2/5（五）–2/10（三）NT$20,140，底下寫價格隨時會變"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/okie_chat/fare-lny-o14/02_eve.jpg",
+     "alt": "同一個對話往下滑示意（上面只剩卡片底部）：我問「除夕出發的話 4個人要多少」，okie 回 2/5（五）除夕出發玩 6 天現在大人每人 NT$20,140、4 個人大約 NT$80,560；1/30（六）出發大人每人 NT$13,663、4 個人大約 NT$54,652，差了 NT$25,908，4 個人用大人票價估、小孩票價依航空公司不同；我回「那就1/30走」"
+    }
+   ],
+   "replies": [
+    "LINE加好友 直接問它就好👇\nhttps://okie.chat/line?utm_source=threads_okie\n\n快傳給正在排寒假行程的爸媽"
+   ]
+  },
+  {
+   "date_taipei": "2026-12-18",
+   "time_taipei": "12:00",
+   "id": "search-history-o22",
+   "topic": "旅遊",
+   "text": "燒肉訂好了 但全團沒人記得是哪間😂\n\n不用再往上滑到手痠了\n直接問 AI助理 okie（LINE上面就能用）\n「上次說好第二天晚餐吃哪間？」\n它會講是誰、哪天說的 還把那則訊息直接翻出來",
+   "images": [
+    {
+     "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/okie_chat/search-history-o22/01_search.jpg",
+     "alt": "LINE 群組截圖（示意）：高山問第二天晚上是吃哪間燒肉，鉛筆說星球訂的吧 往上滑到手痠還是找不到；我問「@okie 上次說好第二天晚餐吃哪間？」；okie 回「11/20 星球說訂好了：31 號晚上 7 點、4 位，鶴橋站走路 5 分鐘那間燒肉」，再引用星球那則訊息「燒肉訂好了！31號晚上7點 4位 鶴橋站走路5分鐘那間」，寫「星球說的在這 👆」；星球說對就這間 我自己都忘了"
+    }
+   ],
+   "replies": [
+    "LINE加好友 拉進群組就能問👇\nhttps://okie.chat/line?utm_source=threads_okie\n\n群組裡最常問「欸那個是說哪天？」的朋友 傳給他😂"
+   ]
+  },
+  {
+   "date_taipei": "2026-12-19",
+   "time_taipei": "09:00",
+   "id": "fare-feel-o15",
+   "topic": "便宜機票",
+   "text": "16天沒看機票 一打開價格直接掉了😳\n\n我只丟一句給 okie AI助理 就去忙了：\n「2/18去2/22回 台北飛濟州 降價跟我說」\n16天後它自己跳通知\n每人 13,908 → 9,978\n\n中間我完全沒在管 真的很爽😌",
+   "images": [
+    {
+     "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/okie_chat/fare-feel-o15/01_set.jpg",
+     "alt": "LINE 對話示意：11/11（三）中午 12:50 我傳「2/18去2/22回 台北飛濟州 降價跟我說」，okie 回幫你盯台北⇄濟州 2/18（四）去、2/22（一）回，現在每人約 NT$13,908，價格明顯降下來就通知你，附機票價格追蹤卡（每天回報價格按鈕）；我回「好 那我不管了」"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/okie_chat/fare-feel-o15/02_alert.jpg",
+     "alt": "LINE 對話示意：11/27（五）上午 9:57 okie 通知台北⇄濟州 2/18-2/22 的機票降價了，最便宜的現在每人 NT$9,978（上次 NT$13,908，便宜 28%），附價格卡（現在每人 NT$9,978、目標價 NT$13,213）；我回「16天沒看 一打開少了 3,930？！」"
+    }
+   ],
+   "replies": [
+    "LINE加好友就能用👇\nhttps://okie.chat/line?utm_source=threads_okie\n\n推給每天睡前都在刷機票的朋友"
+   ]
+  },
+  {
+   "date_taipei": "2026-12-19",
+   "time_taipei": "12:00",
+   "id": "menu-korea-o18",
+   "topic": "韓國旅遊",
+   "text": "去韓國怕辣的 這幾道千萬別點🌶️\n\n整面紅底韓文 根本看不出哪道會辣🥲\n直接拍下來問 okie AI助理「這面在寫什麼 哪些會辣？」\n它一道一道翻好 分成會辣、不辣、看店家\n第二張是不辣的 怕辣的照著點就對了",
+   "images": [
+    {
+     "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/okie_chat/menu-korea-o18/01_menu.jpg",
+     "alt": "LINE 群組截圖（示意）：高山說這間好多人但完全看不懂；我傳一張首爾食堂紅底菜單看板照片，問「@okie 這面在寫什麼 哪些會辣？」；okie 回會辣的：갈치찌개｜白帶魚燉鍋、조기매운탕｜黃魚辣湯、두루치기｜辣炒豬肉、김치찌개｜泡菜鍋、가오리찜｜燉魟魚、오징어무침｜涼拌魷魚、병어무침｜涼拌鯧魚、비빔당면｜拌冬粉"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/okie_chat/menu-korea-o18/02_menu.jpg",
+     "alt": "LINE 群組截圖（示意，接續）：okie 回不辣的：모듬생선구이｜綜合烤魚、고등어정식｜烤鯖魚定食、부추전｜韭菜煎餅、손칼국수｜手工刀切麵、잔치국수｜清湯細麵；看店家：대구탕｜鱈魚湯 辣不辣看店、된장찌개｜大醬湯 常放青陽辣椒、돼지껍데기｜豬皮 有的是辣醬炒的、비빔밥｜拌飯 辣醬可以少放；星球說烤魚＋韭菜煎餅我可以，高山說要挑戰辣炒豬肉"
+    }
+   ],
+   "replies": [
+    "拍菜單問它就好 LINE加好友👇\nhttps://okie.chat/line?utm_source=threads_okie\n\n要去韓國的 趕快傳給團裡最怕辣的那個朋友😂"
+   ]
+  },
+  {
+   "date_taipei": "2026-12-20",
+   "time_taipei": "09:00",
+   "id": "list-mustbuy-o20",
+   "topic": "日本旅遊",
+   "text": "回飯店拆完袋子 才發現漏買朋友託的😭\n\n出發前在群組 tag okie AI助理「開一張日本必買清單」\n大家要買的都丟進去 買到跟它說一聲就打勾\n逛到一半問一句「還剩什麼沒買？」 它只列還沒買的",
+   "images": [
+    {
+     "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/okie_chat/list-mustbuy-o20/01_list.jpg",
+     "alt": "LINE 群組截圖（示意）：鉛筆說要合利他命EX跟抹茶KitKat，星球說幫我帶Biore防曬；我說「@okie 開一張日本必買清單 休足時間 足貼 2盒、EVE 止痛藥 東京香蕉（公司伴手禮） 再加上面他們說的 開好貼上來」；okie 回「開好了，6 項都在上面」，接著傳清單：📝 日本必買清單 6 項・還剩 6 項，1 到 6 項都是 ☐"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/okie_chat/list-mustbuy-o20/02_left.jpg",
+     "alt": "LINE 群組截圖（示意）：11/28（週六）下午鉛筆說「@okie 休足時間跟 EVE 買到了」，okie 回「打勾了 ✓ 還剩 4 項」；我問「@okie 還剩什麼沒買？」，okie 回「還剩這 4 樣 👇」，接著傳：📝 日本必買清單 6 項・還剩 4 項，3. ☐ 東京香蕉（公司伴手禮）、4. ☐ 合利他命EX、5. ☐ 抹茶 KitKat、6. ☐ Biore 防曬；星球說防曬我在旁邊這間拿了"
+    }
+   ],
+   "replies": [
+    "LINE加好友 拉進旅遊群組就能開清單👇\nhttps://okie.chat/line?utm_source=threads_okie\n\n年底要去日本掃貨的 傳給一起去的朋友！"
+   ]
+  },
+  {
+   "date_taipei": "2026-12-20",
+   "time_taipei": "12:00",
+   "id": "split-couple-o21",
+   "topic": "情侶旅遊",
+   "text": "情侶出國分帳 我們現在只講兩句話💸\n\n開一個我們兩個＋okie AI助理的群組\n誰付錢就拍收據丟進去 tag 它說「幫忙記帳 平分」\n最後一晚 tag 它說「結算」 誰要轉誰多少直接算好\n回國再也不用坐下來對帳😌",
+   "images": [
+    {
+     "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/okie_chat/split-couple-o21/01_receipt.jpg",
+     "alt": "LINE 兩人群組截圖（示意）：我（鉛筆）傳一張香港太興的收據照片（2 份沙嗲牛肉湯通粉餐，總計 HK$60.00），說「@okie 幫忙記帳 平分」；okie 回「太興 HK$60 記好了」和已記帳卡片：太興 HK$60、付款 鉛筆、日期 10/1（四）、分攤 鉛筆 HK$30、高山 HK$30、看收據；男友高山說這樣回去就不用對帳了"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/okie_chat/split-couple-o21/02_settle.jpg",
+     "alt": "LINE 兩人群組截圖（示意）：10/3（六）晚上我說「@okie 結算」；okie 回「算好了，5 筆都在裡面」和結算單：所有還沒結清的帳 5 筆・HK$1,136；高山 應收 HK$412（付 HK$980・分 HK$568）、鉛筆 應付 HK$412（付 HK$156・分 HK$568）；轉帳（已簡化）鉛筆 → 高山 HK$412；看明細；我說好啦我轉你"
+    }
+   ],
+   "replies": [
+    "LINE加好友 拉進你們兩個的群組👇\nhttps://okie.chat/line?utm_source=threads_okie\n\n要跟另一半出國的 直接傳給他😆"
+   ]
+  },
+  {
+   "date_taipei": "2026-12-21",
+   "time_taipei": "08:00",
+   "id": "remind-airport-o19",
+   "topic": "旅遊",
+   "text": "出國前一晚 群組永遠有人在問幾點集合😂\n\n現在我直接 tag okie AI助理 打一句：\n「今晚11點提醒大家線上報到 明天4點半 tag 大家起床 5點半第一航廈集合 記得帶護照」\n時間到它就在群組 @All 大家\n終於不用再當全團的鬧鐘了😮‍💨",
+   "images": [
+    {
+     "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/okie_chat/remind-airport-o19/01_set.jpg",
+     "alt": "LINE 群組截圖（示意）：晚上 9 點星球問明天幾點集合、高山說忘了 5 點還 5 點半、鉛筆說上次有人睡過頭；我說「@okie 今晚11點 提醒大家線上報到 明天4點半 tag 大家起床 5點半第一航廈集合 記得帶護照」；okie 回「⏰ 好！今晚 11 點、明天 04:30 都會 tag 所有人」；高山說終於不用再問第三次了"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/okie_chat/remind-airport-o19/02_fire.jpg",
+     "alt": "LINE 群組截圖（示意）：晚上 11:00 okie「@All 11 點囉，記得先上網辦好線上報到」，星球說報到好了；隔天上午 4:30 okie「@All 早安，4 點半了該起床囉 5 點半第一航廈集合 護照記得帶」；高山說起來了，鉛筆說護照在包包裡 出門"
+    }
+   ],
+   "replies": [
+    "LINE加好友 拉進這次的旅遊群組就能用👇\nhttps://okie.chat/line?utm_source=threads_okie\n\n團裡總有一個會睡過頭的 傳給他😆"
+   ]
+  },
+  {
+   "date_taipei": "2026-12-21",
+   "time_taipei": "12:00",
+   "id": "photo-kids-o17",
+   "topic": "親子旅遊",
+   "text": "帶小孩去日本 菜單上的「そば」要看清楚\n\n焼そば其實是炒麵 ざるそば才是蕎麥麵\n沒吃過蕎麥的小孩 點錯就麻煩了\n看不懂就拍菜單問 okie AI助理\n「小孩4歲 不吃辣 哪些適合她？」\n它會挑不辣、好入口的 連跟店員要小盤子的日文都教你",
+   "images": [
+    {
+     "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/okie_chat/photo-kids-o17/01_menu.jpg",
+     "alt": "LINE 群組截圖（示意）：我傳一張日本「東照宮売店」菜單看板照片，問「@okie 小孩4歲 不吃辣 哪些適合她？」；okie 回：適合小孩的：肉うどん｜肉片烏龍麵 不辣、玉子丼｜雞蛋蓋飯 軟軟的好入口、焼そば｜日式炒麵 不是蕎麥麵 小麥做的 不辣；要注意：ざるそば｜這個才是蕎麥麵 沒吃過蕎麥的小孩 怕會過敏 うどん常跟そば同一鍋煮 會過敏要先問、カレーライス｜日式咖哩 辣度看店家；要分給小孩吃 跟店員說「取り皿をください」（給我小盤子）；鉛筆說原來焼そば不是蕎麥麵"
+    }
+   ],
+   "replies": [
+    "想直接拍菜單問的 LINE加好友👇\nhttps://okie.chat/line?utm_source=threads_okie\n\n帶小孩出國的爸媽 趕快傳給另一半！"
+   ]
   }
  ]
 }

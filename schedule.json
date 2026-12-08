@@ -2782,7 +2782,8 @@
           "images": []
         }
       ],
-      "threads_topic": "日本旅遊"
+      "threads_topic": "日本旅遊",
+      "buffer_post_id": "6b17bd742e4578a54039a06f"
     },
     {
       "date_taipei": "2026-12-25",
@@ -2804,7 +2805,8 @@
           "images": []
         }
       ],
-      "threads_topic": "韓國旅遊"
+      "threads_topic": "韓國旅遊",
+      "buffer_post_id": "6b17bd752e4578a54039a0ea"
     },
     {
       "date_taipei": "2026-12-26",
@@ -2826,7 +2828,8 @@
           "images": []
         }
       ],
-      "threads_topic": "泰國旅遊"
+      "threads_topic": "泰國旅遊",
+      "buffer_post_id": "6b17bd765ad44baf0b32af2d"
     },
     {
       "date_taipei": "2026-12-28",
@@ -2848,7 +2851,8 @@
           "images": []
         }
       ],
-      "threads_topic": "澳門旅遊"
+      "threads_topic": "澳門旅遊",
+      "buffer_post_id": "6b17bd772e4578a54039a197"
     }
   ]
 }

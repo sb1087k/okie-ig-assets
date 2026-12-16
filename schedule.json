@@ -2981,6 +2981,28 @@
       ],
       "threads_topic": "便宜機票",
       "buffer_post_id": "6b224d8892b16d1c0eecf56c"
+    },
+    {
+      "date_taipei": "2026-12-24",
+      "time_taipei": "20:00",
+      "id": "pocket-threads-chuu",
+      "topic": "口袋名單（影片版）：把脆上的福岡美食串連結丟進LINE叫AI小幫手存，它存了 4 間、15 間名稱對不上先問我，存好的變地點卡片附地圖",
+      "thread": [
+        {
+          "text": "年底要跟男友去福岡\n所以在脆上看到任何福岡推薦 我都直接無腦丟進我們的LINE群組\n本來覺得男友如果有點開我就謝天謝地了\n結果他居然找到一個AI可以把地點存起來\n到福岡直接問它我們存了哪些吃的就好\n超方便⋯⋯這個男友可以續約了 💗",
+          "images": [
+            {
+              "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/chuu_travel/pocket-threads-chuu/pocket_threads.mp4",
+              "alt": "男友傳來的螢幕錄影：先是一篇 Threads 福岡美食串，列了一長串店名；接著在 LINE 貼上這篇的分享連結並打「okie 幫我存這些」；okie 回「好，我來把這串裡的景點挖出來存起來 📌」「這串共存到 4 間；另外 15 間因為地圖名稱和原文略有不同，怕存錯我先沒硬塞進去 😅」「要我照 Threads 原本列的名稱，把其餘也一併存嗎？」，下面是可以往右滑的地點卡片（治一郎、日本茶5toku、手工花鹽布丁 またいちの塩、天山太宰府ぷりん店），每張有評分、地址和「在地圖上看」"
+            }
+          ]
+        },
+        {
+          "text": "連結或截圖丟進LINE 跟它說「okie 幫我存這些」就好👇\nokie.chat/line?utm_source=threads.chu",
+          "images": []
+        }
+      ],
+      "threads_topic": "福岡"
     }
   ]
 }

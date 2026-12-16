@@ -2490,7 +2490,7 @@
       "buffer_post_id": "6b0fd4eff9cba2d54a8b4e18"
     },
     {
-      "date_taipei": "2026-12-18",
+      "date_taipei": "2026-12-24",
       "time_taipei": "17:00",
       "id": "fare-228-cju",
       "topic": "盯價真實案例：228 連假最後一天出發 台北直飛濟州 7,859→4,508，隔天訂",
@@ -2853,6 +2853,130 @@
       ],
       "threads_topic": "澳門旅遊",
       "buffer_post_id": "6b17bd772e4578a54039a197"
+    },
+    {
+      "date_taipei": "2026-12-17",
+      "time_taipei": "20:00",
+      "id": "short-jan-oka",
+      "topic": "便宜機票",
+      "thread": [
+        {
+          "text": "一月帶小孩去沖繩 一人來回 5 千多🥹\n最近找機票都直接在 LINE 問 AI助理 okie 超好用！",
+          "images": [
+            {
+              "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/refs/heads/claude/dazzling-dirac-fhjccl/chuu_travel/short-jan-oka/01_flight.jpg",
+              "alt": "Google Flights 截圖（12/16）：航線和日期，框起來的是最便宜那班的來回票價"
+            }
+          ]
+        },
+        {
+          "text": "https://www.google.com/travel/flights?q=Flights%20from%20TPE%20to%20OKA%20on%202027-01-08%20through%202027-01-11&curr=TWD&hl=zh-TW&gl=TW\n1/8（五）去 1/11（一）回 經濟艙一人來回最低 NT$5,590\n\n※ 12/16 查的價格，點進去可能已經變了，以訂票頁為準",
+          "images": [
+            {
+              "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/refs/heads/claude/dazzling-dirac-fhjccl/chuu_travel/short-jan-oka/02_chat.jpg",
+              "alt": "LINE 群組對話截圖：朋友問「台北飛沖繩 1/8 去 1/11 回 一人大概多少」，AI助理回「✈️ 台北⇄沖繩 1/8（五）–1/11（一） 現在最便宜每人 NT$5,590（來回） 要我幫你們盯著嗎？降價我會在群組說 👀」，大家請它幫忙盯降價"
+            }
+          ]
+        },
+        {
+          "text": "AI助理連結：https://okie.chat/line?utm_source=threads.chu",
+          "images": []
+        }
+      ],
+      "threads_topic": "便宜機票"
+    },
+    {
+      "date_taipei": "2026-12-18",
+      "time_taipei": "17:00",
+      "id": "short-228-sel",
+      "topic": "便宜機票",
+      "thread": [
+        {
+          "text": "228 飛首爾 來回 8 千出頭 這是認真的嗎😳\n這價是在 LINE 問 AI助理 okie 翻出來的 真的有夠會找",
+          "images": [
+            {
+              "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/refs/heads/claude/dazzling-dirac-fhjccl/chuu_travel/short-228-sel/01_flight.jpg",
+              "alt": "Google Flights 截圖（12/16）：航線和日期，框起來的是最便宜那班的來回票價"
+            }
+          ]
+        },
+        {
+          "text": "https://www.google.com/travel/flights?q=Flights%20from%20TPE%20to%20SEL%20on%202027-02-27%20through%202027-03-02&curr=TWD&hl=zh-TW&gl=TW\n2/27（六）去 3/2（二）回 經濟艙一人來回最低 NT$8,005\n3/2 回要多請一天假\n\n※ 12/16 查的價格，點進去可能已經變了，以訂票頁為準",
+          "images": [
+            {
+              "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/refs/heads/claude/dazzling-dirac-fhjccl/chuu_travel/short-228-sel/02_chat.jpg",
+              "alt": "LINE 群組對話截圖：朋友問「台北飛首爾 2/27 去 3/2 回 一人大概多少」，AI助理回「✈️ 台北⇄首爾 2/27（六）–3/2（二） 現在最便宜每人 NT$8,005（來回） 要我幫你們盯著嗎？降價我會在群組說 👀」，大家請它幫忙盯降價"
+            }
+          ]
+        },
+        {
+          "text": "AI助理連結：https://okie.chat/line?utm_source=threads.chu",
+          "images": []
+        }
+      ],
+      "threads_topic": "便宜機票"
+    },
+    {
+      "date_taipei": "2026-12-19",
+      "time_taipei": "20:00",
+      "id": "short-cny-oka",
+      "topic": "便宜機票",
+      "thread": [
+        {
+          "text": "過年去沖繩 早兩天出發 一人省 4 千多🧧\n過年全家的機票 我們都交給 LINE 上的 AI助理 okie 盯票價",
+          "images": [
+            {
+              "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/refs/heads/claude/dazzling-dirac-fhjccl/chuu_travel/short-cny-oka/01_flight.jpg",
+              "alt": "Google Flights 截圖（12/16）：航線和日期，框起來的是最便宜那班的來回票價；上下兩個日期對照"
+            }
+          ]
+        },
+        {
+          "text": "https://www.google.com/travel/flights?q=Flights%20from%20TPE%20to%20OKA%20on%202027-02-04%20through%202027-02-08&curr=TWD&hl=zh-TW&gl=TW\n2/4（四）去 2/8（一）回 經濟艙一人來回最低 NT$13,930\n如果 2/6（六）去 2/10（三）回 要 NT$18,337\n早兩天出發 每人少 NT$4,407\n\n※ 12/16 查的價格，點進去可能已經變了，以訂票頁為準",
+          "images": [
+            {
+              "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/refs/heads/claude/dazzling-dirac-fhjccl/chuu_travel/short-cny-oka/02_chat.jpg",
+              "alt": "LINE 群組對話截圖：朋友問「過年 台北飛沖繩 早點出發會比較便宜嗎」，AI助理回「✈️ 台北⇄沖繩 2/6（六）出發：每人 NT$18,337 2/4（四）出發：每人 NT$13,930 早一點出發，每人少 NT$4,407 💡 要我幫你們盯著嗎？」，大家請它幫忙盯降價"
+            }
+          ]
+        },
+        {
+          "text": "AI助理連結：https://okie.chat/line?utm_source=threads.chu",
+          "images": []
+        }
+      ],
+      "threads_topic": "便宜機票"
+    },
+    {
+      "date_taipei": "2026-12-20",
+      "time_taipei": "20:00",
+      "id": "short-qm-tyo",
+      "topic": "便宜機票",
+      "thread": [
+        {
+          "text": "清明去東京 早一天走 同一班直飛省 1 千✈️\nLINE 上的 AI助理 okie 找便宜機票真的超強",
+          "images": [
+            {
+              "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/refs/heads/claude/dazzling-dirac-fhjccl/chuu_travel/short-qm-tyo/01_flight.jpg",
+              "alt": "Google Flights 截圖（12/16）：航線和日期，框起來的是兩個日期同一班直飛的來回票價；上下對照"
+            }
+          ]
+        },
+        {
+          "text": "https://www.google.com/travel/flights?q=Flights%20from%20TPE%20to%20TYO%20on%202027-04-01%20through%202027-04-05&curr=TWD&hl=zh-TW&gl=TW\n4/1（四）去 4/5（一）回 經濟艙一人來回直飛最低 NT$15,613\n4/2（五）去 4/5（一）回 同一班要 NT$16,613\n早一天走 每人少 NT$1,000\n4/1 在香港轉機的話 NT$14,782 更便宜 但路上多花 8 小時左右\n\n※ 12/16 查的價格，點進去可能已經變了，以訂票頁為準",
+          "images": [
+            {
+              "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/refs/heads/claude/dazzling-dirac-fhjccl/chuu_travel/short-qm-tyo/02_chat.jpg",
+              "alt": "LINE 群組對話截圖：朋友問「清明連假 台北飛東京 早點出發會比較便宜嗎」，AI助理回「✈️ 台北⇄東京 直飛 4/2（五）出發：每人 NT$16,613 4/1（四）出發：每人 NT$15,613 同一班早一天走，每人少 NT$1,000 💡 要我幫你們盯著嗎？」，大家請它幫忙盯降價"
+            }
+          ]
+        },
+        {
+          "text": "AI助理連結：https://okie.chat/line?utm_source=threads.chu",
+          "images": []
+        }
+      ],
+      "threads_topic": "便宜機票"
     }
   ]
 }

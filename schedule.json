@@ -2416,31 +2416,36 @@
       "buffer_post_id": "6afc2c81b587675a0d11975a"
     },
     {
-      "date_taipei": "2026-12-21",
+      "date_taipei": "2026-12-16",
       "time_taipei": "20:00",
-      "id": "fare-lny-osa",
-      "topic": "盯價真實案例：過年（初一出發）台北飛大阪 23,746→20,237，通知後 42 分鐘就訂",
+      "id": "short-jan-oka",
+      "topic": "便宜機票",
       "thread": [
         {
-          "text": "過年機票不是只會漲嗎？我們大阪一人少了 3,509\n\n過年想跟朋友去大阪 初一出發一查 每人 23,746\n大家都說過年本來就這個價 早買早安心\n結果朋友發現 AI助理 @okie.chat（LINE上面就能用）竟然可以幫忙盯機票\n就拉進群組 先叫它盯一下再說\n\n不到一週 某天早上就跳通知 降到 20,237\n我們不到 45 分鐘 3 張都訂好了🧧\n\n原來過年機票也有機會降\n早知道去年也這樣盯🤣",
+          "text": "一月帶小孩去沖繩 一人來回 5 千多🥹\n最近找機票都直接在 LINE 問 AI助理 okie 超好用！",
           "images": [
             {
-              "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/chuu_travel/fare-lny-osa/01_alert.jpg",
-              "alt": "LINE 群組對話示意：11/12 上午 9:19 AI助理通知台北⇄大阪 2/6–2/9（3 人）降到每人 NT$20,237，比設的時候少了 NT$3,509；朋友回「過年機票也會降喔？？」「快買 等等又漲回去」，上午 10:01 我說 3 張都訂好了"
-            },
-            {
-              "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/chuu_travel/fare-lny-osa/02_setup.jpg",
-              "alt": "LINE 群組對話示意：11/6 晚上朋友說過年飛大阪一個人兩萬三、過年本來就貴吧，我請AI助理盯台北飛大阪 2/6 去 2/9 回 3 個人，它回現在每人約 NT$23,746、價格明顯降下來就在群組通知"
+              "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/refs/heads/main/chuu_travel/short-jan-oka/01_flight.jpg",
+              "alt": "Google Flights 截圖（12/16）：航線和日期，框起來的是最便宜那班的來回票價"
             }
           ]
         },
         {
-          "text": "想一起盯過年機票的 LINE 加好友拉進群組就能用👇\nhttps://okie.chat/line?utm_source=threads.chu",
+          "text": "https://www.google.com/travel/flights?q=Flights%20from%20TPE%20to%20OKA%20on%202027-01-08%20through%202027-01-11&curr=TWD&hl=zh-TW&gl=TW\n1/8（五）去 1/11（一）回 經濟艙一人來回最低 NT$5,590\n\n※ 12/16 查的價格，點進去可能已經變了，以訂票頁為準",
+          "images": [
+            {
+              "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/refs/heads/main/chuu_travel/short-jan-oka/02_chat.jpg",
+              "alt": "LINE 群組對話截圖：朋友問「台北飛沖繩 1/8 去 1/11 回 一人大概多少」，AI助理回「✈️ 台北⇄沖繩 1/8（五）–1/11（一） 現在最便宜每人 NT$5,590（來回） 要我幫你們盯著嗎？降價我會在群組說 👀」，大家請它幫忙盯降價"
+            }
+          ]
+        },
+        {
+          "text": "AI助理連結：https://okie.chat/line?utm_source=threads.chu",
           "images": []
         }
       ],
       "threads_topic": "便宜機票",
-      "buffer_post_id": "6b16438366486dea50a1f45f"
+      "buffer_post_id": "6b224d861af6095928c377d5"
     },
     {
       "date_taipei": "2026-12-17",
@@ -2490,27 +2495,36 @@
       "buffer_post_id": "6b0fd4eff9cba2d54a8b4e18"
     },
     {
-      "date_taipei": "2026-12-24",
+      "date_taipei": "2026-12-18",
       "time_taipei": "17:00",
-      "id": "fare-228-cju",
-      "topic": "盯價真實案例：228 連假最後一天出發 台北直飛濟州 7,859→4,508，隔天訂",
+      "id": "short-228-sel",
+      "topic": "便宜機票",
       "thread": [
         {
-          "text": "朋友：228 要不要去濟州\n我：連假機票一定很貴吧…\n（五天後）\n我：欸好啊！來回不到五千🍊\n\n我們挑連假最後一天 3/1 出發 再請 4 天假\n一查 台北直飛濟州每人還要 7,859\n後來發現LINE竟然有個AI助理 @okie.chat 可以幫忙盯機票\n就丟進群組叫它盯著\n\n第五天早上直接跳通知 降到 4,508\n我馬上在群組回「好啦 走」\n\n原來避開連假第一天 也撿得到便宜票\n現在要出去玩都先叫它盯",
+          "text": "228 飛首爾 來回 8 千出頭 這是認真的嗎😳\n這價是在 LINE 問 AI助理 okie 翻出來的 真的有夠會找",
           "images": [
             {
-              "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/chuu_travel/fare-228-cju/01_chat.jpg",
-              "alt": "LINE 兩人群組對話示意：11/20 上午我請AI助理盯 3/1 去 3/6 回台北飛濟州、只要直飛、2 個人，它回現在每人約 NT$7,859、降了就在群組通知；11/25 上午 10:45 AI助理通知降到每人 NT$4,508、比設的時候少了 NT$3,351，我回「好啦 走🍊」"
+              "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/refs/heads/main/chuu_travel/short-228-sel/01_flight.jpg",
+              "alt": "Google Flights 截圖（12/16）：航線和日期，框起來的是最便宜那班的來回票價"
             }
           ]
         },
         {
-          "text": "我們用的就是這個 LINE 加好友拉進群組就能用👇\nhttps://okie.chat/line?utm_source=threads.chu",
+          "text": "https://www.google.com/travel/flights?q=Flights%20from%20TPE%20to%20SEL%20on%202027-02-27%20through%202027-03-02&curr=TWD&hl=zh-TW&gl=TW\n2/27（六）去 3/2（二）回 經濟艙一人來回最低 NT$8,005\n3/2 回要多請一天假\n\n※ 12/16 查的價格，點進去可能已經變了，以訂票頁為準",
+          "images": [
+            {
+              "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/refs/heads/main/chuu_travel/short-228-sel/02_chat.jpg",
+              "alt": "LINE 群組對話截圖：朋友問「台北飛首爾 2/27 去 3/2 回 一人大概多少」，AI助理回「✈️ 台北⇄首爾 2/27（六）–3/2（二） 現在最便宜每人 NT$8,005（來回） 要我幫你們盯著嗎？降價我會在群組說 👀」，大家請它幫忙盯降價"
+            }
+          ]
+        },
+        {
+          "text": "AI助理連結：https://okie.chat/line?utm_source=threads.chu",
           "images": []
         }
       ],
       "threads_topic": "便宜機票",
-      "buffer_post_id": "6b164383d51de05ba654d085"
+      "buffer_post_id": "6b224d8692b16d1c0eecf51d"
     },
     {
       "date_taipei": "2026-12-18",
@@ -2586,6 +2600,38 @@
       "buffer_post_id": "6b16fe5426c4a332f5314e90"
     },
     {
+      "date_taipei": "2026-12-19",
+      "time_taipei": "20:00",
+      "id": "short-cny-oka",
+      "topic": "便宜機票",
+      "thread": [
+        {
+          "text": "過年去沖繩 早兩天出發 一人省 4 千多🧧\n過年全家的機票 我們都交給 LINE 上的 AI助理 okie 盯票價",
+          "images": [
+            {
+              "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/refs/heads/main/chuu_travel/short-cny-oka/01_flight.jpg",
+              "alt": "Google Flights 截圖（12/16）：航線和日期，框起來的是最便宜那班的來回票價；上下兩個日期對照"
+            }
+          ]
+        },
+        {
+          "text": "https://www.google.com/travel/flights?q=Flights%20from%20TPE%20to%20OKA%20on%202027-02-04%20through%202027-02-08&curr=TWD&hl=zh-TW&gl=TW\n2/4（四）去 2/8（一）回 經濟艙一人來回最低 NT$13,930\n如果 2/6（六）去 2/10（三）回 要 NT$18,337\n早兩天出發 每人少 NT$4,407\n\n※ 12/16 查的價格，點進去可能已經變了，以訂票頁為準",
+          "images": [
+            {
+              "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/refs/heads/main/chuu_travel/short-cny-oka/02_chat.jpg",
+              "alt": "LINE 群組對話截圖：朋友問「過年 台北飛沖繩 早點出發會比較便宜嗎」，AI助理回「✈️ 台北⇄沖繩 2/6（六）出發：每人 NT$18,337 2/4（四）出發：每人 NT$13,930 早一點出發，每人少 NT$4,407 💡 要我幫你們盯著嗎？」，大家請它幫忙盯降價"
+            }
+          ]
+        },
+        {
+          "text": "AI助理連結：https://okie.chat/line?utm_source=threads.chu",
+          "images": []
+        }
+      ],
+      "threads_topic": "便宜機票",
+      "buffer_post_id": "6b224d87dce9e2108cf37b59"
+    },
+    {
       "date_taipei": "2026-12-20",
       "time_taipei": "10:00",
       "id": "hotel-naha-c3",
@@ -2634,6 +2680,38 @@
       ],
       "threads_topic": "P人旅遊",
       "buffer_post_id": "6b16fe56f3b7fae7f4625175"
+    },
+    {
+      "date_taipei": "2026-12-20",
+      "time_taipei": "20:00",
+      "id": "short-qm-tyo",
+      "topic": "便宜機票",
+      "thread": [
+        {
+          "text": "清明去東京 早一天走 同一班直飛省 1 千✈️\nLINE 上的 AI助理 okie 找便宜機票真的超強",
+          "images": [
+            {
+              "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/refs/heads/main/chuu_travel/short-qm-tyo/01_flight.jpg",
+              "alt": "Google Flights 截圖（12/16）：航線和日期，框起來的是兩個日期同一班直飛的來回票價；上下對照"
+            }
+          ]
+        },
+        {
+          "text": "https://www.google.com/travel/flights?q=Flights%20from%20TPE%20to%20TYO%20on%202027-04-01%20through%202027-04-05&curr=TWD&hl=zh-TW&gl=TW\n4/1（四）去 4/5（一）回 經濟艙一人來回直飛最低 NT$15,613\n4/2（五）去 4/5（一）回 同一班要 NT$16,613\n早一天走 每人少 NT$1,000\n4/1 在香港轉機的話 NT$14,782 更便宜 但路上多花 8 小時左右\n\n※ 12/16 查的價格，點進去可能已經變了，以訂票頁為準",
+          "images": [
+            {
+              "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/refs/heads/main/chuu_travel/short-qm-tyo/02_chat.jpg",
+              "alt": "LINE 群組對話截圖：朋友問「清明連假 台北飛東京 早點出發會比較便宜嗎」，AI助理回「✈️ 台北⇄東京 直飛 4/2（五）出發：每人 NT$16,613 4/1（四）出發：每人 NT$15,613 同一班早一天走，每人少 NT$1,000 💡 要我幫你們盯著嗎？」，大家請它幫忙盯降價"
+            }
+          ]
+        },
+        {
+          "text": "AI助理連結：https://okie.chat/line?utm_source=threads.chu",
+          "images": []
+        }
+      ],
+      "threads_topic": "便宜機票",
+      "buffer_post_id": "6b224d8892b16d1c0eecf56c"
     },
     {
       "date_taipei": "2026-12-21",
@@ -2688,6 +2766,33 @@
       ],
       "threads_topic": "P人旅遊",
       "buffer_post_id": "6b1711a39b6489a2147ce418"
+    },
+    {
+      "date_taipei": "2026-12-21",
+      "time_taipei": "20:00",
+      "id": "fare-lny-osa",
+      "topic": "盯價真實案例：過年（初一出發）台北飛大阪 23,746→20,237，通知後 42 分鐘就訂",
+      "thread": [
+        {
+          "text": "過年機票不是只會漲嗎？我們大阪一人少了 3,509\n\n過年想跟朋友去大阪 初一出發一查 每人 23,746\n大家都說過年本來就這個價 早買早安心\n結果朋友發現 AI助理 @okie.chat（LINE上面就能用）竟然可以幫忙盯機票\n就拉進群組 先叫它盯一下再說\n\n不到一週 某天早上就跳通知 降到 20,237\n我們不到 45 分鐘 3 張都訂好了🧧\n\n原來過年機票也有機會降\n早知道去年也這樣盯🤣",
+          "images": [
+            {
+              "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/chuu_travel/fare-lny-osa/01_alert.jpg",
+              "alt": "LINE 群組對話示意：11/12 上午 9:19 AI助理通知台北⇄大阪 2/6–2/9（3 人）降到每人 NT$20,237，比設的時候少了 NT$3,509；朋友回「過年機票也會降喔？？」「快買 等等又漲回去」，上午 10:01 我說 3 張都訂好了"
+            },
+            {
+              "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/chuu_travel/fare-lny-osa/02_setup.jpg",
+              "alt": "LINE 群組對話示意：11/6 晚上朋友說過年飛大阪一個人兩萬三、過年本來就貴吧，我請AI助理盯台北飛大阪 2/6 去 2/9 回 3 個人，它回現在每人約 NT$23,746、價格明顯降下來就在群組通知"
+            }
+          ]
+        },
+        {
+          "text": "想一起盯過年機票的 LINE 加好友拉進群組就能用👇\nhttps://okie.chat/line?utm_source=threads.chu",
+          "images": []
+        }
+      ],
+      "threads_topic": "便宜機票",
+      "buffer_post_id": "6b16438366486dea50a1f45f"
     },
     {
       "date_taipei": "2026-12-22",
@@ -2786,6 +2891,52 @@
       "buffer_post_id": "6b17bd742e4578a54039a06f"
     },
     {
+      "date_taipei": "2026-12-24",
+      "time_taipei": "17:00",
+      "id": "fare-228-cju",
+      "topic": "盯價真實案例：228 連假最後一天出發 台北直飛濟州 7,859→4,508，隔天訂",
+      "thread": [
+        {
+          "text": "朋友：228 要不要去濟州\n我：連假機票一定很貴吧…\n（五天後）\n我：欸好啊！來回不到五千🍊\n\n我們挑連假最後一天 3/1 出發 再請 4 天假\n一查 台北直飛濟州每人還要 7,859\n後來發現LINE竟然有個AI助理 @okie.chat 可以幫忙盯機票\n就丟進群組叫它盯著\n\n第五天早上直接跳通知 降到 4,508\n我馬上在群組回「好啦 走」\n\n原來避開連假第一天 也撿得到便宜票\n現在要出去玩都先叫它盯",
+          "images": [
+            {
+              "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/chuu_travel/fare-228-cju/01_chat.jpg",
+              "alt": "LINE 兩人群組對話示意：11/20 上午我請AI助理盯 3/1 去 3/6 回台北飛濟州、只要直飛、2 個人，它回現在每人約 NT$7,859、降了就在群組通知；11/25 上午 10:45 AI助理通知降到每人 NT$4,508、比設的時候少了 NT$3,351，我回「好啦 走🍊」"
+            }
+          ]
+        },
+        {
+          "text": "我們用的就是這個 LINE 加好友拉進群組就能用👇\nhttps://okie.chat/line?utm_source=threads.chu",
+          "images": []
+        }
+      ],
+      "threads_topic": "便宜機票",
+      "buffer_post_id": "6b164383d51de05ba654d085"
+    },
+    {
+      "date_taipei": "2026-12-24",
+      "time_taipei": "20:00",
+      "id": "pocket-threads-chuu",
+      "topic": "口袋名單（影片版）：把脆上的福岡美食串連結丟進LINE叫AI小幫手存，它存了 4 間、15 間名稱對不上先問我，存好的變地點卡片附地圖",
+      "thread": [
+        {
+          "text": "年底要跟男友去福岡\n所以在脆上看到任何福岡推薦 我都直接無腦丟進我們的LINE群組\n本來覺得男友如果有點開我就謝天謝地了\n結果他居然找到一個AI可以把地點存起來\n到福岡直接問它我們存了哪些吃的就好\n超方便⋯⋯這個男友可以續約了 💗",
+          "images": [
+            {
+              "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/chuu_travel/pocket-threads-chuu/pocket_threads.mp4",
+              "alt": "男友傳來的螢幕錄影：先是一篇 Threads 福岡美食串，列了一長串店名；接著在 LINE 貼上這篇的分享連結並打「okie 幫我存這些」；okie 回「好，我來把這串裡的景點挖出來存起來 📌」「這串共存到 4 間；另外 15 間因為地圖名稱和原文略有不同，怕存錯我先沒硬塞進去 😅」「要我照 Threads 原本列的名稱，把其餘也一併存嗎？」，下面是可以往右滑的地點卡片（治一郎、日本茶5toku、手工花鹽布丁 またいちの塩、天山太宰府ぷりん店），每張有評分、地址和「在地圖上看」"
+            }
+          ]
+        },
+        {
+          "text": "連結或截圖丟進LINE 跟它說「okie 幫我存這些」就好👇\nokie.chat/line?utm_source=threads.chu",
+          "images": []
+        }
+      ],
+      "threads_topic": "福岡",
+      "buffer_post_id": "6b2270a872fba15f742e4399"
+    },
+    {
       "date_taipei": "2026-12-25",
       "time_taipei": "17:00",
       "id": "seoul-itinerary-chuu",
@@ -2807,6 +2958,32 @@
       ],
       "threads_topic": "韓國旅遊",
       "buffer_post_id": "6b17bd752e4578a54039a0ea"
+    },
+    {
+      "date_taipei": "2026-12-26",
+      "time_taipei": "10:00",
+      "id": "muse-parents2-chuu",
+      "topic": "教爸媽用 AI（帶爸媽去京都前）：教 Muse 要遠端教下載、Meta 帳號登入（媽問 FB 密碼）、按授權；改把 LINE 裡的 AI助理 @okie.chat 拉進家庭群組，爸媽自己打 okie 開頭問穿搭、設出發前一晚 tag 大家帶護照的提醒",
+      "thread": [
+        {
+          "text": "我媽學Muse學到一半 問我FB密碼是什麼😂\n下個月帶爸媽去京都 想先教他們用AI 下載、登入、按授權 每一步都要我遠端教🥲\n後來不教了 直接把LINE裡的AI助理 @okie.chat 拉進家庭群組 他們本來就天天在LINE\n我媽打「okie 我們1/15去京都 要穿幾件？」 我爸叫它出發前一晚 tag 大家帶護照\n不用下載也不用密碼 我媽直接說「這個我會」🙌",
+          "images": [
+            {
+              "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/chuu_travel/muse-parents2-chuu/01_steps.jpg",
+              "alt": "奶油色卡片「教爸媽用 AI 我遠端教了幾步？」Muse（3 步，每步一通電話）：1 下載「Muse from Meta」App，爸「是哪一個？」；2 用 Meta 帳號登入，媽「FB 密碼是什麼？」；3 跳出授權：允許一次？一律允許？爸「要按哪個？」。okie（1 步，我做完就好）：1 我把 okie 拉進家庭 LINE 群組，媽「打 okie 開頭就好？那我會」。底下：不用下載、不用密碼，爸媽本來就天天在 LINE"
+            },
+            {
+              "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/chuu_travel/muse-parents2-chuu/02_chat.jpg",
+              "alt": "LINE 家庭群組對話示意：媽「okie 我們1/15去京都 要穿幾件？」；okie 回 1月中的京都白天大約9度，早晚1、2度，發熱衣＋毛衣＋厚外套，圍巾、手套也帶著；爸「okie 出發前一天晚上 提醒大家帶護照」；okie 回好，1/14（四）出發前一晚在群組 tag 大家提醒帶護照；我「所以FB密碼不用問了吧😂」；媽「不用了 這個我會👍」"
+            }
+          ]
+        },
+        {
+          "text": "我們家用的就是這個 LINE加好友就能用👇\nhttps://okie.chat/line?utm_source=threads.chu\n\n下次爸媽再問FB密碼 直接把這個丟進家庭群組😂",
+          "images": []
+        }
+      ],
+      "threads_topic": "帶爸媽出國"
     },
     {
       "date_taipei": "2026-12-26",
@@ -2853,157 +3030,6 @@
       ],
       "threads_topic": "澳門旅遊",
       "buffer_post_id": "6b17bd772e4578a54039a197"
-    },
-    {
-      "date_taipei": "2026-12-16",
-      "time_taipei": "20:00",
-      "id": "short-jan-oka",
-      "topic": "便宜機票",
-      "thread": [
-        {
-          "text": "一月帶小孩去沖繩 一人來回 5 千多🥹\n最近找機票都直接在 LINE 問 AI助理 okie 超好用！",
-          "images": [
-            {
-              "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/refs/heads/main/chuu_travel/short-jan-oka/01_flight.jpg",
-              "alt": "Google Flights 截圖（12/16）：航線和日期，框起來的是最便宜那班的來回票價"
-            }
-          ]
-        },
-        {
-          "text": "https://www.google.com/travel/flights?q=Flights%20from%20TPE%20to%20OKA%20on%202027-01-08%20through%202027-01-11&curr=TWD&hl=zh-TW&gl=TW\n1/8（五）去 1/11（一）回 經濟艙一人來回最低 NT$5,590\n\n※ 12/16 查的價格，點進去可能已經變了，以訂票頁為準",
-          "images": [
-            {
-              "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/refs/heads/main/chuu_travel/short-jan-oka/02_chat.jpg",
-              "alt": "LINE 群組對話截圖：朋友問「台北飛沖繩 1/8 去 1/11 回 一人大概多少」，AI助理回「✈️ 台北⇄沖繩 1/8（五）–1/11（一） 現在最便宜每人 NT$5,590（來回） 要我幫你們盯著嗎？降價我會在群組說 👀」，大家請它幫忙盯降價"
-            }
-          ]
-        },
-        {
-          "text": "AI助理連結：https://okie.chat/line?utm_source=threads.chu",
-          "images": []
-        }
-      ],
-      "threads_topic": "便宜機票",
-      "buffer_post_id": "6b224d861af6095928c377d5"
-    },
-    {
-      "date_taipei": "2026-12-18",
-      "time_taipei": "17:00",
-      "id": "short-228-sel",
-      "topic": "便宜機票",
-      "thread": [
-        {
-          "text": "228 飛首爾 來回 8 千出頭 這是認真的嗎😳\n這價是在 LINE 問 AI助理 okie 翻出來的 真的有夠會找",
-          "images": [
-            {
-              "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/refs/heads/main/chuu_travel/short-228-sel/01_flight.jpg",
-              "alt": "Google Flights 截圖（12/16）：航線和日期，框起來的是最便宜那班的來回票價"
-            }
-          ]
-        },
-        {
-          "text": "https://www.google.com/travel/flights?q=Flights%20from%20TPE%20to%20SEL%20on%202027-02-27%20through%202027-03-02&curr=TWD&hl=zh-TW&gl=TW\n2/27（六）去 3/2（二）回 經濟艙一人來回最低 NT$8,005\n3/2 回要多請一天假\n\n※ 12/16 查的價格，點進去可能已經變了，以訂票頁為準",
-          "images": [
-            {
-              "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/refs/heads/main/chuu_travel/short-228-sel/02_chat.jpg",
-              "alt": "LINE 群組對話截圖：朋友問「台北飛首爾 2/27 去 3/2 回 一人大概多少」，AI助理回「✈️ 台北⇄首爾 2/27（六）–3/2（二） 現在最便宜每人 NT$8,005（來回） 要我幫你們盯著嗎？降價我會在群組說 👀」，大家請它幫忙盯降價"
-            }
-          ]
-        },
-        {
-          "text": "AI助理連結：https://okie.chat/line?utm_source=threads.chu",
-          "images": []
-        }
-      ],
-      "threads_topic": "便宜機票",
-      "buffer_post_id": "6b224d8692b16d1c0eecf51d"
-    },
-    {
-      "date_taipei": "2026-12-19",
-      "time_taipei": "20:00",
-      "id": "short-cny-oka",
-      "topic": "便宜機票",
-      "thread": [
-        {
-          "text": "過年去沖繩 早兩天出發 一人省 4 千多🧧\n過年全家的機票 我們都交給 LINE 上的 AI助理 okie 盯票價",
-          "images": [
-            {
-              "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/refs/heads/main/chuu_travel/short-cny-oka/01_flight.jpg",
-              "alt": "Google Flights 截圖（12/16）：航線和日期，框起來的是最便宜那班的來回票價；上下兩個日期對照"
-            }
-          ]
-        },
-        {
-          "text": "https://www.google.com/travel/flights?q=Flights%20from%20TPE%20to%20OKA%20on%202027-02-04%20through%202027-02-08&curr=TWD&hl=zh-TW&gl=TW\n2/4（四）去 2/8（一）回 經濟艙一人來回最低 NT$13,930\n如果 2/6（六）去 2/10（三）回 要 NT$18,337\n早兩天出發 每人少 NT$4,407\n\n※ 12/16 查的價格，點進去可能已經變了，以訂票頁為準",
-          "images": [
-            {
-              "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/refs/heads/main/chuu_travel/short-cny-oka/02_chat.jpg",
-              "alt": "LINE 群組對話截圖：朋友問「過年 台北飛沖繩 早點出發會比較便宜嗎」，AI助理回「✈️ 台北⇄沖繩 2/6（六）出發：每人 NT$18,337 2/4（四）出發：每人 NT$13,930 早一點出發，每人少 NT$4,407 💡 要我幫你們盯著嗎？」，大家請它幫忙盯降價"
-            }
-          ]
-        },
-        {
-          "text": "AI助理連結：https://okie.chat/line?utm_source=threads.chu",
-          "images": []
-        }
-      ],
-      "threads_topic": "便宜機票",
-      "buffer_post_id": "6b224d87dce9e2108cf37b59"
-    },
-    {
-      "date_taipei": "2026-12-20",
-      "time_taipei": "20:00",
-      "id": "short-qm-tyo",
-      "topic": "便宜機票",
-      "thread": [
-        {
-          "text": "清明去東京 早一天走 同一班直飛省 1 千✈️\nLINE 上的 AI助理 okie 找便宜機票真的超強",
-          "images": [
-            {
-              "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/refs/heads/main/chuu_travel/short-qm-tyo/01_flight.jpg",
-              "alt": "Google Flights 截圖（12/16）：航線和日期，框起來的是兩個日期同一班直飛的來回票價；上下對照"
-            }
-          ]
-        },
-        {
-          "text": "https://www.google.com/travel/flights?q=Flights%20from%20TPE%20to%20TYO%20on%202027-04-01%20through%202027-04-05&curr=TWD&hl=zh-TW&gl=TW\n4/1（四）去 4/5（一）回 經濟艙一人來回直飛最低 NT$15,613\n4/2（五）去 4/5（一）回 同一班要 NT$16,613\n早一天走 每人少 NT$1,000\n4/1 在香港轉機的話 NT$14,782 更便宜 但路上多花 8 小時左右\n\n※ 12/16 查的價格，點進去可能已經變了，以訂票頁為準",
-          "images": [
-            {
-              "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/refs/heads/main/chuu_travel/short-qm-tyo/02_chat.jpg",
-              "alt": "LINE 群組對話截圖：朋友問「清明連假 台北飛東京 早點出發會比較便宜嗎」，AI助理回「✈️ 台北⇄東京 直飛 4/2（五）出發：每人 NT$16,613 4/1（四）出發：每人 NT$15,613 同一班早一天走，每人少 NT$1,000 💡 要我幫你們盯著嗎？」，大家請它幫忙盯降價"
-            }
-          ]
-        },
-        {
-          "text": "AI助理連結：https://okie.chat/line?utm_source=threads.chu",
-          "images": []
-        }
-      ],
-      "threads_topic": "便宜機票",
-      "buffer_post_id": "6b224d8892b16d1c0eecf56c"
-    },
-    {
-      "date_taipei": "2026-12-24",
-      "time_taipei": "20:00",
-      "id": "pocket-threads-chuu",
-      "topic": "口袋名單（影片版）：把脆上的福岡美食串連結丟進LINE叫AI小幫手存，它存了 4 間、15 間名稱對不上先問我，存好的變地點卡片附地圖",
-      "thread": [
-        {
-          "text": "年底要跟男友去福岡\n所以在脆上看到任何福岡推薦 我都直接無腦丟進我們的LINE群組\n本來覺得男友如果有點開我就謝天謝地了\n結果他居然找到一個AI可以把地點存起來\n到福岡直接問它我們存了哪些吃的就好\n超方便⋯⋯這個男友可以續約了 💗",
-          "images": [
-            {
-              "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/chuu_travel/pocket-threads-chuu/pocket_threads.mp4",
-              "alt": "男友傳來的螢幕錄影：先是一篇 Threads 福岡美食串，列了一長串店名；接著在 LINE 貼上這篇的分享連結並打「okie 幫我存這些」；okie 回「好，我來把這串裡的景點挖出來存起來 📌」「這串共存到 4 間；另外 15 間因為地圖名稱和原文略有不同，怕存錯我先沒硬塞進去 😅」「要我照 Threads 原本列的名稱，把其餘也一併存嗎？」，下面是可以往右滑的地點卡片（治一郎、日本茶5toku、手工花鹽布丁 またいちの塩、天山太宰府ぷりん店），每張有評分、地址和「在地圖上看」"
-            }
-          ]
-        },
-        {
-          "text": "連結或截圖丟進LINE 跟它說「okie 幫我存這些」就好👇\nokie.chat/line?utm_source=threads.chu",
-          "images": []
-        }
-      ],
-      "threads_topic": "福岡",
-      "buffer_post_id": "6b2270a872fba15f742e4399"
     }
   ]
 }

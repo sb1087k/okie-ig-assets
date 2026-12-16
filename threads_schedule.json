@@ -3128,6 +3128,30 @@
   },
   {
    "date_taipei": "2026-12-25",
+   "time_taipei": "08:00",
+   "id": "review-photo",
+   "topic": "日本旅遊",
+   "text": "去日本看不懂日文的人 一定要試試這個！\n這次出去玩真的被它救了好幾次🥲\n而且不用裝app LINE群組裡拍照問就好\n\n居酒屋菜單整張都是毛筆字\n拍給 okie AI助理 問哪些是生的 不敢吃生的朋友就點烤的\n早上想喝熱的 販賣機看不懂也是拍給它\n\n結果朋友半夜連飯店馬桶要按哪個沖水都在問它🤣",
+   "images": [
+    {
+     "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/okie_chat/review-photo/01_menu.jpg",
+     "alt": "LINE 群組畫面：拍居酒屋毛筆字菜單問哪些是生的，okie列出お刺身、生本マグロ、馬刺、とろたく。照片：Ilja isv / Wikimedia Commons, CC BY-SA 4.0"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/okie_chat/review-photo/02_vending.jpg",
+     "alt": "LINE 群組畫面：拍自動販賣機問哪個是熱的，okie說下排紅色「あったか〜い」是熱的。照片：S-yamada / Wikimedia Commons, CC BY-SA 3.0"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/okie_chat/review-photo/03_toilet.jpg",
+     "alt": "LINE 群組畫面：朋友拍飯店馬桶面板問哪個沖水，okie說上排「流す」大小。照片：Chris 73 / Wikimedia Commons, CC BY-SA 3.0"
+    }
+   ],
+   "replies": [
+    "LINE加好友 拉進旅遊群組就能用👇\nhttps://okie.chat/line?utm_source=threads_okie\n\n拍照之後直接問：\n「okie 這是什麼」\n「okie 哪些是生的」"
+   ]
+  },
+  {
+   "date_taipei": "2026-12-25",
    "time_taipei": "12:00",
    "id": "muse-faq-o32",
    "topic": "AI",
@@ -3166,6 +3190,30 @@
   },
   {
    "date_taipei": "2026-12-27",
+   "time_taipei": "09:00",
+   "id": "review-plan",
+   "topic": "京都",
+   "text": "每次出國都在當導遊的 這次我終於可以放空跟著走了🥹\n而且不用裝app LINE群組裡就能用\n\n行程先丟給 okie AI助理\n朋友問明天幾點出門就直接問它 不用再來敲我\n\n在京都突然下大雨 問它車站附近哪裡可以躲雨\n它說地下街跟車站連著 我們就直接躲進去吃東西\n\n連早上叫大家起床都交給它 7點真的準時在群組叫人\n但還是有人在賴床就是了🤣",
+   "images": [
+    {
+     "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/okie_chat/review-plan/01_plan.jpg",
+     "alt": "LINE 群組畫面示意：朋友問明天幾點出門，okie列出明天京都行程"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/okie_chat/review-plan/02_rain.jpg",
+     "alt": "LINE 群組畫面示意：問京都車站下大雨附近能去哪，okie推 Porta 地下街、JR 京都伊勢丹、京都塔"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/okie_chat/review-plan/03_wakeup.jpg",
+     "alt": "LINE 群組畫面示意：朋友叫okie隔天 7 點叫大家起床，隔天早上準時在群組說早安"
+    }
+   ],
+   "replies": [
+    "LINE加好友 拉進旅遊群組就能用👇\nhttps://okie.chat/line?utm_source=threads_okie\n\n直接在群組問：\n「okie 明天幾點要出門」\n「okie 明天早上7點叫大家起床」"
+   ]
+  },
+  {
+   "date_taipei": "2026-12-27",
    "time_taipei": "12:00",
    "id": "muse-quiz-o30",
    "topic": "AI",
@@ -3188,6 +3236,30 @@
     "LINE 加好友就能用，拉進旅遊群組一起投票、比價👇\nhttps://okie.chat/line?utm_source=threads_okie"
    ],
    "buffer_post_id": "6b227e133b90f207d6007770"
+  },
+  {
+   "date_taipei": "2026-12-29",
+   "time_taipei": "08:00",
+   "id": "review-split",
+   "topic": "日本旅遊",
+   "text": "出國回來還要對收據對到半夜的 舉手🙋\n這次我終於不用當會計了🥹\n而且不用裝app LINE群組裡就能用\n\n吃完飯把收據拍給 okie AI助理 跟它說幾個人分就好\n連手寫的收據它都看得懂😳\n朋友付計程車也是在群組講一聲就記了\n\n最後一晚打個「結算」 誰要轉多少給誰都算好了\n以前都是我回台灣還在對著收據按計算機🤣",
+   "images": [
+    {
+     "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/okie_chat/review-split/01_receipt.jpg",
+     "alt": "LINE 群組畫面：傳京都十二段家的手寫收據照片，okie記好 ¥26,600，四個人各 ¥6,650"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/okie_chat/review-split/02_taxi.jpg",
+     "alt": "LINE 群組畫面：朋友說計程車 ¥2,800 他付的，okie記好一人 ¥700"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/okie_chat/review-split/03_settle.jpg",
+     "alt": "LINE 群組畫面：打「結算」後okie列出三筆轉帳"
+    }
+   ],
+   "replies": [
+    "LINE加好友 拉進旅遊群組就能用👇\nhttps://okie.chat/line?utm_source=threads_okie\n\n收據拍照傳到群組，再打：\n「okie 這餐我先付的 4個人分」\n回國前打「okie 結算」"
+   ]
   },
   {
    "date_taipei": "2026-12-29",

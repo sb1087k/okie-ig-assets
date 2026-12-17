@@ -3170,6 +3170,30 @@
   },
   {
    "date_taipei": "2026-12-26",
+   "time_taipei": "09:00",
+   "id": "line10y-o1",
+   "topic": "LINE技巧",
+   "text": "LINE用了10年 才知道群組可以這樣用😳\n・合租：每個月5號 okie AI助理自動tag室友繳房租\n・辦公室：大家說要喝什麼 它整理成一張單\n・家裡：全聯清單丟給它 誰買了就幫你劃掉",
+   "images": [
+    {
+     "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/okie_chat/line10y-o1/01_rent.jpg",
+     "alt": "LINE 室友群組截圖（示意）：星球問「房租是幾號要繳啊😅」，我說「@okie 每個月5號早上9點 提醒 @星球 @鉛筆 繳房租」，okie 回「⏰ 好，每個月5號早上9:00提醒繳房租，到時會 tag 星球和鉛筆」；12/5（六）上午9:00 okie 發「@星球 @鉛筆 早安～今天5號 記得繳房租喔💸」"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/okie_chat/line10y-o1/02_drinks.jpg",
+     "alt": "LINE 辦公室群組截圖（示意）：12/4（五）我說今天下午茶我請客、我多多綠無糖；鉛筆珍奶半糖少冰、高山四季春無糖去冰、雲朵珍奶半糖少冰+1、葉子紅茶拿鐵微糖、星球冬瓜檸檬少冰，高山又說「啊我改微糖好了」；我說「@okie 幫我整理一下要訂什麼」，okie 列出共 6 杯，並說高山後來改成微糖、照新的算了"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/okie_chat/line10y-o1/03_list.jpg",
+     "alt": "LINE 家庭群組截圖（示意）：媽說「@okie 幫我記一個全聯清單 衛生紙 牛奶 雞蛋 洗碗精 記好貼上來」，okie 回記好了並貼出 📝 全聯清單 4 項 · 還剩 4 項；晚上爸說「@okie 牛奶 雞蛋買了 清單貼一下」，okie 回「劃掉了 ✓ 還剩 2 項」並貼出清單，牛奶、雞蛋打勾"
+    }
+   ],
+   "replies": [
+    "LINE加好友 拉進群組就能用👇\nhttps://okie.chat/line?utm_source=threads_okie\n\n先存起來 Part 2 下次教\n傳給群組裡永遠在當小秘書的那個人👀"
+   ]
+  },
+  {
+   "date_taipei": "2026-12-26",
    "time_taipei": "12:00",
    "id": "ai-hk-o23",
    "topic": "香港旅遊",
@@ -3287,6 +3311,30 @@
   },
   {
    "date_taipei": "2026-12-30",
+   "time_taipei": "08:00",
+   "id": "line10y-o6",
+   "topic": "LINE技巧",
+   "text": "你的LINE群組 其實可以記住誰不吃什麼😳\n・誰不吃牛、誰不吃辣 跟 okie AI助理說一次 問吃哪家它會照這個挑\n・群組規則也記得：「計程車錢人頭平分」\n・不想被記 叫它把你的刪掉就好",
+   "images": [
+    {
+     "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/okie_chat/line10y-o6/01_food.jpg",
+     "alt": "LINE 朋友群組截圖（示意）：12/1（二）星球說「@okie 幫我記一下 我不吃牛」，okie 回「記住了，星球不吃牛 👌」；高山說「@okie 我不吃辣 也幫我記🙏」，okie 回「記住了，高山不吃辣 👌」；12/14（一）我問「@okie 週五跟星球、高山吃火鍋 有推薦的嗎」，okie 回「星球不吃牛、高山不吃辣，我會找有豬肉海鮮、湯底不辣的店 🍲 要在哪一帶？」，高山說「居然還記得😳」"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/okie_chat/line10y-o6/02_rule.jpg",
+     "alt": "LINE 朋友群組截圖（示意）：12/4（五）我說「@okie 以後計程車錢都人頭平分」，okie 回「好，記成群組規則了：計程車錢人頭平分 👌」；12/11（五）我說「@okie 計程車340我付的」，okie 回「計程車 NT$340 記好了，照規則人頭平分 👌」和已記帳卡片：付款 鉛筆、日期 12/11（五）、分攤 鉛筆、星球、高山、雲朵各 NT$85"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/okie_chat/line10y-o6/03_forget.jpg",
+     "alt": "LINE 朋友群組截圖（示意）：12/16（三）雲朵問「所以它真的會記喔？」，高山說「會啊 那我的刪掉試試😂」，接著說「@okie 你記的我的事 全部刪掉吧」，okie 回「我記了你 1 件事 刪掉就找不回來 確定要全部刪掉嗎？」，高山回「確定」，okie 回「刪好了 ✓ 記的你的事都清掉了 群組規則和記的帳都還在」；星球說「那我的不吃牛留著😂」"
+    }
+   ],
+   "replies": [
+    "LINE加好友 拉進群組就能用👇\nhttps://okie.chat/line?utm_source=threads_okie\n\n傳給每次揪聚餐都要先問「有人不吃什麼嗎」的那位🙋"
+   ]
+  },
+  {
+   "date_taipei": "2026-12-30",
    "time_taipei": "12:00",
    "id": "muse-flow-o31",
    "topic": "AI",
@@ -3305,6 +3353,98 @@
     "LINE 加好友，再拉進這次的旅遊群組👇\nhttps://okie.chat/line?utm_source=threads_okie\n\n下次出國前 先把這篇存起來🔖"
    ],
    "buffer_post_id": "6b227e155baeb8004f86e796"
+  },
+  {
+   "date_taipei": "2027-01-01",
+   "time_taipei": "08:00",
+   "id": "line10y-o2",
+   "topic": "LINE技巧",
+   "text": "原來LINE群組還能這樣用？Part 2 這3招更少人知道😳\n・揪聚餐：問 okie AI助理「誰還沒投」 它直接點名\n・找舊訊息：上禮拜的餐廳 問它就找出原本那則\n・家長群：通知單拍上來 它說幾號要交 前一天還會tag人",
+   "images": [
+    {
+     "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/okie_chat/line10y-o2/01_poll.jpg",
+     "alt": "LINE 朋友群組截圖（示意）：12/10（四）鉛筆、高山各投「燒肉」，我投「火鍋」；我問「@okie 誰還沒投？」，okie 回「目前 3/5 人投了：燒肉 2 票、火鍋 1 票，還沒投的是星球跟雲朵👀」，再貼一次投票卡「週五聚餐吃什麼？」（燒肉／火鍋／義式，點選項投票・可改投，看目前票數）；星球說「我我我 馬上投😂」"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/okie_chat/line10y-o2/02_search.jpg",
+     "alt": "LINE 朋友群組截圖（示意）：12/15（二）高山說週六早午餐吃上禮拜那間，鉛筆問那間在哪，星球說只記得在東門附近，高山說巷子裡要爬樓梯那間；我問「@okie 上禮拜誰傳的那間早午餐在哪裡？」，okie 回「12/8 雲朵傳的：東門站5號出口走路3分鐘，巷子裡的2樓」，並引用雲朵當時那則訊息「雲朵說的在這 👆」；雲朵說「對就是這間！我自己都忘了😂」"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/okie_chat/line10y-o2/03_notice.jpg",
+     "alt": "LINE 家庭群組截圖（示意）：12/10（四）媽傳了一張校外教學通知單的照片（12/18（五）校外教學，請於 12/14（一）前繳回回條），問「@okie 這張回條幾號要交？前一天晚上8點提醒 @爸 簽名」；okie 回「回條要在 12/14（一）前交 📄」和「⏰ 好，12/13（日）晚上8:00提醒簽回條，到時會 tag 爸」；12/13（日）晚上8:00 okie 發「@爸 晚安～明天要交校外教學回條 記得簽名喔✍️」，爸回「簽好了👌」"
+    }
+   ],
+   "replies": [
+    "LINE加好友 拉進群組就能用👇\nhttps://okie.chat/line?utm_source=threads_okie\n\nPart 1 在主頁 還沒看的往下滑\n傳給群組裡投票永遠最後一個投的那個人😂"
+   ]
+  },
+  {
+   "date_taipei": "2027-01-04",
+   "time_taipei": "08:00",
+   "id": "line10y-o3",
+   "topic": "LINE技巧",
+   "text": "每天都在用LINE 卻還自己當群組小秘書？😳\n・每月繳費：跟 okie AI助理說一次 時間到它tag所有人\n・聚餐記帳：收據拍上群組 說幾個人分 它直接記好\n・要轉帳：打一句「結算」 誰該轉誰多少一次列好",
+   "images": [
+    {
+     "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/okie_chat/line10y-o3/01_bill.jpg",
+     "alt": "LINE 朋友群組截圖（示意）：11/30（一）星球說家庭方案的錢每次都忘記轉，我說「@okie 每個月10號早上10點 tag 大家轉家庭方案的錢」，okie 回「⏰ 好，每個月10號早上10:00提醒轉家庭方案的錢，到時會 tag 所有人」；12/10（四）上午10:00 okie 發「@All 早安～今天10號 記得轉家庭方案的錢喔💸」，高山、星球回說轉了，雲朵說「我中午轉🙏」"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/okie_chat/line10y-o3/02_receipt.jpg",
+     "alt": "LINE 朋友群組截圖（示意）：12/12（六）我傳了涮涮鍋收據的照片（牛肉套餐、豬肉套餐、蔬菜盤、甜點，合計 NT$2,480），說「@okie 幫忙記帳 4個人平分」；okie 回「涮涮鍋 NT$2,480 記好了 👌」和已記帳卡片：付款 鉛筆、日期 12/12（六）、分攤 鉛筆、星球、高山、雲朵各 NT$620、📄 看收據；高山說「這樣就不用算了👍」"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/okie_chat/line10y-o3/03_settle.jpg",
+     "alt": "LINE 朋友群組截圖（示意）：12/13（日）高山問昨天的錢要轉誰多少，我說「@okie 結算」；okie 回「算好了，2 筆都在裡面 👇」和結算單：2 筆 NT$2,740，鉛筆應收 NT$1,795，星球應付 NT$425，高山、雲朵各應付 NT$685；轉帳：高山→鉛筆 NT$685、雲朵→鉛筆 NT$685、星球→鉛筆 NT$425；雲朵說「轉好了💸」"
+    }
+   ],
+   "replies": [
+    "LINE加好友 拉進群組就能用👇\nhttps://okie.chat/line?utm_source=threads_okie\n\ntag 你們群組的小秘書 讓他今天提早下班😂"
+   ]
+  },
+  {
+   "date_taipei": "2027-01-07",
+   "time_taipei": "08:00",
+   "id": "line10y-o4",
+   "topic": "LINE技巧",
+   "text": "家庭LINE群組只拿來傳長輩圖 真的太浪費了😳\n・爸媽吃藥：okie AI助理每天早上8點tag媽\n・管理費單拍上群組：它說幾號截止 前一天tag爸去繳\n・過年聚餐開投票：誰還沒投 問它就知道",
+   "images": [
+    {
+     "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/okie_chat/line10y-o4/01_meds.jpg",
+     "alt": "LINE 家庭群組截圖（示意）：12/7（一）我說「@okie 每天早上8點 提醒 @媽 吃血壓藥」，okie 回「⏰ 好，每天早上8:00提醒吃血壓藥 到時會 tag 媽」，媽說「我自己會記得啦😂」；12/8（二）上午8:00 okie 發「@媽 早安☀️ 記得吃血壓藥喔」，媽回「吃了👌」；12/9（三）上午8:00 okie 發「@媽 早安～今天的血壓藥別忘了喔💊」，媽回「差點忘了 現在吃😅」，我說「還好有它🥹」"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/okie_chat/line10y-o4/02_bill.jpg",
+     "alt": "LINE 家庭群組截圖（示意）：12/11（五）爸傳了一張管理費繳費通知的照片（繳費期限 12月15日（二）），問「@okie 這張幾號前要繳？前一天晚上提醒我」；okie 回「12/15（二）前要繳 🧾」和「⏰ 好，12/14（一）晚上8:00提醒繳管理費，到時會 tag 你」；12/14（一）晚上8:00 okie 發「@爸 晚安～明天是管理費最後一天 記得去繳喔🧾」，爸回「剛轉好了👍」"
+    }
+   ],
+   "replies": [
+    "LINE加好友 拉進家庭群組就能用👇\nhttps://okie.chat/line?utm_source=threads_okie\n\n傳給家裡最常說「我自己會記得啦」的那位😂"
+   ]
+  },
+  {
+   "date_taipei": "2027-01-10",
+   "time_taipei": "09:00",
+   "id": "line10y-o5",
+   "topic": "LINE技巧",
+   "text": "上班天天開LINE 這3招我敢說你沒用過😳\n・訂便當：大家喊完 叫 okie AI助理整理成一張單\n・開會：先設好 前一天它tag全部人記得帶報表\n・找連結：上週同事貼的報名表 問它一句就有",
+   "images": [
+    {
+     "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/okie_chat/line10y-o5/01_lunch.jpg",
+     "alt": "LINE 辦公室群組截圖（示意）：12/10（四）我說中午訂便當、我鯖魚便當；鉛筆雞腿飯、高山排骨飯飯少、雲朵雞腿飯+1、葉子素食便當、星球控肉飯加一顆滷蛋；我說「@okie 幫我整理一下」，okie 回「幫你整理好了，共 6 個 👇」：雞腿飯 ×2（鉛筆、雲朵）、排骨飯 飯少 ×1（高山）、控肉飯＋滷蛋 ×1（星球）、素食便當 ×1（葉子）、鯖魚便當 ×1（你）"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/okie_chat/line10y-o5/02_meeting.jpg",
+     "alt": "LINE 辦公室群組截圖（示意）：12/11（五）我說「@okie 星期一下午5點 tag 大家 隔天月會要帶報表」，okie 回「⏰ 好，12/14（一）下午5:00提醒帶月會報表，到時會 tag 所有人」，高山說「讚 我一定會忘😂」；12/14（一）下午5:00 okie 發「@All 明天月會 記得帶報表喔📊」，雲朵回收到，葉子說「差點忘了 還沒印😱」，高山說「還好有它 我真的忘了😂」，鉛筆說「我也去印🖨️」"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/okie_chat/line10y-o5/03_link.jpg",
+     "alt": "LINE 辦公室群組截圖（示意）：12/15（二）雲朵說尾牙報名表找不到，葉子說「+1 我也找不到😂」，鉛筆說「好像是高山上週貼的？」，我問「@okie 上週高山貼的尾牙報名表是哪個？」，okie 回「12/9 高山貼的尾牙報名表 12/18（五）前要填完 👇」，並引用高山當時那則訊息（尾牙報名表在這 12/18前填完🙏 和連結）「高山貼的在這 👆」；雲朵說「找到了 填好了👍」，葉子說「我也填好了 感謝🙏」"
+    }
+   ],
+   "replies": [
+    "LINE加好友 拉進辦公室群組就能用👇\nhttps://okie.chat/line?utm_source=threads_okie\n\n傳給你們辦公室那個每天中午都在收便當單的人🍱"
+   ]
   }
  ]
 }

@@ -2960,7 +2960,8 @@
           "images": []
         }
       ],
-      "threads_topic": "大阪旅遊"
+      "threads_topic": "大阪旅遊",
+      "buffer_post_id": "6b23a982ab6e7f6c76b88a7f"
     },
     {
       "date_taipei": "2026-12-25",
@@ -3059,7 +3060,8 @@
           "images": []
         }
       ],
-      "threads_topic": "日本旅遊"
+      "threads_topic": "日本旅遊",
+      "buffer_post_id": "6b23a98455f1532d230c494e"
     },
     {
       "date_taipei": "2026-12-28",
@@ -3108,7 +3110,8 @@
           "images": []
         }
       ],
-      "threads_topic": "韓國旅遊"
+      "threads_topic": "韓國旅遊",
+      "buffer_post_id": "6b23a985087dd188070f0b5c"
     },
     {
       "date_taipei": "2027-01-03",
@@ -3134,7 +3137,8 @@
           "images": []
         }
       ],
-      "threads_topic": "日本旅遊"
+      "threads_topic": "日本旅遊",
+      "buffer_post_id": "6b23a98692ff9b69bfb5be4d"
     },
     {
       "date_taipei": "2027-01-06",
@@ -3147,7 +3151,7 @@
           "images": [
             {
               "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/chuu_travel/line10y-c5/01_address.jpg",
-              "alt": "LINE 群組截圖（示意）：10/21（三）我說「@okie 24號晚上8點提醒鉛筆訂京都飯店」，okie 回「⏰ 好，10/24（六）晚上8點會 tag 鉛筆」；10/24（六）晚上8:00 okie 發「@鉛筆 今天記得訂京都飯店喔 訂好在群組說一聲」，鉛筆回「訂好了！地址 相鉄フレッサイン 京都清水五条 〒600-8103 京都府京都市下京区塩竈町391-1」；星球說辛苦了，我說11/7京都見"
+              "alt": "LINE 群組截圖（示意）：10/21（三）我說「@okie 24號晚上8點提醒鉛筆訂京都飯店」，okie 回「⏰ 好，10/24（六）晚上8點會 tag 鉛筆」；10/24（六）晚上8:00 okie 發「@鉛筆 今天記得訂京都飯店喔 🏨」，鉛筆回「訂好了！地址 相鉄フレッサイン 京都清水五条 〒600-8103 京都府京都市下京区塩竈町391-1」；星球說辛苦了，我說11/7京都見"
             },
             {
               "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/chuu_travel/line10y-c5/02_found.jpg",
@@ -3160,7 +3164,8 @@
           "images": []
         }
       ],
-      "threads_topic": "京都旅遊"
+      "threads_topic": "京都旅遊",
+      "buffer_post_id": "6b23a987ab6e7f6c76b88abe"
     }
   ]
 }

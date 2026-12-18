@@ -2935,38 +2935,6 @@
    "buffer_post_id": "6b1790852b7208a7614b3f1f"
   },
   {
-   "date_taipei": "2026-12-28",
-   "time_taipei": "20:00",
-   "id": "short-qm-oka",
-   "topic": "便宜機票",
-   "thread": [
-    {
-     "text": "清明帶小孩去沖繩 早一天出發 一人省快 4 千🏝️\n全家要一起買的 讓 LINE 的 AI助理 在家族群組幫你盯票價",
-     "images": [
-      {
-       "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/refs/heads/main/okie_chat/short-qm-oka/01_flight.jpg",
-       "alt": "Google Flights 截圖（12/16）：航線和日期，框起來的是最便宜那班的來回票價；上下兩個日期對照"
-      }
-     ]
-    },
-    {
-     "text": "https://www.google.com/travel/flights?q=Flights%20from%20TPE%20to%20OKA%20on%202027-04-01%20through%202027-04-05&curr=TWD&hl=zh-TW&gl=TW\n4/1（四）去 4/5（一）回 經濟艙一人來回最低 NT$10,309\n如果 4/2（五）去 4/5（一）回 要 NT$14,214\n早一天出發 每人少 NT$3,905\n\n把 AI助理拉進家族群組 tag 它說「幫我盯台北飛沖繩 4/1 去 4/5 回」\n降價它會直接在群組講\n\n※ 12/16 查的價格，點進去可能已經變了，以訂票頁為準",
-     "images": [
-      {
-       "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/refs/heads/main/okie_chat/short-qm-oka/02_chat.jpg",
-       "alt": "LINE 群組對話截圖：朋友問「清明連假 台北飛沖繩 早點出發會比較便宜嗎」，AI助理回「✈️ 台北⇄沖繩 4/2（五）出發：每人 NT$14,214 4/1（四）出發：每人 NT$10,309 早一點出發，每人少 NT$3,905 💡 要我幫你們盯著嗎？」，大家請它幫忙盯降價"
-      }
-     ]
-    },
-    {
-     "text": "AI助理連結：https://okie.chat/line?utm_source=threads_okie",
-     "images": []
-    }
-   ],
-   "threads_topic": "便宜機票",
-   "buffer_post_id": "6b224d50a3cd862c89342cf1"
-  },
-  {
    "date_taipei": "2026-12-21",
    "time_taipei": "08:00",
    "id": "remind-airport-o19",
@@ -3265,6 +3233,60 @@
    "buffer_post_id": "6b227e133b90f207d6007770"
   },
   {
+   "date_taipei": "2026-12-28",
+   "time_taipei": "08:00",
+   "id": "meme-drake-o1",
+   "topic": "日本旅遊",
+   "text": "出國半夜突然好餓的時候😂\n現在半夜餓都這樣解決",
+   "images": [
+    {
+     "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/okie_chat/meme-drake-o1/01_meme.jpg",
+     "alt": "Drake 梗圖：拒絕「自己滑 Google 地圖 40 分鐘找宵夜」，喜歡「在群組 tag okie「附近還有開的」」"
+    }
+   ],
+   "replies": [
+    "在群組 tag LINE 裡的 AI助理 okie 問附近還有開的，店卡直接丟出來👇\nLINE 加好友就能用：https://okie.chat/line?utm_source=threads_okie"
+   ],
+   "reply_images": [
+    {
+     "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/okie_chat/meme-drake-o1/02_chat.jpg",
+     "alt": "LINE 群組截圖（示意）：凌晨朋友說好餓附近還有開的嗎，我 tag okie 問 KOKO HOTEL 銀座一丁目附近現在還有開的宵夜，okie 回現在還開著的有這 3 間，附店卡：函館らーめん 船見坂（★4.0、營業到 04:00、距離 310 公尺）、日高屋 東銀座店（24 小時）…"
+    }
+   ]
+  },
+  {
+   "date_taipei": "2026-12-28",
+   "time_taipei": "20:00",
+   "id": "short-qm-oka",
+   "topic": "便宜機票",
+   "thread": [
+    {
+     "text": "清明帶小孩去沖繩 早一天出發 一人省快 4 千🏝️\n全家要一起買的 讓 LINE 的 AI助理 在家族群組幫你盯票價",
+     "images": [
+      {
+       "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/refs/heads/main/okie_chat/short-qm-oka/01_flight.jpg",
+       "alt": "Google Flights 截圖（12/16）：航線和日期，框起來的是最便宜那班的來回票價；上下兩個日期對照"
+      }
+     ]
+    },
+    {
+     "text": "https://www.google.com/travel/flights?q=Flights%20from%20TPE%20to%20OKA%20on%202027-04-01%20through%202027-04-05&curr=TWD&hl=zh-TW&gl=TW\n4/1（四）去 4/5（一）回 經濟艙一人來回最低 NT$10,309\n如果 4/2（五）去 4/5（一）回 要 NT$14,214\n早一天出發 每人少 NT$3,905\n\n把 AI助理拉進家族群組 tag 它說「幫我盯台北飛沖繩 4/1 去 4/5 回」\n降價它會直接在群組講\n\n※ 12/16 查的價格，點進去可能已經變了，以訂票頁為準",
+     "images": [
+      {
+       "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/refs/heads/main/okie_chat/short-qm-oka/02_chat.jpg",
+       "alt": "LINE 群組對話截圖：朋友問「清明連假 台北飛沖繩 早點出發會比較便宜嗎」，AI助理回「✈️ 台北⇄沖繩 4/2（五）出發：每人 NT$14,214 4/1（四）出發：每人 NT$10,309 早一點出發，每人少 NT$3,905 💡 要我幫你們盯著嗎？」，大家請它幫忙盯降價"
+      }
+     ]
+    },
+    {
+     "text": "AI助理連結：https://okie.chat/line?utm_source=threads_okie",
+     "images": []
+    }
+   ],
+   "threads_topic": "便宜機票",
+   "buffer_post_id": "6b224d50a3cd862c89342cf1"
+  },
+  {
    "date_taipei": "2026-12-29",
    "time_taipei": "08:00",
    "id": "review-split",
@@ -3357,6 +3379,28 @@
    "buffer_post_id": "6b227e155baeb8004f86e796"
   },
   {
+   "date_taipei": "2026-12-31",
+   "time_taipei": "08:00",
+   "id": "meme-buttons-o2",
+   "topic": "便宜機票",
+   "text": "每天早上醒來第一件事：看機票有沒有降😂\n後來我選了右邊那顆",
+   "images": [
+    {
+     "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/okie_chat/meme-buttons-o2/01_meme.jpg",
+     "alt": "兩個按鈕梗圖：按鈕寫「再刷一次 搞不好就降了」和「交給 okie 盯 回去睡」，下面流汗的人寫「每天早上 8 點的我」"
+    }
+   ],
+   "replies": [
+    "交給 LINE 裡的 AI助理 okie 盯，降了它會自己敲我👇\nLINE 加好友就能用：https://okie.chat/line?utm_source=threads_okie"
+   ],
+   "reply_images": [
+    {
+     "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/okie_chat/meme-buttons-o2/02_chat.jpg",
+     "alt": "LINE 對話截圖（示意）：12/18（五）我說 3/5 去 3/8 回台北飛釜山直飛降價跟我說，okie 回好幫你盯，現在最便宜每人約 NT$11,210；12/23（三）okie 通知降到每人 NT$8,553，比設的時候少了 NT$2,657；我說終於不用每天早上刷了"
+    }
+   ]
+  },
+  {
    "date_taipei": "2027-01-01",
    "time_taipei": "08:00",
    "id": "line10y-o2",
@@ -3405,6 +3449,28 @@
     "LINE加好友 拉進群組就能用👇\nhttps://okie.chat/line?utm_source=threads_okie\n\ntag 你們群組的小秘書 讓他今天提早下班😂"
    ],
    "buffer_post_id": "6b23a9df92ff9b69bfb5e196"
+  },
+  {
+   "date_taipei": "2027-01-05",
+   "time_taipei": "12:00",
+   "id": "meme-gru-o3",
+   "topic": "日本旅遊",
+   "text": "自從把 okie 拉進旅行群組😂\n群組裡已經沒人找我了",
+   "images": [
+    {
+     "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/okie_chat/meme-gru-o3/01_meme.jpg",
+     "alt": "Gru 的計畫梗圖：白板寫「把 okie 拉進旅行群組」「集合、記帳、班機都問它」「從此沒人再問我」「從此沒人再問我」"
+    }
+   ],
+   "replies": [
+    "把 LINE 裡的 AI助理 okie 拉進群組，集合、記帳、回程班機大家直接問它👇\nLINE 加好友就能用：https://okie.chat/line?utm_source=threads_okie"
+   ],
+   "reply_images": [
+    {
+     "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/okie_chat/meme-gru-o3/02_chat.jpg",
+     "alt": "LINE 群組截圖（示意）：朋友問 @okie 明天幾點集合，okie 回明天早上 9:30 飯店大廳（下午朋友說的）；朋友問 @okie 我現在欠誰錢，okie 回你要給朋友 ¥4,200（昨天燒肉那筆）；朋友問 @okie 回程飛機幾點，okie 回 1/12（二）下午 2:25 成田起飛，建議 11:30 前到機場；我說我這個導遊可以退休了😂"
+    }
+   ]
   },
   {
    "date_taipei": "2027-01-07",

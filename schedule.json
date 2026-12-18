@@ -2600,38 +2600,6 @@
       "buffer_post_id": "6b16fe5426c4a332f5314e90"
     },
     {
-      "date_taipei": "2026-12-27",
-      "time_taipei": "20:00",
-      "id": "short-cny-oka",
-      "topic": "便宜機票",
-      "thread": [
-        {
-          "text": "過年去沖繩 早兩天出發 一人省 4 千多🧧\n過年全家的機票 我們都交給 LINE 上的 AI助理 okie 盯票價",
-          "images": [
-            {
-              "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/refs/heads/main/chuu_travel/short-cny-oka/01_flight.jpg",
-              "alt": "Google Flights 截圖（12/16）：航線和日期，框起來的是最便宜那班的來回票價；上下兩個日期對照"
-            }
-          ]
-        },
-        {
-          "text": "https://www.google.com/travel/flights?q=Flights%20from%20TPE%20to%20OKA%20on%202027-02-04%20through%202027-02-08&curr=TWD&hl=zh-TW&gl=TW\n2/4（四）去 2/8（一）回 經濟艙一人來回最低 NT$13,930\n如果 2/6（六）去 2/10（三）回 要 NT$18,337\n早兩天出發 每人少 NT$4,407\n\n※ 12/16 查的價格，點進去可能已經變了，以訂票頁為準",
-          "images": [
-            {
-              "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/refs/heads/main/chuu_travel/short-cny-oka/02_chat.jpg",
-              "alt": "LINE 群組對話截圖：朋友問「過年 台北飛沖繩 早點出發會比較便宜嗎」，AI助理回「✈️ 台北⇄沖繩 2/6（六）出發：每人 NT$18,337 2/4（四）出發：每人 NT$13,930 早一點出發，每人少 NT$4,407 💡 要我幫你們盯著嗎？」，大家請它幫忙盯降價"
-            }
-          ]
-        },
-        {
-          "text": "AI助理連結：https://okie.chat/line?utm_source=threads.chu",
-          "images": []
-        }
-      ],
-      "threads_topic": "便宜機票",
-      "buffer_post_id": "6b224d87dce9e2108cf37b59"
-    },
-    {
       "date_taipei": "2026-12-20",
       "time_taipei": "10:00",
       "id": "hotel-naha-c3",
@@ -2680,38 +2648,6 @@
       ],
       "threads_topic": "P人旅遊",
       "buffer_post_id": "6b16fe56f3b7fae7f4625175"
-    },
-    {
-      "date_taipei": "2026-12-29",
-      "time_taipei": "20:00",
-      "id": "short-qm-tyo",
-      "topic": "便宜機票",
-      "thread": [
-        {
-          "text": "清明去東京 早一天走 同一班直飛省 1 千✈️\nLINE 上的 AI助理 okie 找便宜機票真的超強",
-          "images": [
-            {
-              "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/refs/heads/main/chuu_travel/short-qm-tyo/01_flight.jpg",
-              "alt": "Google Flights 截圖（12/16）：航線和日期，框起來的是兩個日期同一班直飛的來回票價；上下對照"
-            }
-          ]
-        },
-        {
-          "text": "https://www.google.com/travel/flights?q=Flights%20from%20TPE%20to%20TYO%20on%202027-04-01%20through%202027-04-05&curr=TWD&hl=zh-TW&gl=TW\n4/1（四）去 4/5（一）回 經濟艙一人來回直飛最低 NT$15,613\n4/2（五）去 4/5（一）回 同一班要 NT$16,613\n早一天走 每人少 NT$1,000\n4/1 在香港轉機的話 NT$14,782 更便宜 但路上多花 8 小時左右\n\n※ 12/16 查的價格，點進去可能已經變了，以訂票頁為準",
-          "images": [
-            {
-              "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/refs/heads/main/chuu_travel/short-qm-tyo/02_chat.jpg",
-              "alt": "LINE 群組對話截圖：朋友問「清明連假 台北飛東京 早點出發會比較便宜嗎」，AI助理回「✈️ 台北⇄東京 直飛 4/2（五）出發：每人 NT$16,613 4/1（四）出發：每人 NT$15,613 同一班早一天走，每人少 NT$1,000 💡 要我幫你們盯著嗎？」，大家請它幫忙盯降價"
-            }
-          ]
-        },
-        {
-          "text": "AI助理連結：https://okie.chat/line?utm_source=threads.chu",
-          "images": []
-        }
-      ],
-      "threads_topic": "便宜機票",
-      "buffer_post_id": "6b224d8892b16d1c0eecf56c"
     },
     {
       "date_taipei": "2026-12-21",
@@ -2766,33 +2702,6 @@
       ],
       "threads_topic": "P人旅遊",
       "buffer_post_id": "6b1711a39b6489a2147ce418"
-    },
-    {
-      "date_taipei": "2026-12-30",
-      "time_taipei": "20:00",
-      "id": "fare-lny-osa",
-      "topic": "盯價真實案例：過年（初一出發）台北飛大阪 23,746→20,237，通知後 42 分鐘就訂",
-      "thread": [
-        {
-          "text": "過年機票不是只會漲嗎？我們大阪一人少了 3,509\n\n過年想跟朋友去大阪 初一出發一查 每人 23,746\n大家都說過年本來就這個價 早買早安心\n結果朋友發現 AI助理 @okie.chat（LINE上面就能用）竟然可以幫忙盯機票\n就拉進群組 先叫它盯一下再說\n\n不到一週 某天早上就跳通知 降到 20,237\n我們不到 45 分鐘 3 張都訂好了🧧\n\n原來過年機票也有機會降\n早知道去年也這樣盯🤣",
-          "images": [
-            {
-              "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/chuu_travel/fare-lny-osa/01_alert.jpg",
-              "alt": "LINE 群組對話示意：11/12 上午 9:19 AI助理通知台北⇄大阪 2/6–2/9（3 人）降到每人 NT$20,237，比設的時候少了 NT$3,509；朋友回「過年機票也會降喔？？」「快買 等等又漲回去」，上午 10:01 我說 3 張都訂好了"
-            },
-            {
-              "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/chuu_travel/fare-lny-osa/02_setup.jpg",
-              "alt": "LINE 群組對話示意：11/6 晚上朋友說過年飛大阪一個人兩萬三、過年本來就貴吧，我請AI助理盯台北飛大阪 2/6 去 2/9 回 3 個人，它回現在每人約 NT$23,746、價格明顯降下來就在群組通知"
-            }
-          ]
-        },
-        {
-          "text": "想一起盯過年機票的 LINE 加好友拉進群組就能用👇\nhttps://okie.chat/line?utm_source=threads.chu",
-          "images": []
-        }
-      ],
-      "threads_topic": "便宜機票",
-      "buffer_post_id": "6b16438366486dea50a1f45f"
     },
     {
       "date_taipei": "2026-12-22",
@@ -3037,6 +2946,65 @@
       "buffer_post_id": "6b17bd765ad44baf0b32af2d"
     },
     {
+      "date_taipei": "2026-12-27",
+      "time_taipei": "10:00",
+      "id": "meme-belike-c3",
+      "topic": "便宜機票",
+      "thread": [
+        {
+          "text": "機票還沒買的人 第一張就是你😂\n我現在是第二張😎",
+          "images": [
+            {
+              "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/chuu_travel/meme-belike-c3/01_meme.jpg",
+              "alt": "be like 梗圖：上面 Pablo Escobar 等待「口袋裡沒有機票的我 be like」，下面李奧納多舉杯「okie 跳降價通知 買到便宜機票的我 be like」"
+            }
+          ]
+        },
+        {
+          "text": "那次半夜睡不著，順手叫 LINE 裡的 AI助理 @okie.chat 幫我們盯，隔天早上就跳降價通知，兩個人便宜了 2,680😆\n想試的加這個👇\nhttps://okie.chat/line?utm_source=threads.chu",
+          "images": [
+            {
+              "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/chuu_travel/meme-belike-c3/02_chat.jpg",
+              "alt": "LINE 群組截圖（示意）：12/21（一）凌晨我 tag okie 說 1/29 高雄飛吉隆坡單程 2 個人降價叫我們，okie 回好幫你們盯，現在最便宜每人約 NT$8,739；12/22（二）上午 okie 通知降到每人 NT$7,399，2 人比設的時候少了 NT$2,680；朋友說快買快買"
+            }
+          ]
+        }
+      ],
+      "threads_topic": "便宜機票"
+    },
+    {
+      "date_taipei": "2026-12-27",
+      "time_taipei": "20:00",
+      "id": "short-cny-oka",
+      "topic": "便宜機票",
+      "thread": [
+        {
+          "text": "過年去沖繩 早兩天出發 一人省 4 千多🧧\n過年全家的機票 我們都交給 LINE 上的 AI助理 okie 盯票價",
+          "images": [
+            {
+              "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/refs/heads/main/chuu_travel/short-cny-oka/01_flight.jpg",
+              "alt": "Google Flights 截圖（12/16）：航線和日期，框起來的是最便宜那班的來回票價；上下兩個日期對照"
+            }
+          ]
+        },
+        {
+          "text": "https://www.google.com/travel/flights?q=Flights%20from%20TPE%20to%20OKA%20on%202027-02-04%20through%202027-02-08&curr=TWD&hl=zh-TW&gl=TW\n2/4（四）去 2/8（一）回 經濟艙一人來回最低 NT$13,930\n如果 2/6（六）去 2/10（三）回 要 NT$18,337\n早兩天出發 每人少 NT$4,407\n\n※ 12/16 查的價格，點進去可能已經變了，以訂票頁為準",
+          "images": [
+            {
+              "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/refs/heads/main/chuu_travel/short-cny-oka/02_chat.jpg",
+              "alt": "LINE 群組對話截圖：朋友問「過年 台北飛沖繩 早點出發會比較便宜嗎」，AI助理回「✈️ 台北⇄沖繩 2/6（六）出發：每人 NT$18,337 2/4（四）出發：每人 NT$13,930 早一點出發，每人少 NT$4,407 💡 要我幫你們盯著嗎？」，大家請它幫忙盯降價"
+            }
+          ]
+        },
+        {
+          "text": "AI助理連結：https://okie.chat/line?utm_source=threads.chu",
+          "images": []
+        }
+      ],
+      "threads_topic": "便宜機票",
+      "buffer_post_id": "6b224d87dce9e2108cf37b59"
+    },
+    {
       "date_taipei": "2026-12-28",
       "time_taipei": "12:00",
       "id": "line10y-c3",
@@ -3085,6 +3053,119 @@
       ],
       "threads_topic": "澳門旅遊",
       "buffer_post_id": "6b17bd772e4578a54039a197"
+    },
+    {
+      "date_taipei": "2026-12-29",
+      "time_taipei": "12:00",
+      "id": "meme-brain-c2",
+      "topic": "日本旅遊",
+      "thread": [
+        {
+          "text": "回國第3天 想找旅行時吃的那間拉麵😂\n最後一格才是正解",
+          "images": [
+            {
+              "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/chuu_travel/meme-brain-c2/01_meme.jpg",
+              "alt": "腦袋升級梗圖（找回旅行時的店）：往上滑聊天紀錄（滑到手痠）→ 問全群那間叫什麼（全員已讀不回）→ 翻相簿找定位（只拍到碗）→ 問 okie「大阪那間拉麵叫什麼」"
+            }
+          ]
+        },
+        {
+          "text": "最後是朋友想到問 LINE 裡的 AI助理 @okie.chat，它居然直接翻出我們當時在群組傳的地圖，差點感動🥹\n想試的加這個👇\nhttps://okie.chat/line?utm_source=threads.chu",
+          "images": [
+            {
+              "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/chuu_travel/meme-brain-c2/02_chat.jpg",
+              "alt": "LINE 群組截圖（示意）：朋友問大阪那間超好吃的拉麵叫什麼，朋友說往上滑半天找不到，我 tag okie 問我們在大阪吃的那間拉麵叫什麼，okie 回是這間，12/13 晚上高山在群組傳過地圖，附店卡：人類みな麺類，叉燒超厚的醬油拉麵，大阪府大阪市淀川区西中島1-12-15"
+            }
+          ]
+        }
+      ],
+      "threads_topic": "日本旅遊"
+    },
+    {
+      "date_taipei": "2026-12-29",
+      "time_taipei": "20:00",
+      "id": "short-qm-tyo",
+      "topic": "便宜機票",
+      "thread": [
+        {
+          "text": "清明去東京 早一天走 同一班直飛省 1 千✈️\nLINE 上的 AI助理 okie 找便宜機票真的超強",
+          "images": [
+            {
+              "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/refs/heads/main/chuu_travel/short-qm-tyo/01_flight.jpg",
+              "alt": "Google Flights 截圖（12/16）：航線和日期，框起來的是兩個日期同一班直飛的來回票價；上下對照"
+            }
+          ]
+        },
+        {
+          "text": "https://www.google.com/travel/flights?q=Flights%20from%20TPE%20to%20TYO%20on%202027-04-01%20through%202027-04-05&curr=TWD&hl=zh-TW&gl=TW\n4/1（四）去 4/5（一）回 經濟艙一人來回直飛最低 NT$15,613\n4/2（五）去 4/5（一）回 同一班要 NT$16,613\n早一天走 每人少 NT$1,000\n4/1 在香港轉機的話 NT$14,782 更便宜 但路上多花 8 小時左右\n\n※ 12/16 查的價格，點進去可能已經變了，以訂票頁為準",
+          "images": [
+            {
+              "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/refs/heads/main/chuu_travel/short-qm-tyo/02_chat.jpg",
+              "alt": "LINE 群組對話截圖：朋友問「清明連假 台北飛東京 早點出發會比較便宜嗎」，AI助理回「✈️ 台北⇄東京 直飛 4/2（五）出發：每人 NT$16,613 4/1（四）出發：每人 NT$15,613 同一班早一天走，每人少 NT$1,000 💡 要我幫你們盯著嗎？」，大家請它幫忙盯降價"
+            }
+          ]
+        },
+        {
+          "text": "AI助理連結：https://okie.chat/line?utm_source=threads.chu",
+          "images": []
+        }
+      ],
+      "threads_topic": "便宜機票",
+      "buffer_post_id": "6b224d8892b16d1c0eecf56c"
+    },
+    {
+      "date_taipei": "2026-12-30",
+      "time_taipei": "12:00",
+      "id": "meme-cat-c1",
+      "topic": "日本旅遊",
+      "thread": [
+        {
+          "text": "每次出國 群組問吃什麼都這樣😂\n直到群組終於有人出來救場",
+          "images": [
+            {
+              "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/chuu_travel/meme-cat-c1/01_meme.jpg",
+              "alt": "女人罵貓梗圖：女人寫「群組：到底要吃什麼！誰決定一下！！」，貓寫「okie：附近這三間 看照片選 🍜」"
+            }
+          ]
+        },
+        {
+          "text": "現在我們都直接在群組 tag LINE 裡的 AI助理 @okie.chat，它丟三間附近的店，大家看照片就選好了，再也不用等誰說「都可以」😂\n想試的加這個👇\nhttps://okie.chat/line?utm_source=threads.chu",
+          "images": [
+            {
+              "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/chuu_travel/meme-cat-c1/02_chat.jpg",
+              "alt": "LINE 群組截圖（示意）：朋友問晚餐吃什麼，朋友說都可以，我 tag okie 問天神附近晚餐推薦三間，okie 回天神附近這 3 間可以看看，附店卡：ShinShin 天神本店（博多豚骨拉麵）、天麩羅処ひらお 天神アクロス店、鉄なべ 中洲本店"
+            }
+          ]
+        }
+      ],
+      "threads_topic": "日本旅遊"
+    },
+    {
+      "date_taipei": "2026-12-30",
+      "time_taipei": "20:00",
+      "id": "fare-lny-osa",
+      "topic": "盯價真實案例：過年（初一出發）台北飛大阪 23,746→20,237，通知後 42 分鐘就訂",
+      "thread": [
+        {
+          "text": "過年機票不是只會漲嗎？我們大阪一人少了 3,509\n\n過年想跟朋友去大阪 初一出發一查 每人 23,746\n大家都說過年本來就這個價 早買早安心\n結果朋友發現 AI助理 @okie.chat（LINE上面就能用）竟然可以幫忙盯機票\n就拉進群組 先叫它盯一下再說\n\n不到一週 某天早上就跳通知 降到 20,237\n我們不到 45 分鐘 3 張都訂好了🧧\n\n原來過年機票也有機會降\n早知道去年也這樣盯🤣",
+          "images": [
+            {
+              "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/chuu_travel/fare-lny-osa/01_alert.jpg",
+              "alt": "LINE 群組對話示意：11/12 上午 9:19 AI助理通知台北⇄大阪 2/6–2/9（3 人）降到每人 NT$20,237，比設的時候少了 NT$3,509；朋友回「過年機票也會降喔？？」「快買 等等又漲回去」，上午 10:01 我說 3 張都訂好了"
+            },
+            {
+              "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/chuu_travel/fare-lny-osa/02_setup.jpg",
+              "alt": "LINE 群組對話示意：11/6 晚上朋友說過年飛大阪一個人兩萬三、過年本來就貴吧，我請AI助理盯台北飛大阪 2/6 去 2/9 回 3 個人，它回現在每人約 NT$23,746、價格明顯降下來就在群組通知"
+            }
+          ]
+        },
+        {
+          "text": "想一起盯過年機票的 LINE 加好友拉進群組就能用👇\nhttps://okie.chat/line?utm_source=threads.chu",
+          "images": []
+        }
+      ],
+      "threads_topic": "便宜機票",
+      "buffer_post_id": "6b16438366486dea50a1f45f"
     },
     {
       "date_taipei": "2026-12-31",

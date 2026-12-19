@@ -2897,7 +2897,7 @@
    "time_taipei": "21:00",
    "id": "muse-setup-o33",
    "topic": "AI",
-   "text": "想把 Muse 接進 LINE 群組的 不一定要自己架📌\n自己接要開 LINE 官方帳號、申請 Messaging API、架 Cloudflare，設錯一個就沒反應\n只是想在群組 @AI 的話，LINE 加 AI助理 okie、拉進群組就能用\n提醒、記帳分帳、比價盯價、找附近的店，在群組 tag 它就好",
+   "text": "想把 Muse 接進 LINE 群組的 不一定要自己架📌\n自己接要開 LINE 官方帳號、申請 Messaging API、架 Cloudflare，設錯一個就沒反應\n只是想在群組裡叫 AI 幫忙的話，LINE 加 AI助理 okie、拉進群組就能用\n提醒、記帳分帳、比價盯價、找附近的店，在群組 tag 它就好",
    "images": [
     {
      "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/okie_chat/muse-setup-o33/01_card.jpg",
@@ -2906,7 +2906,8 @@
    ],
    "replies": [
     "LINE 加好友，再拉進旅遊群組或家庭群組就能用👇\nhttps://okie.chat/line?utm_source=threads_okie"
-   ]
+   ],
+   "buffer_post_id": "6b264334a35e6e409daf93e3"
   },
   {
    "date_taipei": "2026-12-20",

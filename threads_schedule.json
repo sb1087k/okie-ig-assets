@@ -2893,6 +2893,22 @@
    "buffer_post_id": "6b17904cca111b1e873188d4"
   },
   {
+   "date_taipei": "2026-12-19",
+   "time_taipei": "21:00",
+   "id": "muse-setup-o33",
+   "topic": "AI",
+   "text": "想把 Muse 接進 LINE 群組的 不一定要自己架📌\n自己接要開 LINE 官方帳號、申請 Messaging API、架 Cloudflare，設錯一個就沒反應\n只是想在群組 @AI 的話，LINE 加 AI助理 okie、拉進群組就能用\n提醒、記帳分帳、比價盯價、找附近的店，在群組 tag 它就好",
+   "images": [
+    {
+     "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/okie_chat/muse-setup-o33/01_card.jpg",
+     "alt": "奶油色比較卡：想在 LINE 群組 @AI？上方插圖（AI 生成）：Muse 的吉祥物 Jolly 被一堆電線纏住、筆電跳紅叉、滿身便利貼，冒汗說「Webhook 怎麼又沒反應…」；旁邊 okie 的布丁坐在坐墊上喝珍奶、遞出手機說「加我好友、拉進群組就好啦」。下面兩欄：自己接 Muse：1 開 LINE 官方帳號 2 申請 Messaging API 3 架 Cloudflare 伺服器 4 關自動回應、設變數，網友實測 20 分鐘～1 小時，設錯一個就沒反應；直接用 okie：1 LINE 加 okie 好友 2 拉進群組 3 @okie 直接問，不用架設、不用下載 App，群組朋友都能 tag 它。最下面：在群組 tag okie 可以：時間到 tag 大家、記帳算誰欠誰、比機票飯店價格、盯價降了通知群組、找附近還開的店、拍菜單看板直接問"
+    }
+   ],
+   "replies": [
+    "LINE 加好友，再拉進旅遊群組或家庭群組就能用👇\nhttps://okie.chat/line?utm_source=threads_okie"
+   ]
+  },
+  {
    "date_taipei": "2026-12-20",
    "time_taipei": "09:00",
    "id": "list-mustbuy-o20",

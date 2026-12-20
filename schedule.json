@@ -3198,6 +3198,33 @@
       "buffer_post_id": "6b23a985087dd188070f0b5c"
     },
     {
+      "date_taipei": "2026-12-31",
+      "time_taipei": "17:00",
+      "id": "meme-thumbs-c4",
+      "topic": "梗圖 哭哭貓比讚：自己把 Muse 接進 LINE 群組搞到半夜沒反應；朋友把 okie 加進群組，一句設好隔天 6 點 tag 大家起床",
+      "thread": [
+        {
+          "text": "有人嘗試要把Muse接到LINE 但跟我一樣被搞得團團轉的嗎😵‍💫\n出發前一晚照教學開帳號、申請API、架伺服器 最後只剩我在群組自言自語🥲",
+          "images": [
+            {
+              "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/chuu_travel/meme-thumbs-c4/01_meme.jpg",
+              "alt": "哭哭貓比讚梗圖：黑底前一隻含淚的貓比讚，字卡「接 Muse 到 LINE 弄到半夜兩點」「群組裡它還是不理我 但我很好 👍」"
+            }
+          ]
+        },
+        {
+          "text": "後來朋友說LINE上竟然有個不用架的AI助理 @okie.chat，加好友拉進群組就能用，隔天早上6點它真的準時 tag 大家起床😂\n想試的加這個👇\nhttps://okie.chat/line?utm_source=threads.chu",
+          "images": [
+            {
+              "url": "https://raw.githubusercontent.com/sb1087k/okie-ig-assets/main/chuu_travel/meme-thumbs-c4/02_chat.jpg",
+              "alt": "LINE 群組對話截圖（示意）：凌晨 1:52 朋友問 Muse 接好了沒，我說弄到現在還是不理我、放棄；朋友說直接加 okie 啦不用架；okie 已加入群組；我 @okie 明天早上 6 點 tag 大家起床、7 點機場捷運集合，okie 回好；我說我剛剛到底在忙什麼"
+            }
+          ]
+        }
+      ],
+      "threads_topic": "AI"
+    },
+    {
       "date_taipei": "2027-01-03",
       "time_taipei": "10:00",
       "id": "line10y-c1",

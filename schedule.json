@@ -1,4 +1,5 @@
 {
+  "_note": "2026-12-23 起不再更新，請以 Buffer 為準。要看排程、空檔或貼文內容，直接看 Buffer；不要照這份檔案發文或排程。下面 _readme 說的自動發文已經停用。圖片請留在這個 repo，Buffer 排好的貼文還會從這裡抓圖。 / No longer updated since 2026-12-23. Buffer is the source of truth: check it for the schedule, free slots and post text, and do not post or schedule from this file. The posting routines described in _readme are off. Keep the images in this repo, because queued Buffer posts still load them from here.",
   "_readme": "Posting queue for Threads @chuu.travel. Cloud routines run at fixed Taipei slots (Mon-Fri 12:00; daily 15:00, 18:00, 21:00) and publish the entry whose date_taipei + time_taipei match, via Buffer shareNow. A slot with no entry is skipped. thread[0] is the main post; thread[1..] are self-replies. Each item: text + 0..10 images (public URLs). Keep one entry per slot and >=3h between same-day posts. threads_topic is sent as the Threads topic tag (metadata.threads.topic).",
   "channel_id": "6aec436ee29c69a1716c827a",
   "organization_id": "6aec374ace73907529f5e6d6",
